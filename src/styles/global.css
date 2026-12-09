@@ -109,8 +109,9 @@ h4 { font-size: 26px; } h5 { font-size: 21px; } h6 { font-size: 16px; text-trans
 .news-list { padding-left: 18px; font-size: 18px; }
 .site-footer { background: #f6f8fb; }
 
-.rotator { display: inline-grid; } .rotator > span { grid-area: 1/1; opacity: 0; transition: opacity .6s; }
-.rotator > span.on { opacity: 1; }
+.rotator { display: inline-grid; } .rotator > span { grid-area: 1/1; visibility: hidden; }
+.rotator > span.on { visibility: visible; animation: fadein .6s; }
+@keyframes fadein { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
 
 /* Immagini centrate come in Elementor */
 .w-image { text-align: center; } .w-image img { display: inline-block; }

@@ -54,7 +54,7 @@ const isDark = '';
 )}
 {n.w === 'heading' && !n.words?.length && <Tag class={`w-heading ${col(n.color) === 'var(--grad-text)' ? 'grad' : ''} ${hideCls}`} style={wStyle(n)} set:html={n.text} />}
 {n.w === 'heading' && n.words?.length > 0 && (
-  <Tag class={`w-heading ${col(n.color) === 'var(--grad-text)' ? 'grad' : ''} ${hideCls}`} style={wStyle(n)}><Fragment set:html={n.text} /><span class="rotator">{n.words.map((w: string, i: number) => <span class={`grad${i === 0 ? ' on' : ''}`}>{w}</span>)}</span></Tag>
+  <Tag class={`w-heading ${hideCls}`} style={wStyle(n)}><span class={col(n.color) === 'var(--grad-text)' ? 'grad' : ''} set:html={n.text} /><span class="rotator">{n.words.map((w: string, i: number) => <span class={`grad${i === 0 ? ' on' : ''}`}>{w}</span>)}</span></Tag>
 )}
 {n.w === 'text' && n.html && <div class={`w-text ${n.size || ''} ${hideCls}`} style={wStyle(n)} set:html={formHtml(n.html)} />}
 {n.w === 'badge' && <div class={`w-badge-wrap ${hideCls}`} style={wStyle(n)}><span class={`w-badge ${n.bgc || ''}`} style={col(n.color) && col(n.color) !== 'var(--secondary)' ? `color:${col(n.color)}` : ''} set:html={n.text} /></div>}
