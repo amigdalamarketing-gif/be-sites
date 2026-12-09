@@ -1,5 +1,6 @@
 ---
 import { site } from '../lib/site';
+import NewsCards from './NewsCards.astro';
 const { n, top = false } = Astro.props;
 
 const colorMap: Record<string, string> = {
@@ -11,7 +12,8 @@ const hideCls = (n.hide || []).map((h: string) => `hide-${h}`).join(' ');
 
 function boxStyle(b: any) {
   const s: string[] = [];
-  if (b.dir) s.push(`flex-direction:${b.dir}`);
+  if (b.grid) s.push(`display:grid;grid-template-columns:repeat(${b.grid},minmax(0,1fr));--gt:${b.gridT || 2}`);
+  else if (b.dir) s.push(`flex-direction:${b.dir}`);
   if (b.justify) s.push(`justify-content:${b.justify}`);
   if (b.alignItems) s.push(`align-items:${b.alignItems}`);
   if (b.gap) s.push(`gap:${b.gap}`);
@@ -40,11 +42,11 @@ function wStyle(w: any) {
   return s.join(';');
 }
 const Tag = n.tag && /^h[1-6]$/.test(n.tag) ? n.tag : n.tag?.startsWith('display') ? 'h1' : 'h2';
-const formHtml = (h: string) => h?.replace(/<p>\s*\[\[FORM\]\]\s*<\/p>|\[\[FORM\]\]/g, '<div class="form-slot"></div>');
+const formHtml = (h: string) => h?.replace(/\[display-map[^\]]*\]/g, '<img class="dealer-map" src="/img/dealer-map.webp" alt="BlueEvolution dealers worldwide" loading="lazy" />').replace(/<p>\s*\[\[FORM\]\]\s*<\/p>|\[\[FORM\]\]/g, '<div class="form-slot"></div>');
 const isDark = '';
 ---
 {n.w === 'box' && (
-  <div class={`box${n.boxed ? ' boxed' : ''}${top ? ' top' : ''}${n.cls ? ' ' + n.cls : ''} ${hideCls}${isDark}`} id={n.anchor} style={boxStyle(n)}>
+  <div class={`box${n.grid ? ' grid' : ''}${n.boxed ? ' boxed' : ''}${top ? ' top' : ''}${n.cls ? ' ' + n.cls : ''} ${hideCls}${isDark}`} id={n.anchor} style={boxStyle(n)}>
     {n.bg?.video && <video class="bgvideo" src={n.bg.video} autoplay muted loop playsinline></video>}
     {n.overlay && <span class="overlay" style={`background:${n.overlay.gradient || n.overlay.color || 'transparent'};opacity:${n.overlay.opacity ?? 0.5}`}></span>}
     {n.children.map((c: any) => <Astro.self n={c} />)}
@@ -81,4 +83,4 @@ const isDark = '';
 {n.w === 'feature' && <div class="w-feature" style={wStyle(n)}><h3>{n.title}</h3><div set:html={n.html} /></div>}
 {n.w === 'accordion' && <div class="w-acc">{n.items.map((i: any) => <details><summary>{i.title}</summary><div set:html={i.html} /></details>)}</div>}
 {n.w === 'gallery' && <div class="w-gallery">{n.items.filter(Boolean).map((s: string) => <img src={s} alt="" loading="lazy" />)}</div>}
-{n.w === 'blog' && <div class="w-blog" data-blog></div>}
+{n.w === 'blog' && <NewsCards limit={n.count ? Number(n.count) : 3} />}

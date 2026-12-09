@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Node from '../components/Node.astro';
+import NewsCards from '../components/NewsCards.astro';
 import index from '../data/index.json';
 
 export function getStaticPaths() {
@@ -13,16 +14,27 @@ export function getStaticPaths() {
     }));
 }
 const { page } = Astro.props;
-const posts = index.filter((p) => p.type === 'post');
-
+const isPost = page.type === 'post';
+const fmt = (d: string) => new Date(d).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
 ---
 <Base title={page.path === '/' ? '' : page.title} description={page.seoDescription} header={page.header}>
-  {page.tree ? page.tree.map((n: any) => <Node n={n} top />) : (
-    <article class="prose boxed">
-      <h1>{page.title}</h1>
-      {page.path === '/news/' ? (
-        <ul class="news-list">{posts.map((p) => <li><a href={p.path}>{p.title}</a></li>)}</ul>
-      ) : <div set:html={page.html} />}
+  {page.path === '/news/' ? (
+    <section class="page-wrap">
+      <h1 class="news-title">News</h1>
+      <NewsCards />
+    </section>
+  ) : isPost ? (
+    <article class="post">
+      <header class="post-head">
+        <span class="w-badge light-blue">{fmt(page.date)}</span>
+        <h1>{page.title}</h1>
+        {page.thumb && <img class="post-thumb" src={page.thumb} alt="" />}
+      </header>
+      <div class="post-body">
+        {page.tree ? page.tree.map((n: any) => <Node n={n} />) : <div class="w-text" set:html={page.html} />}
+      </div>
     </article>
+  ) : page.tree ? page.tree.map((n: any) => <Node n={n} top />) : (
+    <article class="prose"><h1>{page.title}</h1><div set:html={page.html} /></article>
   )}
 </Base>

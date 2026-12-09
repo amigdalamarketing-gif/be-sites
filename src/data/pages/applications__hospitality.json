@@ -3,6 +3,7 @@
  "title": "Hospitality",
  "type": "page",
  "date": "2026-08-11 07:33:02",
+ "thumb": "",
  "header": "light",
  "seoTitle": null,
  "seoDescription": null,
@@ -289,6 +290,9 @@
        "dir": "column",
        "basis": "20%",
        "justify": "center",
+       "grid": 2,
+       "gridT": null,
+       "gap": "20px 20px",
        "padding": "0 0 0 0",
        "margin": "0 0 0 0",
        "children": [
@@ -721,6 +725,9 @@
       {
        "w": "box",
        "dir": "row",
+       "grid": 2,
+       "gridT": null,
+       "gap": "20px 20px",
        "padding": "0 60px 0 0",
        "margin": "0 0 0 0",
        "children": [

@@ -3,6 +3,7 @@
  "title": "Dealers",
  "type": "page",
  "date": "2026-08-07 14:37:28",
+ "thumb": "",
  "header": "light",
  "seoTitle": null,
  "seoDescription": null,
@@ -57,6 +58,9 @@
    "w": "box",
    "dir": "row",
    "boxed": true,
+   "grid": 3,
+   "gridT": 2,
+   "gap": "20px 20px",
    "padding": "0 0 80px 0",
    "children": [
     {
@@ -237,6 +241,9 @@
    "w": "box",
    "dir": "row",
    "boxed": true,
+   "grid": 3,
+   "gridT": 2,
+   "gap": "20px 20px",
    "padding": "0 0 80px 0",
    "children": [
     {

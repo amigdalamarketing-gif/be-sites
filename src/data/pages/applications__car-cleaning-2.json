@@ -3,6 +3,7 @@
  "title": "Car cleaning",
  "type": "page",
  "date": "2024-11-29 16:15:17",
+ "thumb": "",
  "header": "light",
  "seoTitle": null,
  "seoDescription": null,
@@ -289,6 +290,9 @@
        "dir": "column",
        "basis": "20%",
        "justify": "center",
+       "grid": 2,
+       "gridT": null,
+       "gap": "20px 20px",
        "padding": "0 0 0 0",
        "margin": "0 0 0 0",
        "children": [
@@ -496,7 +500,9 @@
    "dir": "row",
    "boxed": true,
    "justify": "space-evenly",
-   "gap": "0px",
+   "gap": "20px 20px",
+   "grid": 4,
+   "gridT": null,
    "minHeight": "0px",
    "padding": "31px 0 80px 0",
    "margin": "0 0 0 0",
@@ -702,6 +708,9 @@
       {
        "w": "box",
        "dir": "row",
+       "grid": 2,
+       "gridT": null,
+       "gap": "20px 20px",
        "padding": "0 60px 0 0",
        "margin": "0 0 0 0",
        "children": [

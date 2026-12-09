@@ -1,0 +1,17 @@
+---
+import index from '../data/index.json';
+const { limit } = Astro.props;
+const posts = index.filter((p) => p.type === 'post').sort((a, b) => b.date.localeCompare(a.date)).slice(0, limit ?? 99);
+---
+<div class="news-cards">
+  {posts.map((p) => (
+    <a class="news-card" href={p.path}>
+      {p.thumb ? <img src={p.thumb} alt="" loading="lazy" /> : <span class="ph"></span>}
+      <div class="nc-body">
+        <span class="nc-tag">News</span>
+        <h3>{p.title}</h3>
+        <p>{p.excerpt}</p>
+      </div>
+    </a>
+  ))}
+</div>

@@ -4,258 +4,369 @@
   "path": "/applications/healthcare/",
   "title": "Healthcare",
   "type": "page",
-  "elementor": true
+  "elementor": true,
+  "date": "2024-11-29",
+  "thumb": "",
+  "excerpt": ""
  },
  {
   "slug": "applications__janitorial",
   "path": "/applications/janitorial/",
   "title": "Janitorial",
   "type": "page",
-  "elementor": true
+  "elementor": true,
+  "date": "2024-11-29",
+  "thumb": "",
+  "excerpt": ""
  },
  {
   "slug": "applications__restaurant",
   "path": "/applications/restaurant/",
   "title": "Restaurant",
   "type": "page",
-  "elementor": true
+  "elementor": true,
+  "date": "2024-11-29",
+  "thumb": "",
+  "excerpt": ""
  },
  {
   "slug": "applications__car-cleaning-2",
   "path": "/applications/car-cleaning-2/",
   "title": "Car cleaning",
   "type": "page",
-  "elementor": true
+  "elementor": true,
+  "date": "2024-11-29",
+  "thumb": "",
+  "excerpt": ""
  },
  {
   "slug": "products__blue-evolution-s",
   "path": "/products/blue-evolution-s/",
   "title": "BlueEvolution S+",
   "type": "page",
-  "elementor": true
+  "elementor": true,
+  "date": "2024-12-02",
+  "thumb": "",
+  "excerpt": ""
  },
  {
   "slug": "products__blue-evolution-xl",
   "path": "/products/blue-evolution-xl/",
   "title": "BlueEvolution XL+",
   "type": "page",
-  "elementor": true
+  "elementor": true,
+  "date": "2024-12-02",
+  "thumb": "",
+  "excerpt": ""
  },
  {
   "slug": "applications__restaurant-slim",
   "path": "/applications/restaurant-slim/",
   "title": "Restaurant - Slim",
   "type": "page",
-  "elementor": false
+  "elementor": false,
+  "date": "2026-05-21",
+  "thumb": "",
+  "excerpt": ""
  },
  {
   "slug": "news",
   "path": "/news/",
   "title": "News",
   "type": "page",
-  "elementor": false
+  "elementor": false,
+  "date": "2020-02-03",
+  "thumb": "",
+  "excerpt": ""
  },
  {
   "slug": "blueevolution-us",
   "path": "/blueevolution-us/",
   "title": "BlueEvolution US",
   "type": "page",
-  "elementor": true
+  "elementor": true,
+  "date": "2023-03-03",
+  "thumb": "",
+  "excerpt": ""
  },
  {
   "slug": "return-policy",
   "path": "/return-policy/",
   "title": "Return policy",
   "type": "page",
-  "elementor": true
+  "elementor": true,
+  "date": "2024-04-04",
+  "thumb": "",
+  "excerpt": ""
  },
  {
   "slug": "warranty-terms-and-conditions",
   "path": "/warranty-terms-and-conditions/",
   "title": "Warranty Terms and Conditions",
   "type": "page",
-  "elementor": true
+  "elementor": true,
+  "date": "2024-04-04",
+  "thumb": "",
+  "excerpt": ""
  },
  {
   "slug": "applications",
   "path": "/applications/",
   "title": "Applications",
   "type": "page",
-  "elementor": true
+  "elementor": true,
+  "date": "2024-11-28",
+  "thumb": "",
+  "excerpt": ""
  },
  {
   "slug": "applications__food-industry",
   "path": "/applications/food-industry/",
   "title": "Food Industry",
   "type": "page",
-  "elementor": true
+  "elementor": true,
+  "date": "2024-11-28",
+  "thumb": "",
+  "excerpt": ""
  },
  {
   "slug": "blue-evolution",
   "path": "/blue-evolution/",
   "title": "BlueEvolution",
   "type": "page",
-  "elementor": true
+  "elementor": true,
+  "date": "2024-11-29",
+  "thumb": "",
+  "excerpt": ""
  },
  {
   "slug": "products",
   "path": "/products/",
   "title": "Products",
   "type": "page",
-  "elementor": true
+  "elementor": true,
+  "date": "2024-11-29",
+  "thumb": "",
+  "excerpt": ""
  },
  {
   "slug": "dealers",
   "path": "/dealers/",
   "title": "Dealers",
   "type": "page",
-  "elementor": true
+  "elementor": true,
+  "date": "2026-08-07",
+  "thumb": "",
+  "excerpt": ""
  },
  {
   "slug": "applications__transportation",
   "path": "/applications/transportation/",
   "title": "Transportation",
   "type": "page",
-  "elementor": true
+  "elementor": true,
+  "date": "2026-08-10",
+  "thumb": "",
+  "excerpt": ""
  },
  {
   "slug": "applications__school",
   "path": "/applications/school/",
   "title": "School",
   "type": "page",
-  "elementor": true
+  "elementor": true,
+  "date": "2026-08-11",
+  "thumb": "",
+  "excerpt": ""
  },
  {
   "slug": "applications__hospitality",
   "path": "/applications/hospitality/",
   "title": "Hospitality",
   "type": "page",
-  "elementor": true
+  "elementor": true,
+  "date": "2026-08-11",
+  "thumb": "",
+  "excerpt": ""
  },
  {
   "slug": "applications__veterinary",
   "path": "/applications/veterinary/",
   "title": "Veterinary",
   "type": "page",
-  "elementor": true
+  "elementor": true,
+  "date": "2026-08-11",
+  "thumb": "",
+  "excerpt": ""
  },
  {
   "slug": "applications__house-cleaning",
   "path": "/applications/house-cleaning/",
   "title": "House Cleaning",
   "type": "page",
-  "elementor": true
+  "elementor": true,
+  "date": "2026-08-11",
+  "thumb": "",
+  "excerpt": ""
  },
  {
   "slug": "applications__store",
   "path": "/applications/store/",
   "title": "Store",
   "type": "page",
-  "elementor": true
+  "elementor": true,
+  "date": "2026-08-11",
+  "thumb": "",
+  "excerpt": ""
  },
  {
   "slug": "applications__gym-and-wellness",
   "path": "/applications/gym-and-wellness/",
   "title": "Gym and Wellness",
   "type": "page",
-  "elementor": true
+  "elementor": true,
+  "date": "2026-08-11",
+  "thumb": "",
+  "excerpt": ""
  },
  {
   "slug": "applications__industry",
   "path": "/applications/industry/",
   "title": "Industry",
   "type": "page",
-  "elementor": true
+  "elementor": true,
+  "date": "2026-08-11",
+  "thumb": "",
+  "excerpt": ""
  },
  {
   "slug": "applications__craft",
   "path": "/applications/craft/",
   "title": "Craft",
   "type": "page",
-  "elementor": true
+  "elementor": true,
+  "date": "2026-08-11",
+  "thumb": "",
+  "excerpt": ""
  },
  {
   "slug": "products__steam-commander",
   "path": "/products/steam-commander/",
   "title": "Steam Commander",
   "type": "page",
-  "elementor": true
+  "elementor": true,
+  "date": "2026-10-14",
+  "thumb": "",
+  "excerpt": ""
  },
  {
   "slug": "products__limatic",
   "path": "/products/limatic/",
   "title": "Limatic",
   "type": "page",
-  "elementor": true
+  "elementor": true,
+  "date": "2026-10-14",
+  "thumb": "",
+  "excerpt": ""
  },
  {
   "slug": "contact-us",
   "path": "/contact-us/",
   "title": "Contact us",
   "type": "page",
-  "elementor": true
+  "elementor": true,
+  "date": "2024-11-29",
+  "thumb": "",
+  "excerpt": ""
  },
  {
   "slug": "__footer",
   "path": "__footer",
   "title": "Footer",
   "type": "pixfooter",
-  "elementor": true
+  "elementor": true,
+  "date": "2024-12-02",
+  "thumb": "",
+  "excerpt": ""
  },
  {
   "slug": "home",
   "path": "/",
   "title": "Homepage",
   "type": "page",
-  "elementor": true
+  "elementor": true,
+  "date": "2024-12-02",
+  "thumb": "",
+  "excerpt": ""
  },
  {
   "slug": "products__steam-hero",
   "path": "/products/steam-hero/",
   "title": "Steam Hero",
   "type": "page",
-  "elementor": true
+  "elementor": true,
+  "date": "2024-12-02",
+  "thumb": "",
+  "excerpt": ""
  },
  {
   "slug": "blue-evolution-at-issa-show-north-america-2024",
   "path": "/blue-evolution-at-issa-show-north-america-2024/",
   "title": "BlueEvolution at ISSA Show North America 2024!",
   "type": "post",
-  "elementor": true
+  "elementor": true,
+  "date": "2024-12-02",
+  "thumb": "https://blueevolution.biz/wp-content/uploads/2024/12/image.png",
+  "excerpt": "We are thrilled to announce that Blue Evolution will participate in the ISSA Show North America 2024 , the premier event for the cleaning industry!…"
  },
  {
   "slug": "blue-evolution-expands-global-reach-with-new-u-s-headquarters",
   "path": "/blue-evolution-expands-global-reach-with-new-u-s-headquarters/",
   "title": "BlueEvolution Expands Global Reach with New U.S. Headquarters",
   "type": "post",
-  "elementor": false
+  "elementor": false,
+  "date": "2023-06-07",
+  "thumb": "https://blueevolution.biz/wp-content/uploads/2024/12/Screenshot-2024-12-02-alle-16.52.10.png",
+  "excerpt": "Meeting the Rising Demand in North America BlueEvolution, a global leader in sustainable and efficient steam cleaning technology, proudly announces…"
  },
  {
   "slug": "blue-evolution-revolutionizes-hertz-cleaning-operations",
   "path": "/blue-evolution-revolutionizes-hertz-cleaning-operations/",
   "title": "BlueEvolution Revolutionizes Hertz Cleaning Operations",
   "type": "post",
-  "elementor": true
+  "elementor": true,
+  "date": "2024-09-02",
+  "thumb": "https://blueevolution.biz/wp-content/uploads/2024/12/shutterstock_2439227879.jpg",
+  "excerpt": "At Hertz Frankfurt Airport , where 70,000 vehicles are rented annually, the adoption of BlueEvolution’s steam cleaning technology has transformed…"
  },
  {
   "slug": "nationwide-distribution-partnership-in-north-america",
   "path": "/nationwide-distribution-partnership-in-north-america/",
   "title": "Nationwide distribution partnership in North America",
   "type": "post",
-  "elementor": true
+  "elementor": true,
+  "date": "2025-01-01",
+  "thumb": "https://blueevolution.biz/wp-content/uploads/2026/11/bradyplus-us-distribution.jpeg",
+  "excerpt": "BlueEvolution US partnered with BradyPLUS, now Imperial Brady, to distribute our professional steam cleaning systems across the United States and…"
  },
  {
   "slug": "blue-evolution-us-at-the-imperial-brady-2026-partner-conference",
   "path": "/blue-evolution-us-at-the-imperial-brady-2026-partner-conference/",
   "title": "BlueEvolution US at the Imperial Brady 2026 Partner Conference",
   "type": "post",
-  "elementor": true
+  "elementor": true,
+  "date": "2026-08-05",
+  "thumb": "https://blueevolution.biz/wp-content/uploads/2026/08/Screenshot-2026-11-20-alle-17.23.44.png",
+  "excerpt": "In Las Vegas, BlueEvolution US joined the Imperial Brady 2026 Partner Conference, which brought together distributors, sales representatives and…"
  },
  {
   "slug": "blue-evolution-us-at-issa-show-north-america-2026",
   "path": "/blue-evolution-us-at-issa-show-north-america-2026/",
   "title": "BlueEvolution US at ISSA Show North America 2026",
   "type": "post",
-  "elementor": true
+  "elementor": true,
+  "date": "2026-11-20",
+  "thumb": "https://blueevolution.biz/wp-content/uploads/2026/11/Screenshot-2026-11-20-alle-17.24.57.png",
+  "excerpt": "BlueEvolution US took part in ISSA Show North America 2026 in Las Vegas, one of the main meeting points for the cleaning industry. The team met…"
  }
 ]
