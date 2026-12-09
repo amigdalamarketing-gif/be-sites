@@ -64,7 +64,8 @@ h4 { font-size: 26px; } h5 { font-size: 21px; } h6 { font-size: 16px; }
 @media (max-width: 1024px) { .box.grid { grid-template-columns: repeat(var(--gt), minmax(0, 1fr)) !important; } }
 @media (max-width: 767px) { .box.grid { grid-template-columns: 1fr !important; } }
 .box.top { width: 100%; }
-.box > .box { width: var(--basis, 100%); flex: 0 1 auto; }
+.box > .box { flex: 1 1 0; }
+.box > .box.has-basis { flex: 0 1 var(--basis); max-width: var(--basis); }
 .box.boxed > *:not(.overlay):not(.bgvideo) { max-width: var(--max); }
 .box.top:not([style*="padding"]) { padding: 60px 20px; }
 .box.top { padding-left: max(20px, calc((100% - var(--max)) / 2)) !important; padding-right: max(20px, calc((100% - var(--max)) / 2)) !important; }

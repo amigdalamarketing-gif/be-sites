@@ -52,7 +52,7 @@ const formHtml = (h: string) => h?.replace(/\[display-map[^\]]*\]/g, '<img class
 const isDark = '';
 ---
 {n.w === 'box' && (
-  <div class={`box${n.basis && !top ? ' has-basis' : ''}${n.grid ? ' grid' : ''}${n.boxed ? ' boxed' : ''}${top ? ' top' : ''}${n.cls ? ' ' + n.cls : ''} ${hideCls}${isDark}`} id={n.anchor} style={boxStyle(n)}>
+  <div class={`box${n.basis && !top && parseFloat(n.basis) < 95 ? ' has-basis' : ''}${n.grid ? ' grid' : ''}${n.boxed ? ' boxed' : ''}${top ? ' top' : ''}${n.cls ? ' ' + n.cls : ''} ${hideCls}${isDark}`} id={n.anchor} style={boxStyle(n)}>
     {n.divider && <span class="divider-top" style={`background:${n.divider}`}></span>}
     {n.bg?.video && <video class="bgvideo" src={n.bg.video} autoplay muted loop playsinline></video>}
     {n.overlay && <span class="overlay" style={`background:${n.overlay.gradient || n.overlay.color || 'transparent'};opacity:${n.overlay.opacity ?? 0.5}`}></span>}
