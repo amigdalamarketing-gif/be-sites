@@ -45,6 +45,13 @@ const path = Astro.url.pathname;
     const hdr = document.querySelector('.site-header');
     const onScroll = () => hdr.classList.toggle('stuck', window.scrollY > 80);
     addEventListener('scroll', onScroll, { passive: true }); onScroll();
+    document.querySelectorAll('.w-carousel').forEach((c) => {
+      const t = c.querySelector('.car-track');
+      const step = () => t.querySelector('.car-item').offsetWidth + 20;
+      c.querySelector('.prev').addEventListener('click', () => t.scrollBy({ left: -step(), behavior: 'smooth' }));
+      c.querySelector('.next').addEventListener('click', () => t.scrollBy({ left: step(), behavior: 'smooth' }));
+      setInterval(() => { if (c.matches(':hover')) return; const end = t.scrollLeft + t.clientWidth >= t.scrollWidth - 5; t.scrollTo({ left: end ? 0 : t.scrollLeft + step(), behavior: 'smooth' }); }, 3000);
+    });
     document.querySelectorAll('.rotator').forEach((r) => {
       const w = [...r.children]; let i = 0;
       setInterval(() => { w[i].classList.remove('on'); i = (i + 1) % w.length; w[i].classList.add('on'); }, 2500);

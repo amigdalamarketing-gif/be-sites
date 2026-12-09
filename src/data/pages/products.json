@@ -40,8 +40,246 @@
    "margin": "0 0 80px 0",
    "children": [
     {
-     "w": "unknown",
-     "type": "pix-template-carousel"
+     "w": "carousel",
+     "items": [
+      {
+       "title": "Be S+",
+       "tree": [
+        {
+         "w": "box",
+         "dir": "column",
+         "justify": "flex-end",
+         "children": [
+          {
+           "w": "image",
+           "src": "https://blueevolution.biz/wp-content/uploads/2024/12/be-s.png",
+           "alt": "",
+           "iw": null,
+           "href": "/products/blue-evolution-s/",
+           "align": null,
+           "mono": false
+          },
+          {
+           "w": "heading",
+           "text": "BlueEvolution S+",
+           "tag": "h4",
+           "align": "left",
+           "color": null,
+           "fs": null
+          },
+          {
+           "w": "list",
+           "items": [
+            "Steam at 184°C / 363°F ",
+            "Pressure at 10 bar / 145 PSI",
+            "Touchscreen & Water Filtration"
+           ]
+          },
+          {
+           "w": "button",
+           "text": "See this product",
+           "href": "/products/blue-evolution-s/",
+           "style": "solid",
+           "color": "white",
+           "align": null
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Steam Hero",
+       "tree": [
+        {
+         "w": "box",
+         "dir": "column",
+         "justify": "flex-end",
+         "children": [
+          {
+           "w": "image",
+           "src": "https://blueevolution.biz/wp-content/uploads/2024/12/steam-hero.png",
+           "alt": "",
+           "iw": null,
+           "href": "/products/steam-hero/",
+           "align": null,
+           "mono": false
+          },
+          {
+           "w": "heading",
+           "text": "Steam Hero",
+           "tag": "h4",
+           "align": "left",
+           "color": null,
+           "fs": null
+          },
+          {
+           "w": "list",
+           "items": [
+            "Steam at 184°C / 363°F ",
+            "Pressure at 10 bar / 145 PSI",
+            "Up to 8 liters / 2,1 US gal"
+           ]
+          },
+          {
+           "w": "button",
+           "text": "See this product",
+           "href": "/products/steam-hero/",
+           "style": "solid",
+           "color": "white",
+           "align": null
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Be XL+",
+       "tree": [
+        {
+         "w": "box",
+         "dir": "column",
+         "justify": "flex-end",
+         "children": [
+          {
+           "w": "image",
+           "src": "https://blueevolution.biz/wp-content/uploads/2024/12/be-xl.png",
+           "alt": "",
+           "iw": null,
+           "href": "/products/blue-evolution-xl/",
+           "align": null,
+           "mono": false
+          },
+          {
+           "w": "heading",
+           "text": "BlueEvolution XL+",
+           "tag": "h4",
+           "align": "left",
+           "color": null,
+           "fs": null
+          },
+          {
+           "w": "list",
+           "items": [
+            "Steam at 184°C / 363°F ",
+            "Pressure at 10 bar / 145 PSI",
+            "Touchscreen & Water Filtration"
+           ]
+          },
+          {
+           "w": "button",
+           "text": "See this product",
+           "href": "/products/blue-evolution-xl/",
+           "style": "solid",
+           "color": "white",
+           "align": null
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Steam Commander",
+       "tree": [
+        {
+         "w": "box",
+         "dir": "column",
+         "justify": "flex-end",
+         "children": [
+          {
+           "w": "image",
+           "src": "https://blueevolution.biz/wp-content/uploads/2026/10/commander-qvl7juzh14kkanmv2kpio1vzjo9oqga8qwvju8g1gw.png",
+           "alt": "",
+           "iw": null,
+           "href": "/products/steam-commander/",
+           "align": null,
+           "mono": false
+          },
+          {
+           "w": "heading",
+           "text": "Steam Commander",
+           "tag": "h4",
+           "align": "left",
+           "color": null,
+           "fs": null
+          },
+          {
+           "w": "list",
+           "items": [
+            "High-temperature dry steam up to 184°C at 10 bar",
+            "20-liter water tank with automatic refill system",
+            "Powerful industrial steam cleaner with 400 g/min steam flow rate"
+           ]
+          },
+          {
+           "w": "button",
+           "text": "See this product",
+           "href": "/products/steam-commander/",
+           "style": "solid",
+           "color": "white",
+           "align": null
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Limatic",
+       "tree": [
+        {
+         "w": "box",
+         "dir": "column",
+         "justify": "flex-end",
+         "children": [
+          {
+           "w": "box",
+           "dir": "column",
+           "boxed": true,
+           "justify": "flex-end",
+           "minHeight": "480px",
+           "padding": "0 0 0 0",
+           "margin": "0 0 0 0",
+           "children": [
+            {
+             "w": "image",
+             "padding": "6px 0 36px 0",
+             "src": "https://blueevolution.biz/wp-content/uploads/2026/10/limatic-qqk6khweuvauolqanitc4ev0vdtf3nfmoh7rmp1v9c-e1791985907149.png",
+             "alt": "",
+             "iw": null,
+             "href": "/products/limatic/",
+             "align": null,
+             "mono": false
+            }
+           ]
+          },
+          {
+           "w": "heading",
+           "text": "Limatic",
+           "tag": "h4",
+           "align": "left",
+           "color": null,
+           "fs": null
+          },
+          {
+           "w": "list",
+           "items": [
+            "High-temperature steam up to 162°C ",
+            "RAIN SYSTEM water filtration",
+            "Continuous refill system"
+           ]
+          },
+          {
+           "w": "button",
+           "text": "See this product",
+           "href": "/products/limatic/",
+           "style": "solid",
+           "color": "white",
+           "align": null
+          }
+         ]
+        }
+       ]
+      }
+     ]
     }
    ]
   },

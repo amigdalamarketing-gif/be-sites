@@ -318,6 +318,7 @@
      "children": [
       {
        "w": "heading",
+       "bold": true,
        "text": "Transforming Every Business",
        "tag": "h2",
        "align": "left",

@@ -139,3 +139,13 @@ h4 { font-size: 26px; } h5 { font-size: 21px; } h6 { font-size: 16px; }
 .post-thumb { width: 100%; border-radius: 10px; margin: 0 auto; }
 .post-body .box { padding-left: 0; padding-right: 0; }
 .post-body h2, .post-body h3, .post-body h4 { color: #4172ac; }
+
+/* Carosello prodotti */
+.w-carousel { position: relative; width: 100%; }
+.car-track { display: grid; grid-auto-flow: column; grid-auto-columns: calc((100% - 40px) / 3); gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+.car-track::-webkit-scrollbar { display: none; }
+.car-item { scroll-snap-align: start; }
+.car-item > .box { padding: 0; }
+.car-btn { position: absolute; top: 40%; z-index: 2; width: 37px; height: 37px; border-radius: 50%; border: 2px solid #f8f9fa; background: #e6e6e6; font-size: 22px; line-height: 1; cursor: pointer; color: var(--ink); }
+.car-btn.prev { left: -50px; } .car-btn.next { right: -50px; }
+@media (max-width: 900px) { .car-track { grid-auto-columns: 85%; } .car-btn { display: none; } }
