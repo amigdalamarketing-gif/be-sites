@@ -184,3 +184,13 @@ h4 { font-size: 26px; } h5 { font-size: 21px; } h6 { font-size: 16px; }
 .w-social { display: flex; gap: 12px; }
 .w-social a { display: inline-flex; width: 40px; height: 40px; border-radius: 50%; align-items: center; justify-content: center; color: #fff; background: rgba(255,255,255,.15); }
 .w-social a:hover { background: rgba(255,255,255,.3); }
+
+/* Footer */
+.btn-plain { font-weight: 700; font-size: 15px; text-decoration: none; display: inline-block; padding: 4px 0; }
+.btn-plain:hover { text-decoration: underline; }
+.w-text img.alignleft { float: left; margin: 0 12px 0 0; width: 32px; height: auto; }
+.site-footer h6 { font-family: var(--head-font); font-size: 20px; line-height: 1.2; margin: 0 0 18px; color: #fff; overflow: hidden; }
+.site-footer .w-text { font-size: 15px; color: #fff; }
+.site-footer .w-text p { margin: 0 0 .5em; }
+.site-footer > .box:last-child .w-text { font-size: 13px; }
+.site-footer a { color: #fff; }

@@ -67,7 +67,9 @@ const isDark = '';
 {n.w === 'badge' && <div class={`w-badge-wrap ${hideCls}`} style={wStyle(n)}><span class={`w-badge ${n.bgc || ''}`} style={col(n.color) && col(n.color) !== 'var(--secondary)' ? `color:${col(n.color)}` : ''} set:html={n.text} /></div>}
 {n.w === 'button' && (
   <div class={`w-btn-wrap ${hideCls}`} style={wStyle(n)}>
-    <a class={`btn ${n.style === 'underline' ? 'btn-link' : ''}`} href={n.href || '#'}>{n.text} <span aria-hidden="true">→</span></a>
+    {n.style === 'underline'
+      ? <a class="btn-plain" href={n.href || '#'} style={col(n.color) ? `color:${col(n.color)}` : ''}>{n.text}</a>
+      : <a class="btn" href={n.href || '#'}>{n.text} <span aria-hidden="true">→</span></a>}
   </div>
 )}
 {n.w === 'image' && n.src && (
