@@ -34,6 +34,7 @@
         "mobile"
        ],
        "order": -1,
+       "bold": true,
        "text": "Solutions for workshops, laboratories, craft businesses, and technical work environments",
        "align": "left",
        "bgc": "light-opacity-5",
@@ -41,6 +42,7 @@
       },
       {
        "w": "heading",
+       "bold": true,
        "words": [
         "faster",
         "safer",
@@ -230,6 +232,7 @@
        "margin": "50px 0 0 0",
        "order": -1,
        "anchor": "video",
+       "bold": true,
        "text": "Professional cleaning for craft and laboratory environments",
        "align": "center",
        "bgc": "gradient-primary-light",
@@ -238,6 +241,7 @@
       {
        "w": "heading",
        "padding": "0 60px 0 60px",
+       "bold": true,
        "text": "Precision cleaning for demanding workspaces",
        "tag": "h2",
        "align": "center",
@@ -493,6 +497,7 @@
      "w": "badge",
      "order": -1,
      "self": "flex-start",
+     "bold": true,
      "text": "How our steam cleaners simplify your daily cleaning routine",
      "align": "left",
      "bgc": "gradient-primary-light",
@@ -718,6 +723,7 @@
        "w": "badge",
        "margin": "0 0 0 0",
        "order": -1,
+       "bold": true,
        "text": "Power Steam to Business",
        "align": "left",
        "bgc": "gradient-primary-light",
@@ -810,6 +816,7 @@
        "w": "badge",
        "margin": "0 0 0 0",
        "order": -1,
+       "bold": true,
        "text": "News",
        "align": "left",
        "bgc": "gradient-primary-light",

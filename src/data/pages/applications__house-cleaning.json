@@ -34,6 +34,7 @@
         "mobile"
        ],
        "order": -1,
+       "bold": true,
        "text": "Steam cleaning solutions for your home",
        "align": "left",
        "bgc": "light-opacity-5",
@@ -41,6 +42,7 @@
       },
       {
        "w": "heading",
+       "bold": true,
        "words": [
         "A simpler routine."
        ],
@@ -226,6 +228,7 @@
        "w": "badge",
        "margin": "50px 0 0 0",
        "order": -1,
+       "bold": true,
        "text": "A smarter way to clean your home",
        "align": "center",
        "bgc": "gradient-primary-light",
@@ -233,6 +236,7 @@
       },
       {
        "w": "heading",
+       "bold": true,
        "text": "More than clean surfaces. <br>A home that feels clean.",
        "tag": "h2",
        "align": "",
@@ -489,6 +493,7 @@
      "w": "badge",
      "order": -1,
      "self": "flex-start",
+     "bold": true,
      "text": "How our steam cleaners simplify your daily cleaning routine",
      "align": "left",
      "bgc": "gradient-primary-light",
@@ -730,6 +735,7 @@
        "w": "badge",
        "margin": "0 0 0 0",
        "order": -1,
+       "bold": true,
        "text": "Power Steam for Your Home",
        "align": "left",
        "bgc": "gradient-primary-light",
@@ -822,6 +828,7 @@
        "w": "badge",
        "margin": "0 0 0 0",
        "order": -1,
+       "bold": true,
        "text": "News",
        "align": "left",
        "bgc": "gradient-primary-light",

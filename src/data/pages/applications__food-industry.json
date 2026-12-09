@@ -34,6 +34,7 @@
         "mobile"
        ],
        "order": -1,
+       "bold": true,
        "text": "Solutions for food suppliers, processors, and retail chains",
        "align": "left",
        "bgc": "light-opacity-5",
@@ -41,6 +42,7 @@
       },
       {
        "w": "heading",
+       "bold": true,
        "words": [
         "faster",
         "safer",
@@ -230,6 +232,7 @@
        "margin": "50px 0 0 0",
        "order": -1,
        "anchor": "video",
+       "bold": true,
        "text": "Professional cleaning for food production environments",
        "align": "center",
        "bgc": "gradient-primary-light",
@@ -237,6 +240,7 @@
       },
       {
        "w": "heading",
+       "bold": true,
        "text": "Cleaner processes. <br>More efficient production.",
        "tag": "h2",
        "align": "",
@@ -492,6 +496,7 @@
      "w": "badge",
      "order": -1,
      "self": "flex-start",
+     "bold": true,
      "text": "How our steam cleaners simplify your daily cleaning routine",
      "align": "left",
      "bgc": "gradient-primary-light",
@@ -717,6 +722,7 @@
        "w": "badge",
        "margin": "0 0 0 0",
        "order": -1,
+       "bold": true,
        "text": "Power Steam to Business",
        "align": "left",
        "bgc": "gradient-primary-light",
@@ -809,6 +815,7 @@
        "w": "badge",
        "margin": "0 0 0 0",
        "order": -1,
+       "bold": true,
        "text": "News",
        "align": "left",
        "bgc": "gradient-primary-light",

@@ -173,6 +173,7 @@
      "children": [
       {
        "w": "heading",
+       "bold": true,
        "text": "Join the BlueEvolution",
        "tag": "h2",
        "align": "",

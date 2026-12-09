@@ -31,6 +31,7 @@
       {
        "w": "badge",
        "order": -1,
+       "bold": true,
        "text": "Solutions for restaurant hygiene and food safety compliance",
        "align": "left",
        "bgc": "light-opacity-5",
@@ -38,6 +39,7 @@
       },
       {
        "w": "heading",
+       "bold": true,
        "words": [
         "faster",
         "safer",
@@ -228,6 +230,7 @@
        "w": "badge",
        "margin": "50px 0 0 0",
        "order": -1,
+       "bold": true,
        "text": "Professional cleaning for restaurant environments",
        "align": "center",
        "bgc": "gradient-primary-light",
@@ -235,6 +238,7 @@
       },
       {
        "w": "heading",
+       "bold": true,
        "text": "Changing the game in cleaning",
        "tag": "h2",
        "align": "",
@@ -491,6 +495,7 @@
      "w": "badge",
      "order": -1,
      "self": "flex-start",
+     "bold": true,
      "text": "How our steam cleaners simplify your kitchen cleaning checklist",
      "align": "left",
      "bgc": "gradient-primary-light",
@@ -732,6 +737,7 @@
        "w": "badge",
        "margin": "0 0 0 0",
        "order": -1,
+       "bold": true,
        "text": "Power Steam to Business",
        "align": "left",
        "bgc": "gradient-primary-light",
@@ -824,6 +830,7 @@
        "w": "badge",
        "margin": "0 0 0 0",
        "order": -1,
+       "bold": true,
        "text": "News",
        "align": "left",
        "bgc": "gradient-primary-light",

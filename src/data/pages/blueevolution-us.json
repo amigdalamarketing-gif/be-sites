@@ -46,6 +46,7 @@
       {
        "w": "heading",
        "margin": "0 0 -15px 0",
+       "bold": true,
        "text": "State of the art Steam Cleaning",
        "tag": "h2",
        "align": "left",
@@ -218,6 +219,7 @@
       {
        "w": "heading",
        "margin": "50px 0 -15px 0",
+       "bold": true,
        "text": "The FIRST and ONLY steam cleaner listed by NSF for safety and performance",
        "tag": "h3",
        "align": "left",
@@ -754,6 +756,7 @@
      "children": [
       {
        "w": "heading",
+       "bold": true,
        "words": [
         "RISKS",
         "WATER",
@@ -1131,6 +1134,7 @@
       {
        "w": "heading",
        "margin": "0 0 -5px 0",
+       "bold": true,
        "text": "NO Comparison is Possible",
        "tag": "h3",
        "align": "left",
@@ -1179,6 +1183,7 @@
       {
        "w": "heading",
        "margin": "0 0 50px 0",
+       "bold": true,
        "text": "Blue Evolution Products for USA",
        "tag": "h3",
        "align": "left",
@@ -1202,6 +1207,7 @@
       {
        "w": "heading",
        "margin": "-10px 0 0 0",
+       "bold": true,
        "text": "STEAM DISCOVERY",
        "tag": "h2",
        "align": "left",
@@ -1241,6 +1247,7 @@
       {
        "w": "heading",
        "margin": "-10px 0 0 0",
+       "bold": true,
        "text": "STEAM HERO",
        "tag": "h2",
        "align": "left",
@@ -1280,6 +1287,7 @@
       {
        "w": "heading",
        "margin": "-10px 0 0 0",
+       "bold": true,
        "text": "BLUE EVOLUTION S+",
        "tag": "h2",
        "align": "left",
@@ -1327,6 +1335,7 @@
       {
        "w": "heading",
        "margin": "60px 0 0 0",
+       "bold": true,
        "text": "Request Blue Evolution Catalog for US market",
        "tag": "h2",
        "align": "left",
@@ -1383,6 +1392,7 @@
       {
        "w": "heading",
        "margin": "0 0 -15px 0",
+       "bold": true,
        "text": "The cleaning process is simple: no bags or dirt deposits",
        "tag": "h3",
        "align": "left",
@@ -1391,6 +1401,7 @@
       {
        "w": "heading",
        "margin": "0 0 -15px 0",
+       "bold": true,
        "text": "NO DIRT GERMS DEPOSITS, JUST WATER!",
        "tag": "h5",
        "align": "left",
@@ -1481,6 +1492,7 @@
       {
        "w": "heading",
        "margin": "0 0 -15px 0",
+       "bold": true,
        "text": "Vaporize and suck up any dirt, bacteria and viruses with a filter where tap water is enough! REDUCE CROSS CONTAMINATION!",
        "tag": "h5",
        "align": "left",
@@ -1513,6 +1525,7 @@
       {
        "w": "heading",
        "margin": "0 0 -5px 0",
+       "bold": true,
        "text": "Why Blue Evolution is different?",
        "tag": "h3",
        "align": "left",
@@ -1547,6 +1560,7 @@
       {
        "w": "heading",
        "margin": "0 0 -15px 0",
+       "bold": true,
        "text": "BlueEvolution US",
        "tag": "h3",
        "align": "left",

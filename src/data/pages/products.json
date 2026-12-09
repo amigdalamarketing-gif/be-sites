@@ -17,6 +17,7 @@
      "w": "badge",
      "margin": "100px 0 0 0",
      "order": -1,
+     "bold": true,
      "text": "Best Steam & Vacuum Solutions for Commercial Cleaning Companies",
      "align": "center",
      "bgc": "gradient-primary-light",
@@ -25,6 +26,7 @@
     {
      "w": "heading",
      "margin": "0 0 0 0",
+     "bold": true,
      "text": "Advanced Vacuum Steam Cleaners",
      "tag": "h2",
      "align": "center",
@@ -61,6 +63,7 @@
           },
           {
            "w": "heading",
+           "bold": true,
            "text": "BlueEvolution S+",
            "tag": "h4",
            "align": "left",
@@ -106,6 +109,7 @@
           },
           {
            "w": "heading",
+           "bold": true,
            "text": "Steam Hero",
            "tag": "h4",
            "align": "left",
@@ -151,6 +155,7 @@
           },
           {
            "w": "heading",
+           "bold": true,
            "text": "BlueEvolution XL+",
            "tag": "h4",
            "align": "left",
@@ -196,6 +201,7 @@
           },
           {
            "w": "heading",
+           "bold": true,
            "text": "Steam Commander",
            "tag": "h4",
            "align": "left",
@@ -253,6 +259,7 @@
           },
           {
            "w": "heading",
+           "bold": true,
            "text": "Limatic",
            "tag": "h4",
            "align": "left",
@@ -297,6 +304,7 @@
       {
        "w": "heading",
        "padding": "0 0 10px 0",
+       "bold": true,
        "text": "BeBelt  More Accessories, More Flexibility",
        "tag": "h2",
        "align": "left",

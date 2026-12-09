@@ -24,6 +24,7 @@
       {
        "w": "heading",
        "padding": "0 0 10px 0",
+       "bold": true,
        "text": "BlueEvolution  steam vacuum cleaners  solve diverse cleaning needs",
        "tag": "h3",
        "align": "left",
@@ -33,6 +34,7 @@
        "w": "badge",
        "margin": "20px 0 0 0",
        "order": -1,
+       "bold": true,
        "text": "Applications",
        "align": "left",
        "bgc": "gradient-primary-light",
@@ -153,6 +155,7 @@
      "w": "badge",
      "margin": "50px 0 0 0",
      "order": -1,
+     "bold": true,
      "text": "Versatile solutions for any business application",
      "align": "center",
      "bgc": "gradient-primary-light",
@@ -160,6 +163,7 @@
     },
     {
      "w": "heading",
+     "bold": true,
      "text": "Changing the game in cleaning",
      "tag": "h2",
      "align": "",

@@ -78,6 +78,7 @@
           {
            "w": "badge",
            "margin": "0 0 0 0",
+           "bold": true,
            "text": "Steam & Vacuum Cleaner",
            "align": null,
            "bgc": null,
@@ -86,6 +87,7 @@
           {
            "w": "heading",
            "margin": "-5px 0 -15px 0",
+           "bold": true,
            "text": "Limatic",
            "tag": "h2",
            "align": "left",
@@ -133,6 +135,7 @@
           {
            "w": "heading",
            "margin": "-5px 0 -15px 0",
+           "bold": true,
            "text": "Steam & Vacuum in One Step",
            "tag": "h5",
            "align": "left",
@@ -157,6 +160,7 @@
           {
            "w": "heading",
            "margin": "-5px 0 -15px 0",
+           "bold": true,
            "text": "Advanced Water Filtration",
            "tag": "h5",
            "align": "left",
@@ -181,6 +185,7 @@
           {
            "w": "heading",
            "margin": "-5px 0 -15px 0",
+           "bold": true,
            "text": "Designed for Everyday Convenience",
            "tag": "h5",
            "align": "left",

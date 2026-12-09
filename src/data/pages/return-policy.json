@@ -23,6 +23,7 @@
       {
        "w": "heading",
        "margin": "0 0 50px 0",
+       "bold": true,
        "text": "Return Policy",
        "tag": "h3",
        "align": "left",
@@ -46,6 +47,7 @@
       {
        "w": "heading",
        "margin": "-10px 0 0 0",
+       "bold": true,
        "text": "Policy Details and Exclusions",
        "tag": "h2",
        "align": "left",
@@ -62,6 +64,7 @@
       {
        "w": "heading",
        "margin": "-10px 0 0 0",
+       "bold": true,
        "text": "Customer will still be responsible for the following charges:",
        "tag": "h2",
        "align": "left",
@@ -93,6 +96,7 @@
       {
        "w": "heading",
        "margin": "0 0 -15px 0",
+       "bold": true,
        "text": "BlueEvolution US",
        "tag": "h3",
        "align": "left",

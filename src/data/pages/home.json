@@ -33,6 +33,7 @@
         "mobile"
        ],
        "order": -1,
+       "bold": true,
        "text": "Producers of professional steam vacuum cleaners",
        "align": "left",
        "bgc": "light-opacity-5",
@@ -41,6 +42,7 @@
       {
        "w": "heading",
        "margin": "0 0 0 0",
+       "bold": true,
        "words": [
         "Food Industry",
         "Janitorial",
@@ -109,6 +111,7 @@
        "w": "heading",
        "margin": "0 0 0 0",
        "padding": "0 0 10px 0",
+       "bold": true,
        "text": "Most advanced  steam vacuum cleaners  on the market.",
        "tag": "h2",
        "align": "left",
@@ -118,6 +121,7 @@
        "w": "badge",
        "margin": "150px 0 0 0",
        "order": -1,
+       "bold": true,
        "text": "Products for cleaning",
        "align": "left",
        "bgc": "gradient-primary-light",
@@ -178,6 +182,7 @@
      "w": "badge",
      "margin": "50px 0 0 0",
      "order": -1,
+     "bold": true,
      "text": "Commercial partners worldwide",
      "align": "center",
      "bgc": "gradient-primary-light",
@@ -185,6 +190,7 @@
     },
     {
      "w": "heading",
+     "bold": true,
      "text": "A Global Network of Partners",
      "tag": "h2",
      "align": "",
@@ -328,6 +334,7 @@
        "w": "badge",
        "margin": "0 0 0 0",
        "order": -1,
+       "bold": true,
        "text": "Cleaning solutions across industries",
        "align": "left",
        "bgc": "gradient-primary-light",
@@ -393,6 +400,7 @@
      "w": "badge",
      "margin": "50px 0 0 0",
      "order": -1,
+     "bold": true,
      "text": "Versatile solutions for any business application",
      "align": "center",
      "bgc": "gradient-primary-light",
@@ -400,6 +408,7 @@
     },
     {
      "w": "heading",
+     "bold": true,
      "text": "Changing the game in cleaning",
      "tag": "h2",
      "align": "",

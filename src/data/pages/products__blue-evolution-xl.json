@@ -78,6 +78,7 @@
           {
            "w": "badge",
            "margin": "0 0 0 0",
+           "bold": true,
            "text": "Steam & Vacuum Cleaner with UVC light",
            "align": null,
            "bgc": null,
@@ -86,6 +87,7 @@
           {
            "w": "heading",
            "margin": "-5px 0 -15px 0",
+           "bold": true,
            "text": "BlueEvolution XL+",
            "tag": "h2",
            "align": "left",
@@ -133,6 +135,7 @@
           {
            "w": "heading",
            "margin": "-5px 0 -15px 0",
+           "bold": true,
            "text": "Maximum Wattage, Ultimate Performance",
            "tag": "h5",
            "align": "left",
@@ -157,6 +160,7 @@
           {
            "w": "heading",
            "margin": "-5px 0 -15px 0",
+           "bold": true,
            "text": "Steam ready in Just Two Minutes \n",
            "tag": "h5",
            "align": "left",
@@ -181,6 +185,7 @@
           {
            "w": "heading",
            "margin": "-5px 0 -15px 0",
+           "bold": true,
            "text": "Hard Cleaning, Smarter Solutions",
            "tag": "h5",
            "align": "left",

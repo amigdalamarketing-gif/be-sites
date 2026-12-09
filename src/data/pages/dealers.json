@@ -25,6 +25,7 @@
        "margin": "20px 0 0 0",
        "order": -1,
        "self": "center",
+       "bold": true,
        "text": "Global reach, local expertise",
        "align": "left",
        "bgc": "gradient-primary-light",
@@ -32,6 +33,7 @@
       },
       {
        "w": "heading",
+       "bold": true,
        "text": "BlueEvolution: 3 headquarters and a worldwide dealer network",
        "tag": "h2",
        "align": "center",
@@ -223,6 +225,7 @@
    "children": [
     {
      "w": "heading",
+     "bold": true,
      "text": "Our main dealers",
      "tag": "h2",
      "align": "center",
@@ -234,6 +237,7 @@
      "margin": "20px 0 0 0",
      "order": -1,
      "self": "center",
+     "bold": true,
      "text": "A worldwide presence",
      "align": "left",
      "bgc": "gradient-primary-light",

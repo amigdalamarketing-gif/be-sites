@@ -23,6 +23,7 @@
       {
        "w": "heading",
        "margin": "0 0 50px 0",
+       "bold": true,
        "text": "Warranty Terms and Conditions",
        "tag": "h3",
        "align": "left",
@@ -46,6 +47,7 @@
       {
        "w": "heading",
        "margin": "-10px 0 0 0",
+       "bold": true,
        "text": "SERVICE AND SUPPORT",
        "tag": "h2",
        "align": "left",
@@ -62,6 +64,7 @@
       {
        "w": "heading",
        "margin": "-10px 0 0 0",
+       "bold": true,
        "text": "Warranty",
        "tag": "h2",
        "align": "left",
@@ -78,6 +81,7 @@
       {
        "w": "heading",
        "margin": "-10px 0 0 0",
+       "bold": true,
        "text": "Warranty is Void:",
        "tag": "h2",
        "align": "left",
@@ -109,6 +113,7 @@
       {
        "w": "heading",
        "margin": "0 0 -15px 0",
+       "bold": true,
        "text": "BlueEvolution US",
        "tag": "h3",
        "align": "left",
