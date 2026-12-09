@@ -1,0 +1,864 @@
+{
+ "path": "/applications/craft/",
+ "title": "Craft",
+ "type": "page",
+ "date": "2026-08-11 13:15:15",
+ "seoTitle": null,
+ "seoDescription": null,
+ "tree": [
+  {
+   "w": "box",
+   "dir": "row",
+   "padding": "150px 0 50px 0",
+   "bg": {
+    "image": "https://blueevolution.biz/wp-content/uploads/2026/08/devin-berko-ngLt4Y1vI_Q-unsplash-scaled.jpg",
+    "position": "bottom center"
+   },
+   "overlay": {
+    "gradient": "linear-gradient(120deg, #FFFFFF, #FFFFFF00)",
+    "opacity": 1
+   },
+   "children": [
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "50%",
+     "children": [
+      {
+       "w": "badge",
+       "hide": [
+        "mobile"
+       ],
+       "text": "Solutions for workshops, laboratories, craft businesses, and technical work environments",
+       "align": "left"
+      },
+      {
+       "w": "heading",
+       "words": [
+        "faster",
+        "safer",
+        "easier",
+        "greener",
+        "quicker"
+       ],
+       "text": "Craft and laboratory cleaning made",
+       "tag": "h2",
+       "align": "left",
+       "color": "gradient-primary"
+      },
+      {
+       "w": "button",
+       "margin": "0 0 0 0",
+       "text": "Discover the power of Steam Cleaning",
+       "href": "#video",
+       "style": "solid",
+       "color": "gradient-primary",
+       "align": null
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "children": []
+    }
+   ]
+  },
+  {
+   "w": "box",
+   "dir": "row",
+   "padding": "40px 0 0 0",
+   "children": [
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "50%",
+     "margin": "-15px 0 0 0",
+     "children": [
+      {
+       "w": "heading",
+       "margin": "0 0 0 0",
+       "text": "Key advantages of steam cleaning for craft and laboratory environments",
+       "tag": "h5",
+       "align": "left",
+       "color": "gradient-primary"
+      },
+      {
+       "w": "list",
+       "items": [
+        "Save 93% water compared to standard cleaning",
+        "Precise cleaning of equipment, tools and work surfaces.",
+        "Cut cleaning time by 70% with simple procedures"
+       ]
+      },
+      {
+       "w": "box",
+       "dir": "row",
+       "basis": "84.644%",
+       "margin": "-20px 0 0 0",
+       "children": [
+        {
+         "w": "box",
+         "dir": "row",
+         "basis": "20%",
+         "children": [
+          {
+           "w": "image",
+           "src": "https://blueevolution.biz/wp-content/uploads/2024/11/nsf-certification.png",
+           "alt": "",
+           "iw": null,
+           "href": null,
+           "align": null,
+           "mono": false
+          }
+         ]
+        },
+        {
+         "w": "box",
+         "dir": "row",
+         "basis": "20%",
+         "children": [
+          {
+           "w": "image",
+           "src": "https://blueevolution.biz/wp-content/uploads/2024/11/haccp-1.png",
+           "alt": "",
+           "iw": null,
+           "href": null,
+           "align": null,
+           "mono": false
+          }
+         ]
+        },
+        {
+         "w": "box",
+         "dir": "row",
+         "basis": "20%",
+         "children": [
+          {
+           "w": "image",
+           "src": "https://blueevolution.biz/wp-content/uploads/2024/11/tuv-sud-1.png",
+           "alt": "",
+           "iw": null,
+           "href": null,
+           "align": null,
+           "mono": false
+          }
+         ]
+        },
+        {
+         "w": "box",
+         "dir": "row",
+         "basis": "20%",
+         "children": [
+          {
+           "w": "image",
+           "src": "https://blueevolution.biz/wp-content/uploads/2024/11/ETL_C.webp",
+           "alt": "",
+           "iw": null,
+           "href": null,
+           "align": null,
+           "mono": false
+          }
+         ]
+        },
+        {
+         "w": "box",
+         "dir": "row",
+         "basis": "20%",
+         "children": [
+          {
+           "w": "image",
+           "src": "https://blueevolution.biz/wp-content/uploads/2024/11/iec-1.png",
+           "alt": "",
+           "iw": null,
+           "href": null,
+           "align": null,
+           "mono": false
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "justify": "flex-end",
+     "padding": "0 0 0 0",
+     "children": [
+      {
+       "w": "image",
+       "margin": "-500px 0 0 0",
+       "src": "https://blueevolution.biz/wp-content/uploads/2026/08/craft.png",
+       "alt": "",
+       "iw": null,
+       "href": null,
+       "align": null,
+       "mono": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": "box",
+   "dir": "row",
+   "padding": "0 0 100px 0",
+   "bg": {
+    "color": "#FFFFFF"
+   },
+   "children": [
+    {
+     "w": "box",
+     "dir": "column",
+     "children": [
+      {
+       "w": "badge",
+       "margin": "50px 0 0 0",
+       "anchor": "video",
+       "text": "Professional cleaning for craft and laboratory environments",
+       "align": "center"
+      },
+      {
+       "w": "heading",
+       "padding": "0 60px 0 60px",
+       "text": "Precision cleaning for demanding workspaces",
+       "tag": "h2",
+       "align": "center",
+       "color": null
+      },
+      {
+       "w": "text",
+       "padding": "0 0 10px 0",
+       "html": "Professional steam cleaning solutions designed for workshops, laboratories, studios, technical workspaces, and other environments where detailed and controlled cleaning matters.",
+       "align": "center",
+       "color": "body-default",
+       "size": "text-20"
+      },
+      {
+       "w": "video",
+       "src": "https://blueevolution.biz/wp-content/uploads/2026/08/Blueevolution_TPX3399.mp4",
+       "kind": "hosted",
+       "ratio": null
+      },
+      {
+       "w": "button",
+       "padding": "20px 10px 10px 0",
+       "text": "Request your demo",
+       "href": "#contact",
+       "style": "solid",
+       "color": "gradient-primary",
+       "align": "center"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": "box",
+   "dir": "row",
+   "boxed": true,
+   "bg": {
+    "gradient": "linear-gradient(-90deg, #284A92, #528DBF)"
+   },
+   "children": [
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "50%",
+     "margin": "40px 60px 40px 0",
+     "bg": {
+      "gradient": "linear-gradient(180deg, #284A92, #528DBF)"
+     },
+     "children": [
+      {
+       "w": "box",
+       "dir": "column",
+       "basis": "20%",
+       "justify": "center",
+       "padding": "0 0 0 0",
+       "margin": "0 0 0 0",
+       "children": [
+        {
+         "w": "box",
+         "dir": "column",
+         "basis": "100%",
+         "justify": "center",
+         "padding": "24px 24px 24px 24px",
+         "overlay": {
+          "gradient": "linear-gradient(273deg, #292929, #202020)",
+          "opacity": 0.16
+         },
+         "radius": "8px 8px 8px 8px",
+         "children": [
+          {
+           "w": "image",
+           "src": "https://blueevolution.biz/wp-content/uploads/2026/08/faster-1.png",
+           "alt": "",
+           "iw": "100%",
+           "href": null,
+           "align": null,
+           "mono": true
+          },
+          {
+           "w": "number",
+           "value": "-70%",
+           "label": "cleaning time",
+           "color": "white"
+          }
+         ]
+        },
+        {
+         "w": "box",
+         "dir": "column",
+         "basis": "100%",
+         "justify": "center",
+         "padding": "24px 24px 24px 24px",
+         "overlay": {
+          "gradient": "linear-gradient(273deg, #292929, #202020)",
+          "opacity": 0.16
+         },
+         "radius": "8px 8px 8px 8px",
+         "children": [
+          {
+           "w": "image",
+           "src": "https://blueevolution.biz/wp-content/uploads/2026/08/savewater.png",
+           "alt": "",
+           "iw": "100%",
+           "href": null,
+           "align": null,
+           "mono": true
+          },
+          {
+           "w": "number",
+           "value": "-93%",
+           "label": "water consumed",
+           "color": "white"
+          }
+         ]
+        },
+        {
+         "w": "box",
+         "dir": "column",
+         "basis": "100%",
+         "justify": "center",
+         "padding": "24px 24px 24px 24px",
+         "overlay": {
+          "gradient": "linear-gradient(273deg, #292929, #202020)",
+          "opacity": 0.16
+         },
+         "radius": "8px 8px 8px 8px",
+         "children": [
+          {
+           "w": "image",
+           "src": "https://blueevolution.biz/wp-content/uploads/2026/08/zero-chemicals.png",
+           "alt": "",
+           "iw": "100%",
+           "href": null,
+           "align": null,
+           "mono": true
+          },
+          {
+           "w": "number",
+           "value": "100%",
+           "label": "chemical free",
+           "color": "white"
+          }
+         ]
+        },
+        {
+         "w": "box",
+         "dir": "column",
+         "basis": "100%",
+         "justify": "center",
+         "padding": "24px 24px 24px 24px",
+         "overlay": {
+          "gradient": "linear-gradient(273deg, #292929, #202020)",
+          "opacity": 0.16
+         },
+         "radius": "8px 8px 8px 8px",
+         "children": [
+          {
+           "w": "image",
+           "src": "https://blueevolution.biz/wp-content/uploads/2026/08/contamination.png",
+           "alt": "",
+           "iw": "100%",
+           "href": null,
+           "align": null,
+           "mono": true
+          },
+          {
+           "w": "number",
+           "value": "99.9%",
+           "label": "germ reduction",
+           "color": "white"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "50%",
+     "margin": "0 0 0 0",
+     "children": [
+      {
+       "w": "box",
+       "dir": "row",
+       "boxed": true,
+       "padding": "35px 35px 35px 35px",
+       "margin": "0 0 0 0",
+       "cls": "bg-white shadow-lg shadow-hover-lg rounded-10 fly-sm",
+       "children": [
+        {
+         "w": "box",
+         "dir": "column",
+         "basis": "100%",
+         "children": [
+          {
+           "w": "heading",
+           "margin": "0 0 -10px 0",
+           "text": "Send us your request",
+           "tag": "h5",
+           "align": "left",
+           "color": "secondary"
+          },
+          {
+           "w": "text",
+           "html": "<p>[[FORM]]</p>",
+           "align": "",
+           "color": null,
+           "size": null
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": "box",
+   "dir": "column",
+   "alignItems": "center",
+   "padding": "80px 10px 0 10px",
+   "bg": {
+    "color": "#FFFFFF"
+   },
+   "children": [
+    {
+     "w": "heading",
+     "text": "BlueEvolution supports craft and laboratory professionals with precise, versatile, and efficient steam cleaning solutions.",
+     "tag": "h3",
+     "align": "left",
+     "color": "gradient-primary"
+    },
+    {
+     "w": "text",
+     "padding": "0 0 10px 0",
+     "html": "Craft and laboratory environments combine different surfaces, equipment, and types of residues that can make everyday cleaning complex. <br>\n\nBlueEvolution combines fine dry steam and direct extraction in one process. Steam loosens dirt and residues from work surfaces, equipment, joints, edges, and hard to reach areas, while direct extraction removes the loosened contaminants immediately.\n<br>\nThis helps simplify cleaning routines, reduce reliance on chemical cleaning agents, and keep residual moisture to a minimum across different work areas.",
+     "align": "",
+     "color": "body-default",
+     "size": "text-20"
+    },
+    {
+     "w": "badge",
+     "text": "How our steam cleaners simplify your daily cleaning routine",
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "w": "box",
+   "dir": "row",
+   "justify": "space-evenly",
+   "gap": "0px",
+   "minHeight": "0px",
+   "padding": "31px 0 80px 0",
+   "margin": "0 0 0 0",
+   "bg": {
+    "color": "#FFFFFF"
+   },
+   "children": [
+    {
+     "w": "box",
+     "dir": "column",
+     "children": [
+      {
+       "w": "video",
+       "src": "https://blueevolution.biz/wp-content/uploads/2026/08/Mainz.mp4",
+       "kind": "hosted",
+       "ratio": "11"
+      },
+      {
+       "w": "text",
+       "margin": "0 0 0 0",
+       "html": "<h6><strong>Gentle Cleaning for Heritage Surfaces</strong></h6>",
+       "align": "",
+       "color": "white",
+       "size": null
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "children": [
+      {
+       "w": "video",
+       "src": "https://blueevolution.biz/wp-content/uploads/2026/08/Klimaanlagenfilter-reinigen.mp4",
+       "kind": "hosted",
+       "ratio": "11"
+      },
+      {
+       "w": "text",
+       "margin": "0 0 0 0",
+       "html": "<h6><strong>Heat Exchangers, Refrigeration Units, and HVAC</strong></h6>",
+       "align": "",
+       "color": "white",
+       "size": null
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "children": [
+      {
+       "w": "video",
+       "src": "https://blueevolution.biz/wp-content/uploads/2026/08/Stark-verschmutzte-Fugen.mp4",
+       "kind": "hosted",
+       "ratio": "11"
+      },
+      {
+       "w": "text",
+       "margin": "0 0 0 0",
+       "html": "<h6><strong>Heavily Soiled Grout, Cleaned Deep</strong></h6>",
+       "align": "",
+       "color": "white",
+       "size": null
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "children": [
+      {
+       "w": "video",
+       "src": "https://blueevolution.biz/wp-content/uploads/2026/08/Dampfreinigung-fur-Kuchenwande.mp4",
+       "kind": "hosted",
+       "ratio": "11"
+      },
+      {
+       "w": "text",
+       "margin": "0 0 0 0",
+       "html": "<h6><strong>Fans and Exhaust Grilles, Inspection Ready</strong></h6>",
+       "align": "",
+       "color": "white",
+       "size": null
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "children": [
+      {
+       "w": "video",
+       "src": "https://blueevolution.biz/wp-content/uploads/2026/08/Touchscreen-Steuerung.mp4",
+       "kind": "hosted",
+       "ratio": "11"
+      },
+      {
+       "w": "text",
+       "margin": "0 0 0 0",
+       "html": "<h6><strong>Touchscreen Controls Anyone Can Run</strong></h6>",
+       "align": "",
+       "color": "white",
+       "size": null
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "children": [
+      {
+       "w": "video",
+       "src": "https://blueevolution.biz/wp-content/uploads/2026/08/Fenster-zuhause-reinigen.mp4",
+       "kind": "hosted",
+       "ratio": "11"
+      },
+      {
+       "w": "text",
+       "margin": "0 0 0 0",
+       "html": "<h6><strong>Streak-Free Windows, Every Time</strong></h6>",
+       "align": "",
+       "color": "white",
+       "size": null
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "children": [
+      {
+       "w": "video",
+       "src": "https://blueevolution.biz/wp-content/uploads/2026/08/Fensterrahmen-reinigen.mp4",
+       "kind": "hosted",
+       "ratio": "11"
+      },
+      {
+       "w": "text",
+       "margin": "0 0 0 0",
+       "html": "<h6><strong>Window Frames Cleaned All the Way In</strong></h6>",
+       "align": "",
+       "color": "white",
+       "size": null
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "children": [
+      {
+       "w": "video",
+       "src": "https://blueevolution.biz/wp-content/uploads/2026/08/Schlammige-Bo╠eden-reinigen.mp4",
+       "kind": "hosted",
+       "ratio": "11"
+      },
+      {
+       "w": "text",
+       "margin": "0 0 0 0",
+       "html": "<h6><strong>Heavy Soil Loads, No Problem</strong></h6>",
+       "align": "",
+       "color": "white",
+       "size": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": "box",
+   "dir": "row",
+   "justify": "space-evenly",
+   "alignItems": "center",
+   "gap": "0px",
+   "minHeight": "0px",
+   "padding": "0 0 0 0",
+   "margin": "0 0 0 0",
+   "children": [
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "50%",
+     "padding": "60px 0 60px 120px",
+     "children": [
+      {
+       "w": "heading",
+       "margin": "0 30px 0 0",
+       "padding": "0 0 10px 0",
+       "text": "Why choose BlueEvolution for your craft or laboratory environment?",
+       "tag": "h3",
+       "align": "left",
+       "color": "heading-default"
+      },
+      {
+       "w": "badge",
+       "margin": "0 0 0 0",
+       "text": "Power Steam to Business",
+       "align": "left"
+      },
+      {
+       "w": "box",
+       "dir": "row",
+       "padding": "0 60px 0 0",
+       "margin": "0 0 0 0",
+       "children": [
+        {
+         "w": "box",
+         "dir": "column",
+         "basis": "100%",
+         "justify": "center",
+         "padding": "24px 24px 24px 24px",
+         "overlay": {
+          "gradient": "linear-gradient(273deg, #292929, #202020)",
+          "opacity": 0.05
+         },
+         "radius": "8px 8px 8px 8px",
+         "children": [
+          {
+           "w": "number",
+           "value": "70",
+           "label": "countries",
+           "color": "custom"
+          }
+         ]
+        },
+        {
+         "w": "box",
+         "dir": "column",
+         "basis": "100%",
+         "justify": "center",
+         "padding": "24px 24px 24px 24px",
+         "overlay": {
+          "gradient": "linear-gradient(273deg, #292929, #202020)",
+          "opacity": 0.05
+         },
+         "radius": "8px 8px 8px 8px",
+         "children": [
+          {
+           "w": "number",
+           "value": "+35",
+           "label": "years of experience",
+           "color": "custom"
+          }
+         ]
+        },
+        {
+         "w": "box",
+         "dir": "column",
+         "basis": "100%",
+         "justify": "center",
+         "padding": "24px 24px 24px 24px",
+         "overlay": {
+          "gradient": "linear-gradient(273deg, #292929, #202020)",
+          "opacity": 0.05
+         },
+         "radius": "8px 8px 8px 8px",
+         "children": [
+          {
+           "w": "number",
+           "value": "150",
+           "label": "patents filed",
+           "color": "custom"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "50%",
+     "padding": "060px 120px 30px 60px",
+     "bg": {
+      "color": "#E9EFF5"
+     },
+     "children": [
+      {
+       "w": "badge",
+       "margin": "0 0 0 0",
+       "text": "News",
+       "align": "left"
+      },
+      {
+       "w": "heading",
+       "margin": "0 0 0 0",
+       "padding": "0 0 10px 0",
+       "text": "Latest news",
+       "tag": "h3",
+       "align": "left",
+       "color": "heading-default"
+      },
+      {
+       "w": "blog",
+       "margin": "0 0 0 0",
+       "padding": "0 0 0 0",
+       "count": "1"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": "box",
+   "dir": "row",
+   "justify": "center",
+   "minHeight": "141px",
+   "padding": "0 0 50px 0",
+   "margin": "50px 0 0 0",
+   "children": [
+    {
+     "w": "box",
+     "dir": "row",
+     "basis": "53.757%",
+     "justify": "flex-start",
+     "alignItems": "center",
+     "padding": "35px 35px 35px 35px",
+     "margin": "60px 0 0 0",
+     "cls": "bg-white shadow-lg rounded-10",
+     "children": [
+      {
+       "w": "box",
+       "dir": "column",
+       "basis": "100%",
+       "justify": "center",
+       "children": [
+        {
+         "w": "heading",
+         "text": "Become Our Distributor",
+         "tag": "h2",
+         "align": "",
+         "color": "#4172AC"
+        },
+        {
+         "w": "text",
+         "html": "<p>Join our distribution network and bring our professional cleaning solutions to new markets. We are looking for reliable partners who share our commitment to quality, innovation, and long-term growth.</p>",
+         "align": "",
+         "color": "#555555",
+         "size": null
+        },
+        {
+         "w": "button",
+         "margin": "0 0 0 0",
+         "padding": "0 10px 0 0",
+         "text": "Contact us",
+         "href": "/contact-us/",
+         "style": "solid",
+         "color": "gradient-primary",
+         "align": null
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "row",
+     "basis": "69%",
+     "justify": "flex-start",
+     "alignItems": "center",
+     "padding": "35px 35px 35px 35px",
+     "margin": "60px 0 0 0",
+     "overlay": {
+      "image": "https://blueevolution.biz/wp-content/uploads/2026/08/docusign-7RWBSYA9Rro-unsplash-scaled.jpg",
+      "position": "center center",
+      "opacity": 1
+     },
+     "cls": "bg-white rounded-10",
+     "children": [
+      {
+       "w": "box",
+       "dir": "column",
+       "basis": "81%",
+       "justify": "center",
+       "children": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

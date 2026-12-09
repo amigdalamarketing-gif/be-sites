@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.astro/
+# Mai nel repository: export WordPress (contiene invii dei moduli) e archivi
+*.xml
+*.zip

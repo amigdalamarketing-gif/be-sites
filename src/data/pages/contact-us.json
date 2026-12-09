@@ -1,0 +1,142 @@
+{
+ "path": "/contact-us/",
+ "title": "Contact us",
+ "type": "page",
+ "date": "2024-11-29 06:11:46",
+ "seoTitle": null,
+ "seoDescription": null,
+ "tree": [
+  {
+   "w": "box",
+   "dir": "row",
+   "boxed": true,
+   "padding": "160px 0 20px 0",
+   "children": [
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "33%",
+     "children": [
+      {
+       "w": "feature",
+       "margin": "0 0 0 0",
+       "padding": "20px 20px 20px 20px",
+       "title": "Find your dealer",
+       "html": "We're here to help"
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "33%",
+     "children": [
+      {
+       "w": "feature",
+       "margin": "0 0 0 0",
+       "padding": "20px 20px 20px 20px",
+       "title": "Send us an Email",
+       "html": "info@blueevolution.biz"
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "33%",
+     "children": [
+      {
+       "w": "feature",
+       "margin": "0 0 0 0",
+       "padding": "20px 20px 20px 20px",
+       "title": "Request a demo",
+       "html": "We're present worldwide"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": "box",
+   "dir": "row",
+   "boxed": true,
+   "padding": "0 0 100px 0",
+   "margin": "0 0 0 0",
+   "children": [
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "50%",
+     "children": [
+      {
+       "w": "box",
+       "anchor": "quote",
+       "dir": "row",
+       "boxed": true,
+       "padding": "35px 35px 35px 35px",
+       "margin": "0 0 0 0",
+       "cls": "bg-white shadow-lg shadow-hover-lg rounded-10 fly-sm",
+       "children": [
+        {
+         "w": "box",
+         "dir": "column",
+         "basis": "100%",
+         "children": [
+          {
+           "w": "heading",
+           "margin": "0 0 -10px 0",
+           "text": "Send us your request",
+           "tag": "h5",
+           "align": "left",
+           "color": "secondary"
+          },
+          {
+           "w": "text",
+           "padding": "0 0 10px 0",
+           "html": "Contact us today using this form and our support team will reach out as soon as possible.",
+           "align": "",
+           "color": "body-default",
+           "size": null
+          },
+          {
+           "w": "text",
+           "html": "<p>[[FORM]]</p>",
+           "align": "",
+           "color": null,
+           "size": null
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "50%",
+     "children": [
+      {
+       "w": "accordion",
+       "margin": "0 0 0 0",
+       "items": [
+        {
+         "title": "BlueEvolution Germany",
+         "html": "<p>Illertalstraße 3,<br />89281 Altenstadt<br />Germany</p>"
+        },
+        {
+         "title": "BlueEvolution Italy",
+         "html": "<p>Piazzetta Albere 3/4<br />36060 Romano d’Ezzelino<br />Italy</p>"
+        },
+        {
+         "title": "BlueEvolution USA",
+         "html": "<p>BlueEvolution US Inc.<br />3654 Swenson Ave<br />St Charles IL 60174<br />USA</p>"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

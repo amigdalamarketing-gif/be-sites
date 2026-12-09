@@ -1,0 +1,50 @@
+---
+import '../styles/global.css';
+import { site } from '../lib/site';
+import Node from '../components/Node.astro';
+import footer from '../data/pages/__footer.json';
+const { title, description, darkHero = true } = Astro.props;
+const path = Astro.url.pathname;
+---
+<!doctype html>
+<html lang={site.lang}>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>{title ? `${title} - ${site.name}` : `${site.name} - ${site.tagline}`}</title>
+  {description && <meta name="description" content={description} />}
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Shippori+Antique&display=swap" />
+</head>
+<body class={darkHero ? 'hero-dark' : ''}>
+  <header class="site-header">
+    <div class="hdr-inner">
+      <a href="/" class="logo"><img src={darkHero ? site.logoLight : site.logoDark} alt={site.name} /></a>
+      <input type="checkbox" id="nav-toggle" hidden />
+      <label for="nav-toggle" class="nav-burger" aria-label="Menu"><span></span><span></span><span></span></label>
+      <nav class="nav">
+        <ul>
+          {site.menu.map((m) => (
+            <li class={m.children ? 'has-sub' : ''}>
+              <a href={m.href} class={path === m.href ? 'active' : ''}>{m.label}</a>
+              {m.children && <ul class="sub">{m.children.map((c) => <li><a href={c.href}>{c.label}</a></li>)}</ul>}
+            </li>
+          ))}
+        </ul>
+        <a class="btn btn-sm" href={site.contact.href}>{site.contact.label}</a>
+      </nav>
+    </div>
+  </header>
+  <main><slot /></main>
+  <footer class="site-footer">
+    {footer.tree?.map((n: any) => <Node n={n} top />)}
+  </footer>
+  <script>
+    document.querySelectorAll('.rotator').forEach((r) => {
+      const w = [...r.children]; let i = 0;
+      setInterval(() => { w[i].classList.remove('on'); i = (i + 1) % w.length; w[i].classList.add('on'); }, 2500);
+    });
+  </script>
+</body>
+</html>

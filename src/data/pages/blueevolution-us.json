@@ -1,0 +1,1586 @@
+{
+ "path": "/blueevolution-us/",
+ "title": "BlueEvolution US",
+ "type": "page",
+ "date": "2023-03-03 16:50:55",
+ "seoTitle": null,
+ "seoDescription": null,
+ "tree": [
+  {
+   "w": "box",
+   "dir": "row",
+   "boxed": false,
+   "padding": "40px 20px 40px 20px",
+   "overlay": {
+    "image": "https://blueevolution-us.com/wp-content/uploads/2023/06/iStock-1289725891-scaled.jpg",
+    "position": "center center",
+    "opacity": 1
+   },
+   "cls": "bg-gradient-primary",
+   "children": [
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "50%",
+     "children": [
+      {
+       "w": "image",
+       "margin": "0 0 50px 0",
+       "src": "http://blueevolution-us.com/wp-content/uploads/2023/06/BlueEvolutionLogo.png",
+       "alt": "",
+       "iw": null,
+       "href": null,
+       "align": "left",
+       "mono": false
+      },
+      {
+       "w": "badge",
+       "margin": "50px 0 0 0",
+       "text": "Professional steam technology ideal for janitorial and industrial cleaning",
+       "align": null
+      },
+      {
+       "w": "heading",
+       "margin": "0 0 -15px 0",
+       "text": "State of the art Steam Cleaning",
+       "tag": "h2",
+       "align": "left",
+       "color": "white"
+      },
+      {
+       "w": "text",
+       "margin": "0 0 50px 0",
+       "padding": "0 0 15px 0",
+       "html": "Sanitize using the power of steam and UV rays. Keep your spaces clean and hygienic",
+       "align": "",
+       "color": "white",
+       "size": "text-20"
+      },
+      {
+       "w": "image",
+       "margin": "0 0 50px 0",
+       "hide": [
+        "desktop",
+        "tablet"
+       ],
+       "src": "http://blueevolution-us.com/wp-content/uploads/2023/06/madeinitalyforus.png",
+       "alt": "",
+       "iw": null,
+       "href": null,
+       "align": "right",
+       "mono": false
+      },
+      {
+       "w": "button",
+       "margin": "0 10px 10px 0",
+       "text": "Discover our products",
+       "href": "#contactus",
+       "style": "solid",
+       "color": "gradient-primary",
+       "align": null
+      },
+      {
+       "w": "unknown",
+       "margin": "30px 0 0 0",
+       "type": "pix-circles"
+      },
+      {
+       "w": "list",
+       "margin": "20px 0 0 0",
+       "items": [
+        "100% ecological"
+       ]
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "50%",
+     "children": [
+      {
+       "w": "image",
+       "margin": "0 0 50px 0",
+       "hide": [
+        "mobile"
+       ],
+       "src": "http://blueevolution-us.com/wp-content/uploads/2023/06/madeinitalyforus.png",
+       "alt": "",
+       "iw": null,
+       "href": null,
+       "align": "right",
+       "mono": false
+      },
+      {
+       "w": "image",
+       "margin": "-15px 0 0 0",
+       "padding": "0 0 0 0",
+       "src": "http://blueevolution-us.com/wp-content/uploads/2023/06/professional-steam-cleaners-for-us-.png",
+       "alt": "",
+       "iw": null,
+       "href": null,
+       "align": "right",
+       "mono": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": "box",
+   "anchor": "applications",
+   "dir": "row",
+   "boxed": true,
+   "padding": "0 0 40px 0",
+   "margin": "0 0 0 0",
+   "bg": {
+    "color": "#FFFFFF"
+   },
+   "children": [
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "50%",
+     "children": [
+      {
+       "w": "text",
+       "html": "<p>We will be at ISSA Show North America 2024!</p><ul><li><strong>November 17 - 21</strong></li><li><strong>Mandalay Bay Convention Center</strong></li><li><strong>Las Vegas, NV</strong></li></ul>",
+       "align": "",
+       "color": "black",
+       "size": null
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "50%",
+     "children": [
+      {
+       "w": "image",
+       "src": "https://blueevolutionus.com/wp-content/uploads/2024/11/Screenshot-2024-11-18-alle-12.09.21.png",
+       "alt": "",
+       "iw": null,
+       "href": null,
+       "align": null,
+       "mono": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": "box",
+   "dir": "row",
+   "boxed": false,
+   "padding": "40px 0 40px 0",
+   "bg": {
+    "color": "#FFFFFF"
+   },
+   "children": [
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "100%",
+     "children": [
+      {
+       "w": "text",
+       "html": "Blue Evolution is the Leading Manufacturer of Innovative Steam and Vacuum combination system that reduce working time, 95% of water consumption, using the patented built-in UV Water Filtration System to kills 99% of Germs and Bacterials (tested) 100% Ecological",
+       "align": "center",
+       "color": "black",
+       "size": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": "box",
+   "anchor": "nsf",
+   "dir": "row",
+   "boxed": true,
+   "padding": "50px 0 50px 0",
+   "margin": "0 0 0 0",
+   "bg": {
+    "color": "#FFFFFF"
+   },
+   "children": [
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "50%",
+     "children": [
+      {
+       "w": "heading",
+       "margin": "50px 0 -15px 0",
+       "text": "The FIRST and ONLY steam cleaner listed by NSF for safety and performance",
+       "tag": "h3",
+       "align": "left",
+       "color": "gradient-primary"
+      },
+      {
+       "w": "text",
+       "html": "Proven and verifiable microbiocidal claim",
+       "align": "",
+       "color": "black",
+       "size": null
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "50%",
+     "children": [
+      {
+       "w": "image",
+       "margin": "57px 0 0 0",
+       "src": "http://blueevolution-us.com/wp-content/uploads/2023/06/certifications.png",
+       "alt": "",
+       "iw": null,
+       "href": null,
+       "align": null,
+       "mono": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": "box",
+   "anchor": "video-in-azione",
+   "dir": "row",
+   "boxed": false,
+   "padding": "0 0 0 0",
+   "bg": {
+    "color": "#FFFFFF"
+   },
+   "children": [
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "33%",
+     "padding": "15px 15px 15px 15px",
+     "margin": "0 0 0 0",
+     "children": [
+      {
+       "w": "video",
+       "margin": "0 0 0 0",
+       "src": "https://blueevolutionus.com/wp-content/uploads/2023/09/TPA-panificio-12.mp4",
+       "kind": "hosted",
+       "ratio": null
+      },
+      {
+       "w": "heading",
+       "margin": "-10px 0 0 0",
+       "text": "Eliminates dirt accumulated from years of activity",
+       "tag": "h5",
+       "align": "left",
+       "color": null
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "33%",
+     "padding": "15px 15px 15px 15px",
+     "margin": "0 0 0 0",
+     "children": [
+      {
+       "w": "video",
+       "margin": "0 0 0 0",
+       "src": "https://blueevolutionus.com/wp-content/uploads/2023/06/gastro1_720-1.mp4",
+       "kind": "hosted",
+       "ratio": null
+      },
+      {
+       "w": "heading",
+       "margin": "-10px 0 0 0",
+       "text": "Steam & Vacuum Clean and Sanitization in one time as NSF’s HACCP Standars",
+       "tag": "h5",
+       "align": "left",
+       "color": null
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "33%",
+     "padding": "15px 15px 15px 15px",
+     "margin": "0 0 0 0",
+     "children": [
+      {
+       "w": "video",
+       "margin": "0 0 0 0",
+       "src": "http://blueevolution-us.com/wp-content/uploads/2023/06/TPA-panificio-5.mp4",
+       "kind": "hosted",
+       "ratio": null
+      },
+      {
+       "w": "heading",
+       "margin": "-10px 0 0 0",
+       "text": "Steam & Vacuum in same time, fast clean in Frozen Room",
+       "tag": "h5",
+       "align": "left",
+       "color": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": "box",
+   "dir": "row",
+   "boxed": false,
+   "padding": "0 0 0 0",
+   "bg": {
+    "color": "#FFFFFF"
+   },
+   "children": [
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "33%",
+     "padding": "15px 15px 15px 15px",
+     "margin": "0 0 0 0",
+     "children": [
+      {
+       "w": "video",
+       "margin": "0 0 0 0",
+       "src": "https://blueevolutionus.com/wp-content/uploads/2023/09/TPA-panificio-2.mp4",
+       "kind": "hosted",
+       "ratio": null
+      },
+      {
+       "w": "heading",
+       "margin": "-10px 0 0 0",
+       "text": "Dissolve the toughest encrustations with steam",
+       "tag": "h5",
+       "align": "left",
+       "color": null
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "33%",
+     "padding": "15px 15px 15px 15px",
+     "margin": "0 0 0 0",
+     "children": [
+      {
+       "w": "video",
+       "margin": "0 0 0 0",
+       "src": "https://blueevolutionus.com/wp-content/uploads/2023/09/TPA-panificio-9.mp4",
+       "kind": "hosted",
+       "ratio": null
+      },
+      {
+       "w": "heading",
+       "margin": "-10px 0 0 0",
+       "text": "Effortlessly lift grease and dirt from grout",
+       "tag": "h5",
+       "align": "left",
+       "color": null
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "33%",
+     "padding": "15px 15px 15px 15px",
+     "margin": "0 0 0 0",
+     "children": [
+      {
+       "w": "video",
+       "margin": "0 0 0 0",
+       "src": "https://blueevolutionus.com/wp-content/uploads/2023/09/TPA-panificio-11.mp4",
+       "kind": "hosted",
+       "ratio": null
+      },
+      {
+       "w": "heading",
+       "margin": "-10px 0 0 0",
+       "text": "Vacuum, mop and dry floors in one step, reducing drying times",
+       "tag": "h5",
+       "align": "left",
+       "color": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": "box",
+   "dir": "row",
+   "boxed": false,
+   "padding": "0 0 0 0",
+   "bg": {
+    "color": "#FFFFFF"
+   },
+   "children": [
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "33%",
+     "padding": "15px 15px 15px 15px",
+     "margin": "0 0 0 0",
+     "children": [
+      {
+       "w": "video",
+       "margin": "0 0 0 0",
+       "src": "https://blueevolutionus.com/wp-content/uploads/2023/09/TPA-panificio-13.mp4",
+       "kind": "hosted",
+       "ratio": null
+      },
+      {
+       "w": "heading",
+       "margin": "-10px 0 0 0",
+       "text": "Suction, steam and extraction at your command",
+       "tag": "h5",
+       "align": "left",
+       "color": null
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "33%",
+     "padding": "15px 15px 15px 15px",
+     "margin": "0 0 0 0",
+     "children": [
+      {
+       "w": "video",
+       "margin": "0 0 0 0",
+       "src": "https://blueevolutionus.com/wp-content/uploads/2023/09/TPA-panificio-1.mp4",
+       "kind": "hosted",
+       "ratio": null
+      },
+      {
+       "w": "heading",
+       "margin": "-10px 0 0 0",
+       "text": "Degrease with the power of steam and pressure",
+       "tag": "h5",
+       "align": "left",
+       "color": null
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "33%",
+     "padding": "15px 15px 15px 15px",
+     "margin": "0 0 0 0",
+     "children": [
+      {
+       "w": "video",
+       "margin": "0 0 0 0",
+       "src": "https://blueevolutionus.com/wp-content/uploads/2023/06/cellefrigo.mp4",
+       "kind": "hosted",
+       "ratio": null
+      },
+      {
+       "w": "heading",
+       "margin": "-10px 0 0 0",
+       "text": "Attack the most stubborn dirt without difficulty",
+       "tag": "h5",
+       "align": "left",
+       "color": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": "box",
+   "dir": "row",
+   "boxed": false,
+   "padding": "0 0 0 0",
+   "bg": {
+    "color": "#FFFFFF"
+   },
+   "children": [
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "33%",
+     "padding": "15px 15px 15px 15px",
+     "margin": "0 0 0 0",
+     "children": [
+      {
+       "w": "video",
+       "margin": "0 0 0 0",
+       "src": "https://blueevolutionus.com/wp-content/uploads/2023/06/gastro_720_compressed.mp4",
+       "kind": "hosted",
+       "ratio": null
+      },
+      {
+       "w": "heading",
+       "margin": "-10px 0 0 0",
+       "text": "Vacuum solids and liquids and dissolve encrusted dirt",
+       "tag": "h5",
+       "align": "left",
+       "color": null
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "33%",
+     "padding": "15px 15px 15px 15px",
+     "margin": "0 0 0 0",
+     "children": [
+      {
+       "w": "video",
+       "margin": "0 0 0 0",
+       "src": "https://blueevolutionus.com/wp-content/uploads/2023/06/supermarket.mp4",
+       "kind": "hosted",
+       "ratio": null
+      },
+      {
+       "w": "heading",
+       "margin": "-10px 0 0 0",
+       "text": "Quick cleaning without chemical and with less water",
+       "tag": "h5",
+       "align": "left",
+       "color": null
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "33%",
+     "padding": "15px 15px 15px 15px",
+     "margin": "0 0 0 0",
+     "children": [
+      {
+       "w": "video",
+       "margin": "0 0 0 0",
+       "src": "https://blueevolutionus.com/wp-content/uploads/2023/06/jenitorial720.mp4",
+       "kind": "hosted",
+       "ratio": null
+      },
+      {
+       "w": "heading",
+       "margin": "-10px 0 0 0",
+       "text": "Eco-Freindly Janitorial Cleaning and Sanitizing in one time",
+       "tag": "h5",
+       "align": "left",
+       "color": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": "box",
+   "dir": "row",
+   "boxed": false,
+   "padding": "0 0 50px 0",
+   "margin": "0 0 0 0",
+   "bg": {
+    "color": "#FFFFFF"
+   },
+   "children": [
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "33%",
+     "padding": "15px 15px 15px 15px",
+     "margin": "0 0 0 0",
+     "children": [
+      {
+       "w": "video",
+       "margin": "0 0 0 0",
+       "src": "https://blueevolutionus.com/wp-content/uploads/2023/06/airport.mp4",
+       "kind": "hosted",
+       "ratio": null
+      },
+      {
+       "w": "heading",
+       "margin": "-10px 0 0 0",
+       "text": "A cleaning effective method that minimizes human error",
+       "tag": "h5",
+       "align": "left",
+       "color": null
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "33%",
+     "padding": "15px 15px 15px 15px",
+     "margin": "0 0 0 0",
+     "children": [
+      {
+       "w": "video",
+       "margin": "0 0 0 0",
+       "src": "https://blueevolutionus.com/wp-content/uploads/2023/06/food_480-1.mp4",
+       "kind": "hosted",
+       "ratio": null
+      },
+      {
+       "w": "heading",
+       "margin": "-10px 0 0 0",
+       "text": "The Germs Killer inside the tank",
+       "tag": "h5",
+       "align": "left",
+       "color": null
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "33%",
+     "padding": "15px 15px 15px 15px",
+     "margin": "0 0 0 0",
+     "children": [
+      {
+       "w": "video",
+       "margin": "0 0 0 0",
+       "src": "https://blueevolutionus.com/wp-content/uploads/2023/09/TPA-panificio-3.mp4",
+       "kind": "hosted",
+       "ratio": null
+      },
+      {
+       "w": "heading",
+       "margin": "-10px 0 0 0",
+       "text": "Cross Contamination Reduction",
+       "tag": "h5",
+       "align": "left",
+       "color": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": "box",
+   "anchor": "contactus",
+   "dir": "row",
+   "boxed": true,
+   "padding": "50px 0 50px 0",
+   "margin": "0 0 0 0",
+   "overlay": {
+    "image": "http://blueevolution-us.com/wp-content/uploads/2023/06/fondale.jpg",
+    "position": "center center"
+   },
+   "children": [
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "50%",
+     "children": [
+      {
+       "w": "text",
+       "html": "[[FORM]]"
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "50%",
+     "children": [
+      {
+       "w": "heading",
+       "margin": "-10px 0 0 0",
+       "text": "BLUE EVOLUTION: ADVANCED ECO-FRIENDLY STEAM CLEANING SOLUTIONS  DAILY USED ALL OVER THE WORLD",
+       "tag": "h5",
+       "align": "left",
+       "color": "gradient-primary"
+      },
+      {
+       "w": "image",
+       "src": "http://blueevolution-us.com/wp-content/uploads/2023/06/be-usa-removebg-preview.png",
+       "alt": "",
+       "iw": null,
+       "href": null,
+       "align": "left",
+       "mono": false
+      },
+      {
+       "w": "list",
+       "items": [
+        "35 years of experience in the cleaning industry",
+        "distribution in over 70 countries",
+        "over 150 patents filed"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": "box",
+   "dir": "row",
+   "boxed": true,
+   "margin": "70px 0 70px 0",
+   "children": [
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "100%",
+     "children": [
+      {
+       "w": "heading",
+       "words": [
+        "RISKS",
+        "WATER",
+        "ERRORS",
+        "TIME",
+        "CHEMICALS",
+        "COSTS"
+       ],
+       "text": "LESS ",
+       "tag": "h2",
+       "align": "",
+       "color": "primary"
+      },
+      {
+       "w": "text",
+       "margin": "0 0 0 0",
+       "padding": "0 0 0 0",
+       "html": "Many companies in the food industry tend to overlook the risks associated with poor cleaning practices.",
+       "align": "center",
+       "color": "heading-default",
+       "size": "text-20"
+      },
+      {
+       "w": "text",
+       "margin": "0 0 0 0",
+       "padding": "0 0 15px 0",
+       "html": "Below are some of the benefits that  companies, specially in food industry, enjoy by using Blue Evolution:",
+       "align": "center",
+       "color": "heading-default",
+       "size": "text-20"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": "box",
+   "dir": "row",
+   "boxed": true,
+   "children": [
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "33%",
+     "children": [
+      {
+       "w": "image",
+       "margin": "0 0 0 0",
+       "src": "http://blueevolution-us.com/wp-content/uploads/2023/06/contamination-1.png",
+       "alt": "",
+       "iw": null,
+       "href": null,
+       "align": "left",
+       "mono": false
+      },
+      {
+       "w": "heading",
+       "margin": "-10px 0 0 0",
+       "text": "PREVENTS CROSS-CONTAMINATION",
+       "tag": "h2",
+       "align": "left",
+       "color": "gradient-primary"
+      },
+      {
+       "w": "text",
+       "html": "Improving the cleanliness of environments significantly reduces the risk of food and bacterial contamination",
+       "align": "",
+       "color": "black",
+       "size": null
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "33%",
+     "children": [
+      {
+       "w": "image",
+       "margin": "0 0 0 0",
+       "src": "http://blueevolution-us.com/wp-content/uploads/2023/06/protocols.png",
+       "alt": "",
+       "iw": null,
+       "href": null,
+       "align": "left",
+       "mono": false
+      },
+      {
+       "w": "heading",
+       "margin": "-10px 0 0 0",
+       "text": "IMPROVED SANITARY PROTOCOLS",
+       "tag": "h2",
+       "align": "left",
+       "color": "gradient-primary"
+      },
+      {
+       "w": "text",
+       "html": "Our comprehensive cleaning system and simplified sanitation regimen leave no room for human error during internal cleaning processes.",
+       "align": "",
+       "color": "black",
+       "size": null
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "33%",
+     "children": [
+      {
+       "w": "image",
+       "margin": "0 0 0 0",
+       "src": "http://blueevolution-us.com/wp-content/uploads/2023/06/faster.png",
+       "alt": "",
+       "iw": null,
+       "href": null,
+       "align": "left",
+       "mono": false
+      },
+      {
+       "w": "heading",
+       "margin": "-10px 0 0 0",
+       "text": "60% FASTER",
+       "tag": "h2",
+       "align": "left",
+       "color": "gradient-primary"
+      },
+      {
+       "w": "text",
+       "html": "Speeds up the cleaning process, despite the challenge of hiring experienced cleaning staff within the company",
+       "align": "",
+       "color": "black",
+       "size": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": "box",
+   "dir": "row",
+   "boxed": true,
+   "children": [
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "33%",
+     "children": [
+      {
+       "w": "image",
+       "margin": "0 0 0 0",
+       "src": "http://blueevolution-us.com/wp-content/uploads/2023/06/savewater.png",
+       "alt": "",
+       "iw": null,
+       "href": null,
+       "align": "left",
+       "mono": false
+      },
+      {
+       "w": "heading",
+       "margin": "-10px 0 0 0",
+       "text": "SAVES 93% WATER",
+       "tag": "h2",
+       "align": "left",
+       "color": "gradient-primary"
+      },
+      {
+       "w": "text",
+       "html": "Considerably reduces the amount of water consumed during cleaning processes. Several countries have put water consumption reduction measures in place. ",
+       "align": "",
+       "color": "black",
+       "size": null
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "33%",
+     "children": [
+      {
+       "w": "image",
+       "margin": "0 0 0 0",
+       "src": "http://blueevolution-us.com/wp-content/uploads/2023/06/dry-wet.png",
+       "alt": "",
+       "iw": null,
+       "href": null,
+       "align": "left",
+       "mono": false
+      },
+      {
+       "w": "heading",
+       "margin": "-10px 0 0 0",
+       "text": "CLEAN AND DRY",
+       "tag": "h2",
+       "align": "left",
+       "color": "gradient-primary"
+      },
+      {
+       "w": "text",
+       "html": "Reduces the time it takes to dry wet floors resulting in fewer obstacles at work and a reduced risk of slip accidents.",
+       "align": "",
+       "color": "black",
+       "size": null
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "33%",
+     "children": [
+      {
+       "w": "image",
+       "margin": "0 0 0 0",
+       "src": "http://blueevolution-us.com/wp-content/uploads/2023/06/water-recycle.png",
+       "alt": "",
+       "iw": null,
+       "href": null,
+       "align": "left",
+       "mono": false
+      },
+      {
+       "w": "heading",
+       "margin": "-10px 0 0 0",
+       "text": "WASTEWATER DOES NOT NEED TO BE TREATED",
+       "tag": "h2",
+       "align": "left",
+       "color": "gradient-primary"
+      },
+      {
+       "w": "text",
+       "html": "Our system solves the issue of recycling contaminated water used in chemical cleaning processes at production facilities.",
+       "align": "",
+       "color": "black",
+       "size": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": "box",
+   "dir": "row",
+   "boxed": true,
+   "children": [
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "33%",
+     "children": [
+      {
+       "w": "image",
+       "margin": "0 0 0 0",
+       "src": "http://blueevolution-us.com/wp-content/uploads/2023/06/zero-chemicals.png",
+       "alt": "",
+       "iw": null,
+       "href": null,
+       "align": "left",
+       "mono": false
+      },
+      {
+       "w": "heading",
+       "margin": "-10px 0 0 0",
+       "text": "CHEMICAL-FREE CLEANING",
+       "tag": "h2",
+       "align": "left",
+       "color": "gradient-primary"
+      },
+      {
+       "w": "text",
+       "html": "Our system doesn't use chemicals in the cleaning and sanitisazion process, leading to cost savings and a reduced environmental impact for businesses.",
+       "align": "",
+       "color": "black",
+       "size": null
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "33%",
+     "children": [
+      {
+       "w": "image",
+       "margin": "0 0 0 0",
+       "src": "http://blueevolution-us.com/wp-content/uploads/2023/06/clear-air.png",
+       "alt": "",
+       "iw": null,
+       "href": null,
+       "align": "left",
+       "mono": false
+      },
+      {
+       "w": "heading",
+       "margin": "-10px 0 0 0",
+       "text": "TRANSFORMS DIRT INTO CLEAN AIR",
+       "tag": "h2",
+       "align": "left",
+       "color": "gradient-primary"
+      },
+      {
+       "w": "text",
+       "html": "Reduces the amount of dirty air emissions generated by conventional extraction systems at production facilities",
+       "align": "",
+       "color": "black",
+       "size": null
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "33%",
+     "children": [
+      {
+       "w": "image",
+       "margin": "0 0 0 0",
+       "src": "http://blueevolution-us.com/wp-content/uploads/2023/06/maintenance.png",
+       "alt": "",
+       "iw": null,
+       "href": null,
+       "align": "left",
+       "mono": false
+      },
+      {
+       "w": "heading",
+       "margin": "-10px 0 0 0",
+       "text": "EXTENDS THE LIFE OF COMPANY MACHINERY ",
+       "tag": "h2",
+       "align": "left",
+       "color": "gradient-primary"
+      },
+      {
+       "w": "text",
+       "html": "Improves production machinery maintenance. Cleaning systems thoroughly using non-invasive products improves durability",
+       "align": "",
+       "color": "black",
+       "size": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": "box",
+   "dir": "row",
+   "boxed": true,
+   "padding": "100px 0 100px 0",
+   "margin": "50px 0 0 0",
+   "bg": {
+    "image": "https://blueevolution-us.com/wp-content/uploads/2023/06/fondale.jpg",
+    "position": "center center"
+   },
+   "overlay": {
+    "color": "#FFFFFF",
+    "opacity": 0
+   },
+   "children": [
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "50%",
+     "children": [
+      {
+       "w": "heading",
+       "margin": "0 0 -5px 0",
+       "text": "NO Comparison is Possible",
+       "tag": "h3",
+       "align": "left",
+       "color": "gradient-primary"
+      },
+      {
+       "w": "text",
+       "html": "The Unique Professional Steamer with Water Filter Vacuum",
+       "align": "",
+       "color": "black",
+       "size": "text-20"
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "50%",
+     "children": [
+      {
+       "w": "image",
+       "margin": "0 0 0 0",
+       "src": "http://blueevolution-us.com/wp-content/uploads/2023/06/Screenshot-2023-06-26-alle-11.29.26.png",
+       "alt": "",
+       "iw": null,
+       "href": null,
+       "align": "left",
+       "mono": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": "box",
+   "anchor": "productsfor",
+   "dir": "row",
+   "boxed": true,
+   "padding": "100px 0 0 0",
+   "children": [
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "100%",
+     "children": [
+      {
+       "w": "heading",
+       "margin": "0 0 50px 0",
+       "text": "Blue Evolution Products for USA",
+       "tag": "h3",
+       "align": "left",
+       "color": "gradient-primary"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": "box",
+   "dir": "row",
+   "boxed": true,
+   "margin": "0 0 0 0",
+   "children": [
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "33%",
+     "children": [
+      {
+       "w": "heading",
+       "margin": "-10px 0 0 0",
+       "text": "STEAM DISCOVERY",
+       "tag": "h2",
+       "align": "left",
+       "color": "gradient-primary"
+      },
+      {
+       "w": "text",
+       "html": "SANITIZE WITH STEAM FOR DEEP HYGIENE",
+       "align": "",
+       "color": "black",
+       "size": null
+      },
+      {
+       "w": "image",
+       "src": "http://blueevolution-us.com/wp-content/uploads/2023/06/3.png",
+       "alt": "",
+       "iw": null,
+       "href": null,
+       "align": "left",
+       "mono": false
+      },
+      {
+       "w": "text",
+       "html": "<ul>\n \t<li>10,83 ft long hose</li>\n<li>Brass reinforced</li>\n<li>Professional accessories</li>\n<li>Heavy duty 3 shelf professional cleaning</li>\n<li>janitor cart with 25 gallon vynil bag</li>\n</ul>",
+       "align": "",
+       "color": "gray-6",
+       "size": null
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "33%",
+     "children": [
+      {
+       "w": "heading",
+       "margin": "-10px 0 0 0",
+       "text": "STEAM HERO",
+       "tag": "h2",
+       "align": "left",
+       "color": "gradient-primary"
+      },
+      {
+       "w": "text",
+       "html": "POWERFUL GERM KILLER FOR DEEP SANITIZATION",
+       "align": "",
+       "color": "black",
+       "size": null
+      },
+      {
+       "w": "image",
+       "src": "http://blueevolution-us.com/wp-content/uploads/2023/06/2.png",
+       "alt": "",
+       "iw": null,
+       "href": null,
+       "align": "left",
+       "mono": false
+      },
+      {
+       "w": "text",
+       "html": "<ul><li> 3 meter / 9.8 ft long hose</li><li> Industrial vacuum with 8 liters / 2,1 US gal capacity</li><li>3.8 liters / 1 US gal water tank</li><li> Extensive accessories</li></ul>",
+       "align": "",
+       "color": "gray-6",
+       "size": null
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "33%",
+     "children": [
+      {
+       "w": "heading",
+       "margin": "-10px 0 0 0",
+       "text": "BLUE EVOLUTION S+",
+       "tag": "h2",
+       "align": "left",
+       "color": "gradient-primary"
+      },
+      {
+       "w": "text",
+       "html": "POWERFUL GERM KILLER FOR DEEP SANITIZATION",
+       "align": "",
+       "color": "black",
+       "size": null
+      },
+      {
+       "w": "image",
+       "src": "http://blueevolution-us.com/wp-content/uploads/2023/06/1.png",
+       "alt": "",
+       "iw": null,
+       "href": null,
+       "align": "left",
+       "mono": false
+      },
+      {
+       "w": "text",
+       "html": "<ul><li>3 meter / 9.8 ft long hose</li><li>Available with touchscreen</li><li>Four swivel castors</li><li>UV light</li><li>Extensive accessories</li></ul>",
+       "align": "",
+       "color": "gray-6",
+       "size": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": "box",
+   "dir": "row",
+   "boxed": true,
+   "margin": "0 0 0 0",
+   "children": [
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "57.544%",
+     "children": [
+      {
+       "w": "heading",
+       "margin": "60px 0 0 0",
+       "text": "Request Blue Evolution Catalog for US market",
+       "tag": "h2",
+       "align": "left",
+       "color": "gradient-primary"
+      },
+      {
+       "w": "text",
+       "html": "<ul><li>Product Presentation</li><li>Technical Data Sheet</li><li>Info and Direct Contacts</li></ul>",
+       "align": "",
+       "color": "gray-6",
+       "size": null
+      },
+      {
+       "w": "button",
+       "margin": "0 10px 10px 0",
+       "text": "Download our Company Brochure",
+       "href": "#contactus",
+       "style": "solid",
+       "color": "gradient-primary",
+       "align": null
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "42.412%",
+     "children": [
+      {
+       "w": "image",
+       "src": "http://blueevolution-us.com/wp-content/uploads/2023/06/brochure-be-usa-1.png",
+       "alt": "",
+       "iw": null,
+       "href": null,
+       "align": "left",
+       "mono": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": "box",
+   "dir": "row",
+   "boxed": true,
+   "padding": "100px 0 0 0",
+   "children": [
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "100%",
+     "children": [
+      {
+       "w": "heading",
+       "margin": "0 0 -15px 0",
+       "text": "The cleaning process is simple: no bags or dirt deposits",
+       "tag": "h3",
+       "align": "left",
+       "color": "gradient-primary"
+      },
+      {
+       "w": "heading",
+       "margin": "0 0 -15px 0",
+       "text": "NO DIRT GERMS DEPOSITS, JUST WATER!",
+       "tag": "h5",
+       "align": "left",
+       "color": "secondary"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": "box",
+   "dir": "row",
+   "boxed": true,
+   "children": [
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "33%",
+     "children": [
+      {
+       "w": "video",
+       "src": "https://giovannib221.sg-host.com/wp-content/uploads/2023/04/1-water-filter.mp4",
+       "kind": "hosted",
+       "ratio": null
+      },
+      {
+       "w": "text",
+       "html": "1 - You dissolve the dirt and vacuum it at the same time",
+       "align": "",
+       "color": "black",
+       "size": null
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "33%",
+     "children": [
+      {
+       "w": "video",
+       "src": "https://giovannib221.sg-host.com/wp-content/uploads/2023/04/2-waste-water.mp4",
+       "kind": "hosted",
+       "ratio": null
+      },
+      {
+       "w": "text",
+       "html": "2 - The water filter inactivates viruses and germs using UVC and ozone",
+       "align": "",
+       "color": "black",
+       "size": null
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "33%",
+     "children": [
+      {
+       "w": "video",
+       "src": "https://giovannib221.sg-host.com/wp-content/uploads/2023/04/3-clean-water.mp4",
+       "kind": "hosted",
+       "ratio": null
+      },
+      {
+       "w": "text",
+       "html": "3 - After cleaning, just empty the filter by removing the dirt: your rooms will be sanitized",
+       "align": "",
+       "color": "black",
+       "size": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": "box",
+   "dir": "row",
+   "boxed": true,
+   "padding": "0 0 50px 0",
+   "children": [
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "100%",
+     "children": [
+      {
+       "w": "heading",
+       "margin": "0 0 -15px 0",
+       "text": "Vaporize and suck up any dirt, bacteria and viruses with a filter where tap water is enough! REDUCE CROSS CONTAMINATION!",
+       "tag": "h5",
+       "align": "left",
+       "color": "secondary"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": "box",
+   "dir": "row",
+   "boxed": true,
+   "padding": "100px 0 100px 0",
+   "margin": "50px 0 0 0",
+   "bg": {
+    "image": "https://blueevolution-us.com/wp-content/uploads/2023/06/iStock-1289725891-scaled.jpg",
+    "position": "center center"
+   },
+   "overlay": {
+    "color": "#FFFFFF",
+    "opacity": 0
+   },
+   "children": [
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "100%",
+     "children": [
+      {
+       "w": "heading",
+       "margin": "0 0 -5px 0",
+       "text": "Why Blue Evolution is different?",
+       "tag": "h3",
+       "align": "left",
+       "color": "white"
+      },
+      {
+       "w": "list",
+       "margin": "0 0 0 300px",
+       "width": "79.343%",
+       "items": [
+        "UV+Ozone Filter",
+        "Heavy Duty AISI 304 stainless steel",
+        "Water Rain Filter",
+        "Full Control with Easy TouchScreen"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": "box",
+   "dir": "row",
+   "boxed": true,
+   "margin": "50px 0 0 0",
+   "children": [
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "66%",
+     "children": [
+      {
+       "w": "heading",
+       "margin": "0 0 -15px 0",
+       "text": "BlueEvolution US",
+       "tag": "h3",
+       "align": "left",
+       "color": "gradient-primary"
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "33%",
+     "children": []
+    }
+   ]
+  },
+  {
+   "w": "box",
+   "dir": "row",
+   "boxed": true,
+   "margin": "0 0 50px 0",
+   "children": [
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "33%",
+     "children": [
+      {
+       "w": "list",
+       "items": [
+        "3654 Swenson Ave",
+        "St Charles IL 60174",
+        "Phone: ",
+        "E-mail: info@BlueEvolutionUS.com"
+       ]
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "33%",
+     "children": [
+      {
+       "w": "button",
+       "margin": "0 10px 10px 0",
+       "text": "Return Policy",
+       "href": "https://blueevolutionus.com/return-policy/",
+       "style": "solid",
+       "color": "gradient-primary",
+       "align": null
+      },
+      {
+       "w": "button",
+       "margin": "0 10px 10px 0",
+       "text": "Warranty Terms and Conditions",
+       "href": "https://blueevolutionus.com/warranty-terms-and-conditions/",
+       "style": "solid",
+       "color": "gradient-primary",
+       "align": "left"
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "33%",
+     "children": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,217 @@
+{
+ "path": "__footer",
+ "title": "Footer",
+ "type": "pixfooter",
+ "date": "2024-12-02 08:01:23",
+ "seoTitle": null,
+ "seoDescription": null,
+ "tree": [
+  {
+   "w": "box",
+   "dir": "row",
+   "padding": "50px 0 50px 0",
+   "margin": "0 0 0 0",
+   "bg": {
+    "gradient": "linear-gradient(-90deg, #284A92, #528DBF)"
+   },
+   "children": [
+    {
+     "w": "box",
+     "dir": "column",
+     "children": [
+      {
+       "w": "image",
+       "src": "https://blueevolution.biz/wp-content/uploads/2026/11/BE-white-logo-e1795774431819-1.png",
+       "alt": "",
+       "iw": null,
+       "href": null,
+       "align": null,
+       "mono": false
+      },
+      {
+       "w": "button",
+       "margin": "0 0 -10px 0",
+       "text": "About us",
+       "href": "/blue-evolution/",
+       "style": "underline",
+       "color": "white",
+       "align": null
+      },
+      {
+       "w": "button",
+       "margin": "0 0 -10px 0",
+       "text": "Applications",
+       "href": "/applications/",
+       "style": "underline",
+       "color": "white",
+       "align": null
+      },
+      {
+       "w": "button",
+       "margin": "0 0 -10px 0",
+       "text": "Products",
+       "href": "/products/",
+       "style": "underline",
+       "color": "white",
+       "align": null
+      },
+      {
+       "w": "button",
+       "margin": "0 0 -10px 0",
+       "text": "Dealers",
+       "href": "/dealers/",
+       "style": "underline",
+       "color": "white",
+       "align": null
+      },
+      {
+       "w": "button",
+       "margin": "0 0 -10px 0",
+       "text": "News",
+       "href": "/news/",
+       "style": "underline",
+       "color": "white",
+       "align": null
+      },
+      {
+       "w": "button",
+       "margin": "0 0 -10px 0",
+       "text": "Contact us",
+       "href": "/contact-us/",
+       "style": "underline",
+       "color": "white",
+       "align": null
+      },
+      {
+       "w": "unknown",
+       "margin": "020px 0 0 -8px",
+       "padding": "0 0 0 0",
+       "type": "pix-social-icons"
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "hide": [
+      "mobile"
+     ],
+     "dir": "row",
+     "basis": "23.515%",
+     "children": [
+      {
+       "w": "box",
+       "dir": "column",
+       "children": [
+        {
+         "w": "text",
+         "html": "<h6><img class=\"alignleft wp-image-16355\" src=\"https://blueevolution.biz/wp-content/uploads/2024/12/germany.png\" alt=\"\" width=\"32\" height=\"32\" /><span style=\"color: #ffffff;\"><strong>BlueEvolution Germany</strong></span></h6>",
+         "align": "",
+         "color": "white",
+         "size": null
+        },
+        {
+         "w": "text",
+         "hide": [
+          "mobile"
+         ],
+         "html": "<p>Illertalstraße 3,<br />89281 Altenstadt<br />Germany</p>",
+         "align": "",
+         "color": "white",
+         "size": null
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "hide": [
+      "mobile"
+     ],
+     "dir": "row",
+     "children": [
+      {
+       "w": "box",
+       "dir": "column",
+       "children": [
+        {
+         "w": "text",
+         "html": "<h6><img class=\"alignleft wp-image-16356\" src=\"https://blueevolution.biz/wp-content/uploads/2024/12/italy.png\" alt=\"\" width=\"32\" height=\"32\" /><span style=\"color: #ffffff;\"><strong>BlueEvolution <br>\nItaly</strong></span></h6>",
+         "align": "",
+         "color": "white",
+         "size": null
+        },
+        {
+         "w": "text",
+         "hide": [
+          "mobile"
+         ],
+         "html": "<p>Piazzetta Albere 3/4<br />36060 Romano d’Ezzelino<br />Italy</p>",
+         "align": "",
+         "color": "white",
+         "size": null
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "hide": [
+      "mobile"
+     ],
+     "dir": "row",
+     "children": [
+      {
+       "w": "box",
+       "dir": "column",
+       "children": [
+        {
+         "w": "text",
+         "html": "<h6><img class=\"alignleft wp-image-16357 size-full\" src=\"https://blueevolution.biz/wp-content/uploads/2024/12/usa.png\" alt=\"\" width=\"32\" height=\"32\" /><span style=\"color: #ffffff;\"><strong>BlueEvolution <br>Inc</strong></span></h6>",
+         "align": "",
+         "color": "white",
+         "size": null
+        },
+        {
+         "w": "text",
+         "hide": [
+          "mobile"
+         ],
+         "html": "<p>3654 Swenson Ave<br />St Charles IL 60174<br />USA</p>",
+         "align": "",
+         "color": "white",
+         "size": null
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": "box",
+   "dir": "row",
+   "padding": "0 0 100px 0",
+   "margin": "0 0 0 0",
+   "bg": {
+    "gradient": "linear-gradient(-90deg, #284A92, #528DBF)"
+   },
+   "children": [
+    {
+     "w": "box",
+     "dir": "column",
+     "children": [
+      {
+       "w": "text",
+       "html": "<p><strong>BlueEvolution</strong> is a strategic partnership between beam GmbH (Germany) and TPA Spa (Italy).<br />BlueEvolution US Inc. is a registered company in the United States, with headquarters at 3654 Swenson Ave, St Charles, IL 60174.</p><p><span style=\"text-decoration: underline;\">Privacy Policy</span> - <span style=\"text-decoration: underline;\">Cookie Policy</span> </p>",
+       "align": "center",
+       "color": "white",
+       "size": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

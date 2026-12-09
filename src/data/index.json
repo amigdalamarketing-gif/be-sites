@@ -1,0 +1,261 @@
+[
+ {
+  "slug": "applications__healthcare",
+  "path": "/applications/healthcare/",
+  "title": "Healthcare",
+  "type": "page",
+  "elementor": true
+ },
+ {
+  "slug": "applications__janitorial",
+  "path": "/applications/janitorial/",
+  "title": "Janitorial",
+  "type": "page",
+  "elementor": true
+ },
+ {
+  "slug": "applications__restaurant",
+  "path": "/applications/restaurant/",
+  "title": "Restaurant",
+  "type": "page",
+  "elementor": true
+ },
+ {
+  "slug": "applications__car-cleaning-2",
+  "path": "/applications/car-cleaning-2/",
+  "title": "Car cleaning",
+  "type": "page",
+  "elementor": true
+ },
+ {
+  "slug": "products__blue-evolution-s",
+  "path": "/products/blue-evolution-s/",
+  "title": "BlueEvolution S+",
+  "type": "page",
+  "elementor": true
+ },
+ {
+  "slug": "products__blue-evolution-xl",
+  "path": "/products/blue-evolution-xl/",
+  "title": "BlueEvolution XL+",
+  "type": "page",
+  "elementor": true
+ },
+ {
+  "slug": "applications__restaurant-slim",
+  "path": "/applications/restaurant-slim/",
+  "title": "Restaurant - Slim",
+  "type": "page",
+  "elementor": false
+ },
+ {
+  "slug": "news",
+  "path": "/news/",
+  "title": "News",
+  "type": "page",
+  "elementor": false
+ },
+ {
+  "slug": "blueevolution-us",
+  "path": "/blueevolution-us/",
+  "title": "BlueEvolution US",
+  "type": "page",
+  "elementor": true
+ },
+ {
+  "slug": "return-policy",
+  "path": "/return-policy/",
+  "title": "Return policy",
+  "type": "page",
+  "elementor": true
+ },
+ {
+  "slug": "warranty-terms-and-conditions",
+  "path": "/warranty-terms-and-conditions/",
+  "title": "Warranty Terms and Conditions",
+  "type": "page",
+  "elementor": true
+ },
+ {
+  "slug": "applications",
+  "path": "/applications/",
+  "title": "Applications",
+  "type": "page",
+  "elementor": true
+ },
+ {
+  "slug": "applications__food-industry",
+  "path": "/applications/food-industry/",
+  "title": "Food Industry",
+  "type": "page",
+  "elementor": true
+ },
+ {
+  "slug": "blue-evolution",
+  "path": "/blue-evolution/",
+  "title": "BlueEvolution",
+  "type": "page",
+  "elementor": true
+ },
+ {
+  "slug": "products",
+  "path": "/products/",
+  "title": "Products",
+  "type": "page",
+  "elementor": true
+ },
+ {
+  "slug": "dealers",
+  "path": "/dealers/",
+  "title": "Dealers",
+  "type": "page",
+  "elementor": true
+ },
+ {
+  "slug": "applications__transportation",
+  "path": "/applications/transportation/",
+  "title": "Transportation",
+  "type": "page",
+  "elementor": true
+ },
+ {
+  "slug": "applications__school",
+  "path": "/applications/school/",
+  "title": "School",
+  "type": "page",
+  "elementor": true
+ },
+ {
+  "slug": "applications__hospitality",
+  "path": "/applications/hospitality/",
+  "title": "Hospitality",
+  "type": "page",
+  "elementor": true
+ },
+ {
+  "slug": "applications__veterinary",
+  "path": "/applications/veterinary/",
+  "title": "Veterinary",
+  "type": "page",
+  "elementor": true
+ },
+ {
+  "slug": "applications__house-cleaning",
+  "path": "/applications/house-cleaning/",
+  "title": "House Cleaning",
+  "type": "page",
+  "elementor": true
+ },
+ {
+  "slug": "applications__store",
+  "path": "/applications/store/",
+  "title": "Store",
+  "type": "page",
+  "elementor": true
+ },
+ {
+  "slug": "applications__gym-and-wellness",
+  "path": "/applications/gym-and-wellness/",
+  "title": "Gym and Wellness",
+  "type": "page",
+  "elementor": true
+ },
+ {
+  "slug": "applications__industry",
+  "path": "/applications/industry/",
+  "title": "Industry",
+  "type": "page",
+  "elementor": true
+ },
+ {
+  "slug": "applications__craft",
+  "path": "/applications/craft/",
+  "title": "Craft",
+  "type": "page",
+  "elementor": true
+ },
+ {
+  "slug": "products__steam-commander",
+  "path": "/products/steam-commander/",
+  "title": "Steam Commander",
+  "type": "page",
+  "elementor": true
+ },
+ {
+  "slug": "products__limatic",
+  "path": "/products/limatic/",
+  "title": "Limatic",
+  "type": "page",
+  "elementor": true
+ },
+ {
+  "slug": "contact-us",
+  "path": "/contact-us/",
+  "title": "Contact us",
+  "type": "page",
+  "elementor": true
+ },
+ {
+  "slug": "__footer",
+  "path": "__footer",
+  "title": "Footer",
+  "type": "pixfooter",
+  "elementor": true
+ },
+ {
+  "slug": "home",
+  "path": "/",
+  "title": "Homepage",
+  "type": "page",
+  "elementor": true
+ },
+ {
+  "slug": "products__steam-hero",
+  "path": "/products/steam-hero/",
+  "title": "Steam Hero",
+  "type": "page",
+  "elementor": true
+ },
+ {
+  "slug": "blue-evolution-at-issa-show-north-america-2024",
+  "path": "/blue-evolution-at-issa-show-north-america-2024/",
+  "title": "BlueEvolution at ISSA Show North America 2024!",
+  "type": "post",
+  "elementor": true
+ },
+ {
+  "slug": "blue-evolution-expands-global-reach-with-new-u-s-headquarters",
+  "path": "/blue-evolution-expands-global-reach-with-new-u-s-headquarters/",
+  "title": "BlueEvolution Expands Global Reach with New U.S. Headquarters",
+  "type": "post",
+  "elementor": false
+ },
+ {
+  "slug": "blue-evolution-revolutionizes-hertz-cleaning-operations",
+  "path": "/blue-evolution-revolutionizes-hertz-cleaning-operations/",
+  "title": "BlueEvolution Revolutionizes Hertz Cleaning Operations",
+  "type": "post",
+  "elementor": true
+ },
+ {
+  "slug": "nationwide-distribution-partnership-in-north-america",
+  "path": "/nationwide-distribution-partnership-in-north-america/",
+  "title": "Nationwide distribution partnership in North America",
+  "type": "post",
+  "elementor": true
+ },
+ {
+  "slug": "blue-evolution-us-at-the-imperial-brady-2026-partner-conference",
+  "path": "/blue-evolution-us-at-the-imperial-brady-2026-partner-conference/",
+  "title": "BlueEvolution US at the Imperial Brady 2026 Partner Conference",
+  "type": "post",
+  "elementor": true
+ },
+ {
+  "slug": "blue-evolution-us-at-issa-show-north-america-2026",
+  "path": "/blue-evolution-us-at-issa-show-north-america-2026/",
+  "title": "BlueEvolution US at ISSA Show North America 2026",
+  "type": "post",
+  "elementor": true
+ }
+]

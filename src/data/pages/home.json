@@ -1,0 +1,495 @@
+{
+ "path": "/",
+ "title": "Homepage",
+ "type": "page",
+ "date": "2024-12-02 09:28:11",
+ "seoTitle": null,
+ "seoDescription": null,
+ "tree": [
+  {
+   "w": "box",
+   "dir": "row",
+   "boxed": true,
+   "padding": "60px 0 120px 0",
+   "bg": {
+    "video": "https://blueevolution.biz/wp-content/uploads/2024/12/video-homepage.mp4"
+   },
+   "overlay": {
+    "color": "#000000",
+    "opacity": 0.25
+   },
+   "children": [
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "60%",
+     "children": [
+      {
+       "w": "badge",
+       "margin": "100px 0 0 0",
+       "hide": [
+        "mobile"
+       ],
+       "text": "Producers of professional steam vacuum cleaners",
+       "align": "left"
+      },
+      {
+       "w": "heading",
+       "margin": "0 0 0 0",
+       "words": [
+        "Food Industry",
+        "Janitorial",
+        "Restaurants",
+        "Healthcare",
+        "Cars",
+        "Gastronomies",
+        "Frozen Rooms"
+       ],
+       "text": "State of the art <br />Steam Cleaning for ",
+       "tag": "h2",
+       "align": "left",
+       "color": "white"
+      },
+      {
+       "w": "text",
+       "margin": "0 0 20px 0",
+       "html": "Sanitize using the power of steam and advanced water filters. Keep your spaces clean and hygienic without using chemicals!",
+       "align": "",
+       "color": "white",
+       "size": "text-20"
+      },
+      {
+       "w": "button",
+       "padding": "20px 0 0 0",
+       "text": "Find our dealers",
+       "href": "/dealers/",
+       "style": "solid",
+       "color": "gradient-primary",
+       "align": null
+      },
+      {
+       "w": "gallery",
+       "padding": "30px 0 0 0",
+       "items": [
+        "https://blueevolution.biz/wp-content/uploads/2024/11/nsf-certification.png",
+        "https://blueevolution.biz/wp-content/uploads/2024/11/haccp-1.png",
+        "https://blueevolution.biz/wp-content/uploads/2024/11/tuv-sud-1.png",
+        "https://blueevolution.biz/wp-content/uploads/2024/11/ETL_C.webp",
+        "https://blueevolution.biz/wp-content/uploads/2024/11/iec-1.png"
+       ]
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "40%",
+     "children": []
+    }
+   ]
+  },
+  {
+   "w": "box",
+   "dir": "row",
+   "alignItems": "center",
+   "margin": "0 0 40px 0",
+   "children": [
+    {
+     "w": "box",
+     "dir": "column",
+     "children": [
+      {
+       "w": "heading",
+       "margin": "0 0 0 0",
+       "padding": "0 0 10px 0",
+       "text": "Most advanced  steam vacuum cleaners  on the market.",
+       "tag": "h2",
+       "align": "left",
+       "color": "heading-default"
+      },
+      {
+       "w": "badge",
+       "margin": "150px 0 0 0",
+       "text": "Products for cleaning",
+       "align": "left"
+      },
+      {
+       "w": "text",
+       "padding": "0 0 10px 0",
+       "html": "Experience unmatched efficiency, hygiene, and sustainability with cutting-edge steam technology.",
+       "align": "",
+       "color": "body-default",
+       "size": "text-20"
+      },
+      {
+       "w": "list",
+       "items": [
+        "93% water saved",
+        "99.9% germs free",
+        "70% cleaning time saved"
+       ]
+      },
+      {
+       "w": "button",
+       "padding": "20px 0 0 0",
+       "text": "Discover all solutions",
+       "href": "/products/",
+       "style": "solid",
+       "color": "gradient-primary",
+       "align": null
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "children": [
+      {
+       "w": "image",
+       "margin": "-50px 0 0 0",
+       "src": "https://blueevolution.biz/wp-content/uploads/2024/12/professional-steam-vacuum-cleaners.png",
+       "alt": "",
+       "iw": null,
+       "href": "/products/",
+       "align": null,
+       "mono": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": "box",
+   "dir": "column",
+   "padding": "60px 0 040px 0",
+   "children": [
+    {
+     "w": "badge",
+     "margin": "50px 0 0 0",
+     "text": "Commercial partners worldwide",
+     "align": "center"
+    },
+    {
+     "w": "heading",
+     "text": "A Global Network of Partners",
+     "tag": "h2",
+     "align": "",
+     "color": null
+    },
+    {
+     "w": "text",
+     "padding": "0 0 10px 0",
+     "html": "From Europe to Asia, Americas to the Middle East, our global dealer network ensures you always have expert support nearby.",
+     "align": "center",
+     "color": "body-default",
+     "size": "text-20"
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "justify": "center",
+     "minHeight": "335px",
+     "bg": {
+      "image": "https://blueevolution.biz/wp-content/uploads/2024/12/shutterstock_2212948463.jpg",
+      "position": "center center"
+     },
+     "overlay": {
+      "color": "#141414"
+     },
+     "radius": "8px 8px 8px 8px",
+     "children": [
+      {
+       "w": "box",
+       "dir": "row",
+       "justify": "space-evenly",
+       "alignItems": "center",
+       "radius": "8px 8px 8px 8px",
+       "children": [
+        {
+         "w": "box",
+         "dir": "row",
+         "basis": "20%",
+         "justify": "center",
+         "children": [
+          {
+           "w": "number",
+           "value": "7mln",
+           "label": "produced",
+           "color": "white"
+          }
+         ]
+        },
+        {
+         "w": "box",
+         "dir": "row",
+         "basis": "20%",
+         "justify": "center",
+         "children": [
+          {
+           "w": "number",
+           "value": "65",
+           "label": "countries",
+           "color": "white"
+          }
+         ]
+        },
+        {
+         "w": "box",
+         "dir": "row",
+         "basis": "20%",
+         "justify": "center",
+         "children": [
+          {
+           "w": "number",
+           "value": "30years ",
+           "label": "experience",
+           "color": "white"
+          }
+         ]
+        },
+        {
+         "w": "box",
+         "dir": "row",
+         "basis": "20%",
+         "justify": "center",
+         "children": [
+          {
+           "w": "number",
+           "value": "150",
+           "label": "patents",
+           "color": "white"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": "box",
+   "dir": "row",
+   "justify": "center",
+   "margin": "20px 0 60px 0",
+   "bg": {
+    "gradient": "linear-gradient(180deg, #284A92, #528DBF)"
+   },
+   "children": [
+    {
+     "w": "button",
+     "padding": "0 0 10px 0",
+     "text": "Find your dealer",
+     "href": "/dealers/",
+     "style": "solid",
+     "color": "gradient-primary",
+     "align": null
+    }
+   ]
+  },
+  {
+   "w": "box",
+   "dir": "row",
+   "justify": "space-evenly",
+   "alignItems": "center",
+   "minHeight": "0px",
+   "margin": "0 0 40px 0",
+   "children": [
+    {
+     "w": "box",
+     "dir": "column",
+     "children": [
+      {
+       "w": "heading",
+       "text": "Transforming Every Business",
+       "tag": "h2",
+       "align": "left",
+       "color": "heading-default"
+      },
+      {
+       "w": "badge",
+       "margin": "0 0 0 0",
+       "text": "Cleaning solutions across industries",
+       "align": "left"
+      },
+      {
+       "w": "text",
+       "padding": "0 0 10px 0",
+       "html": "BlueEvolution’s steam and vacuum technology revolutionizes cleaning across countless sectors. Sanitize cold storage without defrosting, clean air filters in AC units and cooling fans, vacuum and sanitize veterinary clinics, purify air for retirement homes, deep-clean restaurants, maintain spotless healthcare facilities, and optimize hygiene in food production lines.\nThe applications are limitless, redefining cleaning standards everywhere!",
+       "align": "",
+       "color": "body-default",
+       "size": "text-20"
+      },
+      {
+       "w": "button",
+       "padding": "20px 10px 10px 0",
+       "hide": [
+        "mobile"
+       ],
+       "text": "Discover all applications",
+       "href": "/applications/",
+       "style": "solid",
+       "color": "gradient-primary",
+       "align": null
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "alignItems": "flex-end",
+     "minHeight": "0px",
+     "children": [
+      {
+       "w": "gallery",
+       "width": "73%",
+       "items": []
+      },
+      {
+       "w": "button",
+       "padding": "0 0 10px 0",
+       "hide": [
+        "desktop",
+        "tablet"
+       ],
+       "text": "Discover all applications",
+       "href": "/applications/",
+       "style": "solid",
+       "color": "gradient-primary",
+       "align": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": "box",
+   "dir": "column",
+   "padding": "60px 0 0 0",
+   "children": [
+    {
+     "w": "badge",
+     "margin": "50px 0 0 0",
+     "text": "Versatile solutions for any business application",
+     "align": "center"
+    },
+    {
+     "w": "heading",
+     "text": "Changing the game in cleaning",
+     "tag": "h2",
+     "align": "",
+     "color": null
+    },
+    {
+     "w": "text",
+     "padding": "0 0 10px 0",
+     "html": "Specialized steam cleaning solutions tailored to the unique hygiene requirements of your industry.",
+     "align": "center",
+     "color": "body-default",
+     "size": "text-20"
+    },
+    {
+     "w": "unknown",
+     "type": "slider_revolution"
+    }
+   ]
+  },
+  {
+   "w": "box",
+   "dir": "row",
+   "justify": "center",
+   "padding": "0 0 50px 0",
+   "margin": "50px 0 60px 0",
+   "children": [
+    {
+     "w": "button",
+     "margin": "0 0 0 0",
+     "padding": "0 0 0 0",
+     "text": "Discover all applications",
+     "href": "/applications/",
+     "style": "solid",
+     "color": "gradient-primary",
+     "align": null
+    }
+   ]
+  },
+  {
+   "w": "box",
+   "dir": "row",
+   "justify": "center",
+   "minHeight": "141px",
+   "padding": "0 0 50px 0",
+   "margin": "50px 0 0 0",
+   "children": [
+    {
+     "w": "box",
+     "dir": "row",
+     "basis": "53.757%",
+     "justify": "flex-start",
+     "alignItems": "center",
+     "padding": "35px 35px 35px 35px",
+     "margin": "60px 0 0 0",
+     "cls": "bg-white shadow-lg rounded-10",
+     "children": [
+      {
+       "w": "box",
+       "dir": "column",
+       "basis": "100%",
+       "justify": "center",
+       "children": [
+        {
+         "w": "heading",
+         "text": "Become Our Distributor",
+         "tag": "h2",
+         "align": "",
+         "color": "#4172AC"
+        },
+        {
+         "w": "text",
+         "html": "<p>Join our distribution network and bring our professional cleaning solutions to new markets. We are looking for reliable partners who share our commitment to quality, innovation, and long-term growth.</p>",
+         "align": "",
+         "color": "#555555",
+         "size": null
+        },
+        {
+         "w": "button",
+         "margin": "0 0 0 0",
+         "padding": "0 10px 0 0",
+         "text": "Contact us",
+         "href": "/contact-us/",
+         "style": "solid",
+         "color": "gradient-primary",
+         "align": null
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "row",
+     "basis": "69%",
+     "justify": "flex-start",
+     "alignItems": "center",
+     "padding": "35px 35px 35px 35px",
+     "margin": "60px 0 0 0",
+     "overlay": {
+      "image": "https://blueevolution.biz/wp-content/uploads/2026/08/docusign-7RWBSYA9Rro-unsplash-scaled.jpg",
+      "position": "center center",
+      "opacity": 1
+     },
+     "cls": "bg-white rounded-10",
+     "children": [
+      {
+       "w": "box",
+       "dir": "column",
+       "basis": "81%",
+       "justify": "center",
+       "children": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

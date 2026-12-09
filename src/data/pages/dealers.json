@@ -1,0 +1,704 @@
+{
+ "path": "/dealers/",
+ "title": "Dealers",
+ "type": "page",
+ "date": "2026-08-07 14:37:28",
+ "seoTitle": null,
+ "seoDescription": null,
+ "tree": [
+  {
+   "w": "box",
+   "dir": "column",
+   "padding": "40px 0 60px 0",
+   "children": [
+    {
+     "w": "box",
+     "dir": "column",
+     "padding": "0 0 0 0",
+     "margin": "0 0 0 0",
+     "children": [
+      {
+       "w": "badge",
+       "margin": "20px 0 0 0",
+       "text": "Global reach, local expertise",
+       "align": "left"
+      },
+      {
+       "w": "heading",
+       "text": "BlueEvolution: 3 headquarters and a worldwide dealer network",
+       "tag": "h2",
+       "align": "center",
+       "color": null
+      },
+      {
+       "w": "text",
+       "html": "<p>BlueEvolution operates from three key locations: <strong>Germany</strong>, <strong>Italy</strong>, and a new <strong>USA</strong> headquarters. Opened in 2023, this expansion was driven by the growing demand for sustainable cleaning solutions across the United States. Its innovative cleaning solutions are further supported by a global network of trusted dealers, ensuring reliable distribution and service for industries worldwide.</p>",
+       "align": "center",
+       "color": null,
+       "size": null
+      },
+      {
+       "w": "text",
+       "hide": [
+        "mobile"
+       ],
+       "html": "[display-map id='17908']"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": "box",
+   "dir": "row",
+   "padding": "0 0 80px 0",
+   "children": [
+    {
+     "w": "box",
+     "dir": "column",
+     "justify": "flex-start",
+     "padding": "30px 30px 30px 30px",
+     "bg": {
+      "gradient": "linear-gradient(85deg, #518CBE, #385897)"
+     },
+     "overlay": {
+      "color": "#FFFFFF00"
+     },
+     "radius": "8px 8px 8px 8px",
+     "children": [
+      {
+       "w": "image",
+       "padding": "0 0 0 8px",
+       "src": "https://blueevolution.biz/wp-content/uploads/2026/11/BE-white-logo-e1795774431819.png",
+       "alt": "",
+       "iw": "98%",
+       "href": null,
+       "align": "start",
+       "mono": false
+      },
+      {
+       "w": "box",
+       "dir": "column",
+       "basis": "100%",
+       "justify": "center",
+       "margin": "0 0 0 0",
+       "children": [
+        {
+         "w": "heading",
+         "text": "BlueEvolution US",
+         "tag": "h6",
+         "align": "",
+         "color": "#FFFFFF"
+        },
+        {
+         "w": "text",
+         "html": "<p><strong>United States</strong></p><p>BlueEvolutionUS<br />https://blueevolutionus.com/</p>",
+         "align": "",
+         "color": "#F7F7F7",
+         "size": null
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "justify": "flex-start",
+     "padding": "30px 30px 30px 30px",
+     "bg": {
+      "gradient": "linear-gradient(85deg, #518CBE, #385897)"
+     },
+     "overlay": {
+      "color": "#FFFFFF00"
+     },
+     "radius": "8px 8px 8px 8px",
+     "children": [
+      {
+       "w": "image",
+       "padding": "0 0 0 8px",
+       "width": "53.37%",
+       "src": "https://blueevolution.biz/wp-content/uploads/2026/08/beam-light-300x95-1.png",
+       "alt": "",
+       "iw": "95%",
+       "href": null,
+       "align": "start",
+       "mono": false
+      },
+      {
+       "w": "box",
+       "dir": "column",
+       "basis": "100%",
+       "justify": "center",
+       "margin": "0 0 0 0",
+       "children": [
+        {
+         "w": "heading",
+         "text": "beam®",
+         "tag": "h6",
+         "align": "",
+         "color": "#FFFFFF"
+        },
+        {
+         "w": "text",
+         "html": "<p><strong>Germany</strong></p><p>beam GmbH<br />www.dampfsauger-beam.de</p>",
+         "align": "",
+         "color": "#F7F7F7",
+         "size": null
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "justify": "flex-start",
+     "padding": "30px 30px 30px 30px",
+     "bg": {
+      "gradient": "linear-gradient(85deg, #518CBE, #385897)"
+     },
+     "overlay": {
+      "color": "#FFFFFF00"
+     },
+     "radius": "8px 8px 8px 8px",
+     "children": [
+      {
+       "w": "image",
+       "padding": "0 0 0 8px",
+       "src": "https://blueevolution.biz/wp-content/uploads/2026/08/tpa-impex.png",
+       "alt": "",
+       "iw": "39%",
+       "href": null,
+       "align": "start",
+       "mono": false
+      },
+      {
+       "w": "box",
+       "dir": "column",
+       "basis": "100%",
+       "justify": "center",
+       "margin": "0 0 0 0",
+       "children": [
+        {
+         "w": "heading",
+         "text": "TPA Impex S.p.A.",
+         "tag": "h6",
+         "align": "",
+         "color": "#FFFFFF"
+        },
+        {
+         "w": "text",
+         "html": "<p><strong>Italy</strong></p><p>TPA Impex S.p.A.<br />+39 0424 832779<br />www.tpaimpex.com</p>",
+         "align": "",
+         "color": "#F7F7F7",
+         "size": null
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": "box",
+   "dir": "column",
+   "padding": "0 0 40px 0",
+   "children": [
+    {
+     "w": "heading",
+     "text": "Our main dealers",
+     "tag": "h2",
+     "align": "center",
+     "color": null
+    },
+    {
+     "w": "badge",
+     "margin": "20px 0 0 0",
+     "text": "A worldwide presence",
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "w": "box",
+   "dir": "row",
+   "padding": "0 0 80px 0",
+   "children": [
+    {
+     "w": "box",
+     "dir": "column",
+     "alignItems": "flex-start",
+     "padding": "30px 30px 30px 30px",
+     "bg": {
+      "color": "#FFFFFF"
+     },
+     "radius": "8px 8px 8px 8px",
+     "children": [
+      {
+       "w": "heading",
+       "text": "Imperial Brady",
+       "tag": "h6",
+       "align": "",
+       "color": "#3E6FAA"
+      },
+      {
+       "w": "text",
+       "html": "<p><strong>United States</strong></p><p>Imperial Brady</p>",
+       "align": "",
+       "color": null,
+       "size": null
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "alignItems": "flex-start",
+     "padding": "30px 30px 30px 30px",
+     "bg": {
+      "color": "#FFFFFF"
+     },
+     "radius": "8px 8px 8px 8px",
+     "children": [
+      {
+       "w": "heading",
+       "text": "BlueEvolution Argentina",
+       "tag": "h6",
+       "align": "",
+       "color": "#3E6FAA"
+      },
+      {
+       "w": "text",
+       "html": "<p><strong>S.A. Estancia La Pelada – Frigorífico Doina</strong></p><p>Buenos Aires<br />+54 11 2652 5090</p>",
+       "align": "",
+       "color": null,
+       "size": null
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "alignItems": "flex-start",
+     "padding": "30px 30px 30px 30px",
+     "bg": {
+      "color": "#FFFFFF"
+     },
+     "radius": "8px 8px 8px 8px",
+     "children": [
+      {
+       "w": "heading",
+       "text": "BlueEvolution China",
+       "tag": "h6",
+       "align": "",
+       "color": "#3E6FAA"
+      },
+      {
+       "w": "text",
+       "html": "<p><strong>Suzhou Yigao Electrical Co. Ltd</strong></p><p>Suzhou Industrial Park, Jiangsu, China</p>",
+       "align": "",
+       "color": null,
+       "size": null
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "alignItems": "flex-start",
+     "padding": "30px 30px 30px 30px",
+     "bg": {
+      "color": "#FFFFFF"
+     },
+     "radius": "8px 8px 8px 8px",
+     "children": [
+      {
+       "w": "heading",
+       "text": "BlueEvolution Czech Republic",
+       "tag": "h6",
+       "align": "",
+       "color": "#3E6FAA"
+      },
+      {
+       "w": "text",
+       "html": "<p><strong>Gastro Mach s.r.o. </strong></p><p>Jeseník – Bukovice, Czech Republic <br />+420 584 420 289</p>",
+       "align": "",
+       "color": null,
+       "size": null
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "alignItems": "flex-start",
+     "padding": "30px 30px 30px 30px",
+     "bg": {
+      "color": "#FFFFFF"
+     },
+     "radius": "8px 8px 8px 8px",
+     "children": [
+      {
+       "w": "heading",
+       "text": "BlueEvolution Denmark",
+       "tag": "h6",
+       "align": "",
+       "color": "#3E6FAA"
+      },
+      {
+       "w": "text",
+       "html": "<p><strong>Dansk Procesventilation ApS</strong></p><p>Greve, Denmark<br />+45 61 279 379</p>",
+       "align": "",
+       "color": null,
+       "size": null
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "alignItems": "flex-start",
+     "padding": "30px 30px 30px 30px",
+     "bg": {
+      "color": "#FFFFFF"
+     },
+     "radius": "8px 8px 8px 8px",
+     "children": [
+      {
+       "w": "heading",
+       "text": "BlueEvolution Finland",
+       "tag": "h6",
+       "align": "",
+       "color": "#3E6FAA"
+      },
+      {
+       "w": "text",
+       "html": "<p><strong>Clean Key Oy</strong></p><p>Helsinki, Finland <br />+358 40 542 1856</p>",
+       "align": "",
+       "color": null,
+       "size": null
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "alignItems": "flex-start",
+     "padding": "30px 30px 30px 30px",
+     "bg": {
+      "color": "#FFFFFF"
+     },
+     "radius": "8px 8px 8px 8px",
+     "children": [
+      {
+       "w": "heading",
+       "text": "BlueEvolution France",
+       "tag": "h6",
+       "align": "",
+       "color": "#3E6FAA"
+      },
+      {
+       "w": "text",
+       "html": "<p><strong>Vapeur Résidentiel</strong></p><p>Montluçon, France</p>",
+       "align": "",
+       "color": null,
+       "size": null
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "alignItems": "flex-start",
+     "padding": "30px 30px 30px 30px",
+     "bg": {
+      "color": "#FFFFFF"
+     },
+     "radius": "8px 8px 8px 8px",
+     "children": [
+      {
+       "w": "heading",
+       "text": "BlueEvolution Guatemala",
+       "tag": "h6",
+       "align": "",
+       "color": "#3E6FAA"
+      },
+      {
+       "w": "text",
+       "html": "<p><strong>Pacto Ambiental</strong></p><p>Centro Empresarial Zona Pradera, Guatemala City, Guatemala <br />+502 5865 4086</p>",
+       "align": "",
+       "color": null,
+       "size": null
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "alignItems": "flex-start",
+     "padding": "30px 30px 30px 30px",
+     "bg": {
+      "color": "#FFFFFF"
+     },
+     "radius": "8px 8px 8px 8px",
+     "children": [
+      {
+       "w": "heading",
+       "text": "BlueEvolution Kuwait",
+       "tag": "h6",
+       "align": "",
+       "color": "#3E6FAA"
+      },
+      {
+       "w": "text",
+       "html": "<p><strong>Al-Rashed International Shipping Co.</strong></p><p>Safat, Kuwait<br />+965 2291 2950</p>",
+       "align": "",
+       "color": null,
+       "size": null
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "alignItems": "flex-start",
+     "padding": "30px 30px 30px 30px",
+     "bg": {
+      "color": "#FFFFFF"
+     },
+     "radius": "8px 8px 8px 8px",
+     "children": [
+      {
+       "w": "heading",
+       "text": "BlueEvolution New Zealand",
+       "tag": "h6",
+       "align": "",
+       "color": "#3E6FAA"
+      },
+      {
+       "w": "text",
+       "html": "<p><strong>Proquip NZ Ltd</strong></p><p>Wellington, New Zealand<br />+64 4 566 7847</p>",
+       "align": "",
+       "color": null,
+       "size": null
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "alignItems": "flex-start",
+     "padding": "30px 30px 30px 30px",
+     "bg": {
+      "color": "#FFFFFF"
+     },
+     "radius": "8px 8px 8px 8px",
+     "children": [
+      {
+       "w": "heading",
+       "text": "BlueEvolution Poland",
+       "tag": "h6",
+       "align": "",
+       "color": "#3E6FAA"
+      },
+      {
+       "w": "text",
+       "html": "<p><strong>Kastell Sp. z o.o. Sp.k. </strong></p><p>Błonie, Poland<br />+48 609 470 403</p>",
+       "align": "",
+       "color": null,
+       "size": null
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "alignItems": "flex-start",
+     "padding": "30px 30px 30px 30px",
+     "bg": {
+      "color": "#FFFFFF"
+     },
+     "radius": "8px 8px 8px 8px",
+     "children": [
+      {
+       "w": "heading",
+       "text": "BlueEvolution Saudi Arabia",
+       "tag": "h6",
+       "align": "",
+       "color": "#3E6FAA"
+      },
+      {
+       "w": "text",
+       "html": "<p><strong>Shaiba Trading &amp; Contracting Co. Ltd</strong></p><p>Riyadh, Saudi Arabia<br />+966 59 595 9095</p>",
+       "align": "",
+       "color": null,
+       "size": null
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "alignItems": "flex-start",
+     "padding": "30px 30px 30px 30px",
+     "bg": {
+      "color": "#FFFFFF"
+     },
+     "radius": "8px 8px 8px 8px",
+     "children": [
+      {
+       "w": "heading",
+       "text": "BlueEvolution Singapore",
+       "tag": "h6",
+       "align": "",
+       "color": "#3E6FAA"
+      },
+      {
+       "w": "text",
+       "html": "<p><strong>Klenco Pte Ltd</strong></p><p>Singapore<br />+65 6862 3388</p>",
+       "align": "",
+       "color": null,
+       "size": null
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "alignItems": "flex-start",
+     "padding": "30px 30px 30px 30px",
+     "bg": {
+      "color": "#FFFFFF"
+     },
+     "radius": "8px 8px 8px 8px",
+     "children": [
+      {
+       "w": "heading",
+       "text": "BlueEvolution South Africa",
+       "tag": "h6",
+       "align": "",
+       "color": "#3E6FAA"
+      },
+      {
+       "w": "text",
+       "html": "<p><strong>Focal Communications CC</strong></p><p>Johannesburg, South Africa<br />+27 11 465 8579</p>",
+       "align": "",
+       "color": null,
+       "size": null
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "alignItems": "flex-start",
+     "padding": "30px 30px 30px 30px",
+     "bg": {
+      "color": "#FFFFFF"
+     },
+     "radius": "8px 8px 8px 8px",
+     "children": [
+      {
+       "w": "heading",
+       "text": "BlueEvolution South Korea",
+       "tag": "h6",
+       "align": "",
+       "color": "#3E6FAA"
+      },
+      {
+       "w": "text",
+       "html": "<p><strong>J.S. Cleaning Solution Co. Ltd</strong></p><p>Geumcheon-gu, Seoul, South Korea<br />+82 2 9538 5289</p>",
+       "align": "",
+       "color": null,
+       "size": null
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "hide": [
+      "desktop",
+      "tablet",
+      "mobile"
+     ],
+     "dir": "column",
+     "alignItems": "flex-start",
+     "padding": "30px 30px 30px 30px",
+     "bg": {
+      "color": "#FFFFFF"
+     },
+     "radius": "8px 8px 8px 8px",
+     "children": [
+      {
+       "w": "heading",
+       "text": "BlueEvolution Sweden",
+       "tag": "h6",
+       "align": "",
+       "color": "#3E6FAA"
+      },
+      {
+       "w": "text",
+       "html": "<p><strong>AJOUR TRADING SWEDEN AB</strong></p><p>Landvetter, Sweden<br />+46 31 87 05</p>",
+       "align": "",
+       "color": null,
+       "size": null
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "alignItems": "flex-start",
+     "padding": "30px 30px 30px 30px",
+     "bg": {
+      "color": "#FFFFFF"
+     },
+     "radius": "8px 8px 8px 8px",
+     "children": [
+      {
+       "w": "heading",
+       "text": "BlueEvolution Türkiye",
+       "tag": "h6",
+       "align": "",
+       "color": "#3E6FAA"
+      },
+      {
+       "w": "text",
+       "html": "<p><strong>Medley</strong></p><p>Istanbul, Türkiye<br />+90 212 233 5950</p>",
+       "align": "",
+       "color": null,
+       "size": null
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "alignItems": "flex-start",
+     "padding": "30px 30px 30px 30px",
+     "bg": {
+      "color": "#FFFFFF"
+     },
+     "radius": "8px 8px 8px 8px",
+     "children": [
+      {
+       "w": "heading",
+       "text": "BlueEvolution UAE",
+       "tag": "h6",
+       "align": "",
+       "color": "#3E6FAA"
+      },
+      {
+       "w": "text",
+       "html": "<p><strong>Hygiene Tech Cleaning Equipment Trading LLC</strong></p><p>KIZAD Park Logistics, Warehouse C-29, Abu Dhabi, UAE<br />+971 2 552 5473</p>",
+       "align": "",
+       "color": null,
+       "size": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

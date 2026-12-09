@@ -1,0 +1,154 @@
+{
+ "path": "/return-policy/",
+ "title": "Return policy",
+ "type": "page",
+ "date": "2024-04-04 09:16:17",
+ "seoTitle": null,
+ "seoDescription": null,
+ "tree": [
+  {
+   "w": "box",
+   "anchor": "productsfor",
+   "dir": "row",
+   "boxed": true,
+   "padding": "100px 0 0 0",
+   "children": [
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "100%",
+     "children": [
+      {
+       "w": "heading",
+       "margin": "0 0 50px 0",
+       "text": "Return Policy",
+       "tag": "h3",
+       "align": "left",
+       "color": "gradient-primary"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": "box",
+   "dir": "row",
+   "boxed": true,
+   "margin": "0 0 0 0",
+   "children": [
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "100%",
+     "children": [
+      {
+       "w": "heading",
+       "margin": "-10px 0 0 0",
+       "text": "Policy Details and Exclusions",
+       "tag": "h2",
+       "align": "left",
+       "color": "gradient-primary"
+      },
+      {
+       "w": "text",
+       "html": "<p class=\"p1\"><span class=\"s1\">BlueEvolutionUSA offers a 15-day return policy if our steam cleaners did not perform as advertised. If you choose to return your steamer then it must be returned undamaged with all the accessories, original box, and packing materials.</span></p><p class=\"p1\"><span class=\"s1\"><b><i>The first day of the 15-day return period is the day the customer receives item:</i></b></span></p><p class=\"p1\"><span class=\"s1\">If a product is returned damaged or with missing items, we reserve the right to assess a restocking fee up to the full value of the purchase, depending on the items damaged or missing.</span></p><p class=\"p1\"><span class=\"s1\">Returns will not be accepted without a return authorization (RA) number. You may obtain an RMA by emailing ( blueevolutionus.com ). Once a return has been authorized and return instructions provided to the customer, the items must be returned postmarked within 1 week of receiving the RMA.</span></p><p class=\"p1\"><span class=\"s1\">The Steam Hero and BLUE EVOLUTION S+ must be returned by a freight forward company. Our customer service representative can assist with the process.</span></p><p class=\"p1\"><span class=\"s1\">Special freight truck deliveries (those items not delivered via UPS Small Package or FedEx Small Package) must be visually inspected at the time of delivery and any damage noted on the signed bill of lading or the delivery should be refused.</span></p>",
+       "align": "",
+       "color": "gray-6",
+       "size": null
+      },
+      {
+       "w": "heading",
+       "margin": "-10px 0 0 0",
+       "text": "Customer will still be responsible for the following charges:",
+       "tag": "h2",
+       "align": "left",
+       "color": "gradient-primary"
+      },
+      {
+       "w": "text",
+       "html": "<ul class=\"ul1\"><li class=\"li1\"><span class=\"s2\">Customers will be responsible for shipping charges incurred on both outbound and return shipment.</span></li><li class=\"li1\"><span class=\"s2\">Minimum 10% Restocking Fee</span></li><li class=\"li1\"><span class=\"s2\">Additional restocking fee if the steamer is not returned in original condition.</span></li></ul><p class=\"p2\"><span class=\"s3\">Please contact us with any questions you have about our return and exchange policies. We are more than happy to assist you.</span></p>",
+       "align": "",
+       "color": "gray-6",
+       "size": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": "box",
+   "dir": "row",
+   "boxed": true,
+   "margin": "50px 0 0 0",
+   "children": [
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "66%",
+     "children": [
+      {
+       "w": "heading",
+       "margin": "0 0 -15px 0",
+       "text": "BlueEvolution US",
+       "tag": "h3",
+       "align": "left",
+       "color": "gradient-primary"
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "33%",
+     "children": []
+    }
+   ]
+  },
+  {
+   "w": "box",
+   "dir": "row",
+   "boxed": true,
+   "margin": "0 0 50px 0",
+   "children": [
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "33%",
+     "children": [
+      {
+       "w": "list",
+       "items": [
+        "3654 Swenson Ave",
+        "St Charles IL 60174",
+        "Phone: ",
+        "E-mail: info@BlueEvolutionUS.com"
+       ]
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "33%",
+     "children": [
+      {
+       "w": "button",
+       "margin": "0 10px 10px 0",
+       "text": "See our solutions",
+       "href": "https://blueevolutionus.com/",
+       "style": "solid",
+       "color": "gradient-primary",
+       "align": null
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "33%",
+     "children": []
+    }
+   ]
+  }
+ ]
+}

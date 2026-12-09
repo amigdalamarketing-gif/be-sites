@@ -1,0 +1,487 @@
+{
+ "path": "/products/limatic/",
+ "title": "Limatic",
+ "type": "page",
+ "date": "2026-10-14 07:42:30",
+ "seoTitle": null,
+ "seoDescription": null,
+ "tree": [
+  {
+   "w": "box",
+   "dir": "row",
+   "boxed": true,
+   "padding": "60px 0 0 0",
+   "bg": {
+    "gradient": "linear-gradient(-90deg, #284A92, #528DBF)"
+   },
+   "children": [
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "100%",
+     "padding": "0 0 100px 0",
+     "children": [
+      {
+       "w": "heading",
+       "margin": "0 0 0 0",
+       "padding": "50px 0 0 0",
+       "text": "Powerful Cleaning, Effortless Performance",
+       "tag": "h2",
+       "align": "",
+       "color": "white"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": "box",
+   "dir": "row",
+   "boxed": true,
+   "padding": "0 0 40px 0",
+   "children": [
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "100%",
+     "children": [
+      {
+       "w": "box",
+       "dir": "row",
+       "boxed": true,
+       "children": [
+        {
+         "w": "box",
+         "dir": "column",
+         "basis": "40%",
+         "children": [
+          {
+           "w": "image",
+           "margin": "-150px 0 0 0",
+           "src": "https://blueevolution.biz/wp-content/uploads/2026/10/limatic-qqk6khweuvauolqanitc4ev0vdtf3nfmoh7rmp1v9c.png",
+           "alt": "",
+           "iw": null,
+           "href": null,
+           "align": null,
+           "mono": false
+          }
+         ]
+        },
+        {
+         "w": "box",
+         "dir": "column",
+         "basis": "60%",
+         "padding": "0 20px 0 20px",
+         "children": [
+          {
+           "w": "badge",
+           "margin": "0 0 0 0",
+           "text": "Steam & Vacuum Cleaner",
+           "align": null
+          },
+          {
+           "w": "heading",
+           "margin": "-5px 0 -15px 0",
+           "text": "Limatic",
+           "tag": "h2",
+           "align": "left",
+           "color": null
+          },
+          {
+           "w": "text",
+           "html": "Advanced steam cleaning for a cleaner, healthier home.",
+           "align": "",
+           "color": "gradient-primary",
+           "size": "text-24"
+          },
+          {
+           "w": "list",
+           "items": [
+            "High-temperature steam up to 162°C (324°F)",
+            "Integrated vacuum system with patented RAIN SYSTEM water filtration",
+            "Continuous refill system with a 3-minute heating time"
+           ]
+          },
+          {
+           "w": "button",
+           "anchor": "contact",
+           "text": "Ask for a quote",
+           "href": "#contact",
+           "style": "solid",
+           "color": "gradient-primary",
+           "align": null
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "w": "box",
+       "dir": "row",
+       "boxed": true,
+       "children": [
+        {
+         "w": "box",
+         "dir": "column",
+         "basis": "33%",
+         "padding": "30px 15px 30px 15px",
+         "children": [
+          {
+           "w": "heading",
+           "margin": "-5px 0 -15px 0",
+           "text": "Steam & Vacuum in One Step",
+           "tag": "h5",
+           "align": "left",
+           "color": "gradient-primary"
+          },
+          {
+           "w": "text",
+           "padding": "0 0 0 0",
+           "html": "Limatic combines powerful steam cleaning and adjustable vacuum suction in one versatile device. With steam temperatures up to 162°C, it effectively tackles dirt and residues across a wide range of household surfaces.",
+           "align": "",
+           "color": "heading-default",
+           "size": "text-18"
+          }
+         ]
+        },
+        {
+         "w": "box",
+         "dir": "column",
+         "basis": "33%",
+         "padding": "30px 15px 30px 15px",
+         "children": [
+          {
+           "w": "heading",
+           "margin": "-5px 0 -15px 0",
+           "text": "Advanced Water Filtration",
+           "tag": "h5",
+           "align": "left",
+           "color": "gradient-primary"
+          },
+          {
+           "w": "text",
+           "padding": "0 0 0 0",
+           "html": "The patented RAIN SYSTEM uses Venturi technology to capture dust, pollen, mites, and fine particles through water filtration. This innovative system supports effective cleaning while helping to reduce airborne dust.",
+           "align": "",
+           "color": "heading-default",
+           "size": "text-18"
+          }
+         ]
+        },
+        {
+         "w": "box",
+         "dir": "column",
+         "basis": "33%",
+         "padding": "30px 15px 30px 15px",
+         "children": [
+          {
+           "w": "heading",
+           "margin": "-5px 0 -15px 0",
+           "text": "Designed for Everyday Convenience",
+           "tag": "h5",
+           "align": "left",
+           "color": "gradient-primary"
+          },
+          {
+           "w": "text",
+           "padding": "0 0 0 0",
+           "html": "Limatic features continuous refilling, an Easy Clean System, and a removable electronic probe for easier maintenance. Its patented Slalom System improves maneuverability, making cleaning around furniture and other obstacles simpler.",
+           "align": "",
+           "color": "heading-default",
+           "size": "text-18"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": "box",
+   "dir": "column",
+   "bg": {
+    "color": "#FFFFFF"
+   },
+   "children": [
+    {
+     "w": "box",
+     "dir": "row",
+     "basis": "100%",
+     "margin": "-20px 0 0 0",
+     "children": [
+      {
+       "w": "box",
+       "dir": "row",
+       "basis": "20%",
+       "children": [
+        {
+         "w": "image",
+         "src": "https://blueevolution.biz/wp-content/uploads/2024/11/haccp-1.png",
+         "alt": "",
+         "iw": null,
+         "href": null,
+         "align": null,
+         "mono": false
+        }
+       ]
+      },
+      {
+       "w": "box",
+       "dir": "row",
+       "basis": "20%",
+       "children": [
+        {
+         "w": "image",
+         "src": "https://blueevolution.biz/wp-content/uploads/2024/11/tuv-sud-1.png",
+         "alt": "",
+         "iw": null,
+         "href": null,
+         "align": null,
+         "mono": false
+        }
+       ]
+      },
+      {
+       "w": "box",
+       "dir": "row",
+       "basis": "20%",
+       "children": [
+        {
+         "w": "image",
+         "src": "https://blueevolution.biz/wp-content/uploads/2024/11/ETL_C.webp",
+         "alt": "",
+         "iw": null,
+         "href": null,
+         "align": null,
+         "mono": false
+        }
+       ]
+      },
+      {
+       "w": "box",
+       "dir": "row",
+       "basis": "20%",
+       "children": [
+        {
+         "w": "image",
+         "src": "https://blueevolution.biz/wp-content/uploads/2024/11/iec-1.png",
+         "alt": "",
+         "iw": null,
+         "href": null,
+         "align": null,
+         "mono": false
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": "box",
+   "dir": "row",
+   "padding": "80px 80px 80px 80px",
+   "margin": "0 0 0 0",
+   "bg": {
+    "color": "#FFFFFF"
+   },
+   "children": [
+    {
+     "w": "box",
+     "dir": "row",
+     "basis": "1180%",
+     "children": [
+      {
+       "w": "raw",
+       "width": "100.876%",
+       "note": "comparison-table",
+       "data": {
+        "cols_count": "2",
+        "table_title": "Technical Data",
+        "items": [
+         {
+          "_id": "4dc9118",
+          "title": "Dimensions (LxWxH)",
+          "col_1_text": "52×33×27.5 cm",
+          "col_2_text": " 20.5×13×10.8 in"
+         },
+         {
+          "_id": "7d84d82",
+          "title": "Weight (approx.)",
+          "col_1_text": "  10.5 kg",
+          "col_2_text": " 23.1 lbs"
+         },
+         {
+          "_id": "093c94f",
+          "title": "Steam temperature (max.)",
+          "col_1_text": " 162°C",
+          "col_2_text": "324°F"
+         },
+         {
+          "title": "Maximum power consumption",
+          "col_1_icon": "Line/pixfort-icon-cross-1",
+          "col_2_icon": "Line/pixfort-icon-cross-1",
+          "_id": "9bee63d",
+          "col_1_text": "  3,400 W",
+          "col_2_text": "  3,400 W"
+         },
+         {
+          "title": "Boiler power",
+          "col_1_icon": "Line/pixfort-icon-cross-1",
+          "col_2_icon": "Line/pixfort-icon-cross-1",
+          "col_1_text": "2,200W",
+          "col_2_text": "2,200 W",
+          "_id": "05b5338"
+         },
+         {
+          "title": "Vacuum power",
+          "col_1_icon": "Line/pixfort-icon-cross-1",
+          "col_2_icon": "Line/pixfort-icon-cross-1",
+          "col_1_text": "1,200W",
+          "col_2_text": "1,200 W",
+          "_id": "262b731"
+         },
+         {
+          "_id": "a01e5fc",
+          "title": "Rated voltage",
+          "col_1_text": "230 V",
+          "col_2_text": "230 V"
+         },
+         {
+          "_id": "a4838cb",
+          "title": "Heating time (approx.)",
+          "col_1_text": "  3 minutes",
+          "col_2_text": "3 minutes"
+         },
+         {
+          "title": "Steam production",
+          "col_1_text": "50 g/min",
+          "col_2_text": "1.76 oz/min",
+          "_id": "9c930ec"
+         },
+         {
+          "_id": "3adeb93",
+          "title": "Water tank (approx.)",
+          "col_1_text": "1 liter",
+          "col_2_text": " 0.26 US gal"
+         },
+         {
+          "title": "Water filtration system",
+          "col_1_text": "  Water Venturi",
+          "col_2_text": "  Water Venturi",
+          "_id": "d586cd7"
+         },
+         {
+          "_id": "84f0cc3",
+          "title": "Automatic refill system",
+          "col_1_media_type": "icon",
+          "col_1_icon": "Line/pixfort-icon-check-1",
+          "col_2_media_type": "icon",
+          "col_2_icon": "Line/pixfort-icon-check-1"
+         },
+         {
+          "title": "Hot water extraction",
+          "col_1_media_type": "icon",
+          "col_1_icon": "Line/pixfort-icon-check-1",
+          "col_2_media_type": "icon",
+          "col_2_icon": "Line/pixfort-icon-check-1",
+          "_id": "79bd2b8"
+         }
+        ],
+        "delay": "0",
+        "title_color": "gradient-primary",
+        "title_size": "h5",
+        "cols_titles_size": "h6",
+        "cols_titles_custom_size": "21px",
+        "head_style": "7",
+        "head_line_color": "cyan",
+        "descriptions_title_bold": "",
+        "descriptions_title_size": "custom",
+        "descriptions_title_custom_size": "20px",
+        "columns_bold": "",
+        "col_1_title": "Measurements (EU)",
+        "col_2_title": "Measurements (US)"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": "box",
+   "dir": "row",
+   "boxed": true,
+   "margin": "0 0 100px 0",
+   "bg": {
+    "color": "#FFFFFF"
+   },
+   "children": [
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "50%",
+     "padding": "0 0 0 0",
+     "margin": "0 0 0 0",
+     "children": [
+      {
+       "w": "box",
+       "dir": "row",
+       "boxed": true,
+       "padding": "35px 35px 35px 35px",
+       "margin": "0 0 0 0",
+       "cls": "bg-white shadow-lg shadow-hover-lg rounded-10 fly-sm",
+       "children": [
+        {
+         "w": "box",
+         "dir": "column",
+         "basis": "100%",
+         "children": [
+          {
+           "w": "heading",
+           "margin": "0 0 -10px 0",
+           "text": "Send us your request",
+           "tag": "h5",
+           "align": "left",
+           "color": "secondary"
+          },
+          {
+           "w": "text",
+           "html": "<p>[[FORM]]</p>",
+           "align": "",
+           "color": null,
+           "size": null
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "hide": [
+      "tablet",
+      "mobile"
+     ],
+     "dir": "column",
+     "basis": "50%",
+     "padding": "0 0 0 030px",
+     "margin": "0 0 -100px 0",
+     "children": [
+      {
+       "w": "image",
+       "src": "https://blueevolution.biz/wp-content/uploads/2026/10/limatic-qqk6khweuvauolqanitc4ev0vdtf3nfmoh7rmp1v9c-e1791985907149.png",
+       "alt": "",
+       "iw": null,
+       "href": null,
+       "align": null,
+       "mono": false
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

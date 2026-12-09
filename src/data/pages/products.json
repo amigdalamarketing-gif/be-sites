@@ -1,0 +1,164 @@
+{
+ "path": "/products/",
+ "title": "Products",
+ "type": "page",
+ "date": "2024-11-29 06:11:29",
+ "seoTitle": null,
+ "seoDescription": null,
+ "tree": [
+  {
+   "w": "box",
+   "dir": "column",
+   "children": [
+    {
+     "w": "badge",
+     "margin": "100px 0 0 0",
+     "text": "Best Steam & Vacuum Solutions for Commercial Cleaning Companies",
+     "align": "center"
+    },
+    {
+     "w": "heading",
+     "margin": "0 0 0 0",
+     "text": "Advanced Vacuum Steam Cleaners",
+     "tag": "h2",
+     "align": "center",
+     "color": "gradient-primary"
+    }
+   ]
+  },
+  {
+   "w": "box",
+   "dir": "column",
+   "margin": "0 0 80px 0",
+   "children": [
+    {
+     "w": "unknown",
+     "type": "pix-template-carousel"
+    }
+   ]
+  },
+  {
+   "w": "box",
+   "dir": "row",
+   "boxed": true,
+   "padding": "0 0 0 0",
+   "children": [
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "50%",
+     "children": [
+      {
+       "w": "heading",
+       "padding": "0 0 10px 0",
+       "text": "BeBelt  More Accessories, More Flexibility",
+       "tag": "h2",
+       "align": "left",
+       "color": "heading-default"
+      },
+      {
+       "w": "text",
+       "padding": "0 0 10px 0",
+       "html": "A wide range of accessories and tools, always organized and ready for every cleaning task.",
+       "align": "",
+       "color": "dark-opacity-5",
+       "size": null
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "50%",
+     "children": [
+      {
+       "w": "video",
+       "src": "https://blueevolution.biz/wp-content/uploads/2024/12/bebelt.mp4",
+       "kind": "hosted",
+       "ratio": null
+      },
+      {
+       "w": "text",
+       "padding": "0 0 10px 0",
+       "html": "<p><strong>BeBelt accessory</strong>: HACCP-certified accessory for BlueEvolution S+ and XL+. Cleans conveyor belts with 1,050 mm (41.34 inches) width, ensuring hygiene and compliance.</p>",
+       "align": "",
+       "color": "heading-default",
+       "size": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": "box",
+   "dir": "row",
+   "justify": "center",
+   "minHeight": "141px",
+   "padding": "0 0 120px 0",
+   "margin": "60px 0 0 0",
+   "children": [
+    {
+     "w": "box",
+     "dir": "row",
+     "basis": "100%",
+     "justify": "flex-start",
+     "alignItems": "center",
+     "padding": "56px 60px 56px 60px",
+     "margin": "60px 0 0 0",
+     "bg": {
+      "gradient": "linear-gradient(90deg, #528DBF, #284A92)"
+     },
+     "cls": "bg-white shadow-lg shadow-hover-lg rounded-10 fly-sm",
+     "children": [
+      {
+       "w": "box",
+       "dir": "column",
+       "basis": "47.961%",
+       "justify": "center",
+       "margin": "0 60px 0 0",
+       "children": [
+        {
+         "w": "heading",
+         "text": "Choose the Right Products for Your Dealership",
+         "tag": "h2",
+         "align": "",
+         "color": "#FFFFFF"
+        },
+        {
+         "w": "text",
+         "html": "<p>Explore our complete range and select the cleaning solutions that best fit your customers, applications and business opportunities.</p>",
+         "align": "",
+         "color": "#FFFFFF",
+         "size": null
+        },
+        {
+         "w": "button",
+         "margin": "0 0 0 0",
+         "padding": "0 10px 0 0",
+         "text": "Contact us",
+         "href": "/contact-us/",
+         "style": "solid",
+         "color": "white",
+         "align": null
+        }
+       ]
+      },
+      {
+       "w": "box",
+       "dir": "column",
+       "basis": "52%",
+       "justify": "center",
+       "minHeight": "394px",
+       "bg": {
+        "image": "https://blueevolution.biz/wp-content/uploads/2026/09/steam_commander_in_warehouse.png",
+        "position": "top center"
+       },
+       "radius": "10px 10px 10px 10px",
+       "children": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

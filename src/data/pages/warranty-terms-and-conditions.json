@@ -1,0 +1,169 @@
+{
+ "path": "/warranty-terms-and-conditions/",
+ "title": "Warranty Terms and Conditions",
+ "type": "page",
+ "date": "2024-04-04 09:22:00",
+ "seoTitle": null,
+ "seoDescription": null,
+ "tree": [
+  {
+   "w": "box",
+   "anchor": "productsfor",
+   "dir": "row",
+   "boxed": true,
+   "padding": "100px 0 0 0",
+   "children": [
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "100%",
+     "children": [
+      {
+       "w": "heading",
+       "margin": "0 0 50px 0",
+       "text": "Warranty Terms and Conditions",
+       "tag": "h3",
+       "align": "left",
+       "color": "gradient-primary"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": "box",
+   "dir": "row",
+   "boxed": true,
+   "margin": "0 0 0 0",
+   "children": [
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "100%",
+     "children": [
+      {
+       "w": "heading",
+       "margin": "-10px 0 0 0",
+       "text": "SERVICE AND SUPPORT",
+       "tag": "h2",
+       "align": "left",
+       "color": "gradient-primary"
+      },
+      {
+       "w": "text",
+       "html": "<p class=\"p1\"><span class=\"s1\">Many issues can be resolved by sending a short message to blueevolutionus.com </span></p>",
+       "align": "",
+       "color": "gray-6",
+       "size": null
+      },
+      {
+       "w": "heading",
+       "margin": "-10px 0 0 0",
+       "text": "Warranty",
+       "tag": "h2",
+       "align": "left",
+       "color": "gradient-primary"
+      },
+      {
+       "w": "text",
+       "html": "<p class=\"p1\"><span class=\"s1\">Your steamer comes with a warranty which becomes effective on the date of purchase from your dealer and is granted to the initial customer and is nontransferable. Any claims under this warranty must be made before the end of the applicable warranty period. Your steamer is warrantied for a period of 1-year from original date of purchase for defective material, parts, and workmanship.</span></p>",
+       "align": "",
+       "color": "gray-6",
+       "size": null
+      },
+      {
+       "w": "heading",
+       "margin": "-10px 0 0 0",
+       "text": "Warranty is Void:",
+       "tag": "h2",
+       "align": "left",
+       "color": "gradient-primary"
+      },
+      {
+       "w": "text",
+       "html": "<ul class=\"ul1\"><li class=\"li1\"><span class=\"s2\">Damage due to misuse, abuse, negligence, and normal wear related to the product usage.</span></li><li class=\"li1\"><span class=\"s2\">Any repair or attempted repairs outside of an authorized BlueEvolution Service Center will void all warranties.</span></li><li class=\"li1\"><span class=\"s2\">Lack of proper maintenance or use not in accordance with the provided instructions and/or owner’s manual.</span></li><li class=\"li1\"><span class=\"s2\">Disassembly or attempted disassembly of your steamer.</span></li><li class=\"li1\"><span class=\"s2\">If the steamer is designated for residential but utilized in a commercial application.</span></li><li class=\"li1\"><span class=\"s2\">Using an improper electrical source such as using an extension cord that is not at least 12 gauge / 15AMP rated or higher extension cord</span></li><li class=\"li1\"><span class=\"s2\">Adding chemicals or cleaning solution to the boiler or reservoir tank.</span></li><li class=\"li1\"><span class=\"s2\">Parts subject to wear and tear not determined defective or items such as O-rings, brushes, hoses, accessories.</span></li></ul><p class=\"p2\"><span class=\"s3\"><i>During the term of the warranty, all labor and parts to place your product in proper operating condition will be a covered service. </i></span></p><p class=\"p4\"><span class=\"s3\">The limited warranty covers only defects arising from normal use and does not include malfunctions or failures arising from: misuse, abuse, neglect, alteration, usage not in accordance with user manual and instructions, depletion of consumables, acts of nature or damage caused by repairs where such repairs were made without BlueEvolution express approval.</span></p>",
+       "align": "",
+       "color": "gray-6",
+       "size": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "w": "box",
+   "dir": "row",
+   "boxed": true,
+   "margin": "50px 0 0 0",
+   "children": [
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "66%",
+     "children": [
+      {
+       "w": "heading",
+       "margin": "0 0 -15px 0",
+       "text": "BlueEvolution US",
+       "tag": "h3",
+       "align": "left",
+       "color": "gradient-primary"
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "33%",
+     "children": []
+    }
+   ]
+  },
+  {
+   "w": "box",
+   "dir": "row",
+   "boxed": true,
+   "margin": "0 0 50px 0",
+   "children": [
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "33%",
+     "children": [
+      {
+       "w": "list",
+       "items": [
+        "3654 Swenson Ave",
+        "St Charles IL 60174",
+        "Phone: ",
+        "E-mail: info@BlueEvolutionUS.com"
+       ]
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "33%",
+     "children": [
+      {
+       "w": "button",
+       "margin": "0 10px 10px 0",
+       "text": "See our solutions",
+       "href": "https://blueevolutionus.com/",
+       "style": "solid",
+       "color": "gradient-primary",
+       "align": null
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "33%",
+     "children": []
+    }
+   ]
+  }
+ ]
+}

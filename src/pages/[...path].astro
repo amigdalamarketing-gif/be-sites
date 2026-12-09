@@ -1,0 +1,29 @@
+---
+import Base from '../layouts/Base.astro';
+import Node from '../components/Node.astro';
+import index from '../data/index.json';
+
+export function getStaticPaths() {
+  const files = import.meta.glob('../data/pages/*.json', { eager: true });
+  return index
+    .filter((p) => p.path.startsWith('/'))
+    .map((p) => ({
+      params: { path: p.path === '/' ? undefined : p.path.replace(/^\/|\/$/g, '') },
+      props: { page: (files[`../data/pages/${p.slug}.json`] as any).default },
+    }));
+}
+const { page } = Astro.props;
+const posts = index.filter((p) => p.type === 'post');
+const firstBox = page.tree?.[0];
+const darkHero = !!(firstBox && (firstBox.bg?.image || firstBox.bg?.video || firstBox.bg?.gradient || firstBox.overlay));
+---
+<Base title={page.path === '/' ? '' : page.title} description={page.seoDescription} darkHero={darkHero}>
+  {page.tree ? page.tree.map((n: any) => <Node n={n} top />) : (
+    <article class="prose boxed">
+      <h1>{page.title}</h1>
+      {page.path === '/news/' ? (
+        <ul class="news-list">{posts.map((p) => <li><a href={p.path}>{p.title}</a></li>)}</ul>
+      ) : <div set:html={page.html} />}
+    </article>
+  )}
+</Base>

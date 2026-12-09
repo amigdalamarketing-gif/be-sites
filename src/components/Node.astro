@@ -1,0 +1,82 @@
+---
+import { site } from '../lib/site';
+const { n, top = false } = Astro.props;
+
+const colorMap: Record<string, string> = {
+  white: '#fff', 'gradient-primary': 'var(--grad-text)', 'heading-default': 'var(--ink)',
+  'body-default': 'var(--body)', 'gray-7': 'var(--body)', secondary: 'var(--secondary)', primary: 'var(--primary)',
+};
+const col = (c?: string) => (c ? colorMap[c] ?? (c.startsWith('#') ? c : undefined) : undefined);
+const hideCls = (n.hide || []).map((h: string) => `hide-${h}`).join(' ');
+
+function boxStyle(b: any) {
+  const s: string[] = [];
+  if (b.dir) s.push(`flex-direction:${b.dir}`);
+  if (b.justify) s.push(`justify-content:${b.justify}`);
+  if (b.alignItems) s.push(`align-items:${b.alignItems}`);
+  if (b.gap) s.push(`gap:${b.gap}`);
+  if (b.wrap) s.push('flex-wrap:wrap');
+  if (b.basis && !top) s.push(`--basis:${b.basis}`);
+  if (b.padding) s.push(`padding:${b.padding}`);
+  if (b.margin) s.push(`margin:${b.margin}`);
+  if (b.minHeight) s.push(`min-height:${b.minHeight}`);
+  if (b.radius) s.push(`border-radius:${b.radius}`);
+  const bg = b.bg || {};
+  if (bg.color) s.push(`background-color:${bg.color}`);
+  if (bg.gradient) s.push(`background-image:${bg.gradient}`);
+  if (bg.image) s.push(`background-image:url('${bg.image}');background-size:cover;background-position:${bg.position}`);
+  return s.join(';');
+}
+function wStyle(w: any) {
+  const s: string[] = [];
+  if (w.margin) s.push(`margin:${w.margin}`);
+  if (w.padding) s.push(`padding:${w.padding}`);
+  if (w.width) s.push(`width:${w.width}`);
+  if (w.align) s.push(`text-align:${w.align}`);
+  const c = col(w.color);
+  if (c && c !== 'var(--grad-text)') s.push(`color:${c}`);
+  return s.join(';');
+}
+const Tag = n.tag && /^h[1-6]$/.test(n.tag) ? n.tag : n.tag?.startsWith('display') ? 'h1' : 'h2';
+const formHtml = (h: string) => h?.replace(/<p>\s*\[\[FORM\]\]\s*<\/p>|\[\[FORM\]\]/g, '<div class="form-slot"></div>');
+const isDark = (n.overlay || n.bg?.image || n.bg?.video || n.bg?.gradient) ? ' on-dark' : '';
+---
+{n.w === 'box' && (
+  <div class={`box${n.boxed ? ' boxed' : ''}${top ? ' top' : ''}${n.cls ? ' ' + n.cls : ''} ${hideCls}${isDark}`} id={n.anchor} style={boxStyle(n)}>
+    {n.bg?.video && <video class="bgvideo" src={n.bg.video} autoplay muted loop playsinline></video>}
+    {n.overlay && <span class="overlay" style={`background:${n.overlay.gradient || n.overlay.color || 'transparent'};opacity:${n.overlay.opacity ?? 0.5}`}></span>}
+    {n.children.map((c: any) => <Astro.self n={c} />)}
+  </div>
+)}
+{n.w === 'heading' && !n.words?.length && <Tag class={`w-heading ${col(n.color) === 'var(--grad-text)' ? 'grad' : ''} ${hideCls}`} style={wStyle(n)} set:html={n.text} />}
+{n.w === 'heading' && n.words?.length > 0 && (
+  <Tag class={`w-heading ${hideCls}`} style={wStyle(n)}><Fragment set:html={n.text} /><span class="rotator">{n.words.map((w: string, i: number) => <span class={`grad${i === 0 ? ' on' : ''}`}>{w}</span>)}</span></Tag>
+)}
+{n.w === 'text' && n.html && <div class={`w-text ${n.size || ''} ${hideCls}`} style={wStyle(n)} set:html={formHtml(n.html)} />}
+{n.w === 'badge' && <div class={`w-badge-wrap ${hideCls}`} style={wStyle(n)}><span class="w-badge" set:html={n.text} /></div>}
+{n.w === 'button' && (
+  <div class={`w-btn-wrap ${hideCls}`} style={wStyle(n)}>
+    <a class={`btn ${n.style === 'underline' ? 'btn-link' : ''}`} href={n.href || '#'}>{n.text} <span aria-hidden="true">→</span></a>
+  </div>
+)}
+{n.w === 'image' && n.src && (
+  <figure class={`w-image ${n.mono ? 'mono' : ''} ${hideCls}`} style={wStyle(n)}>
+    {n.href ? <a href={n.href}><img src={n.src} alt={n.alt} loading="lazy" style={n.iw ? `width:${n.iw}` : ''} /></a>
+      : <img src={n.src} alt={n.alt} loading="lazy" style={n.iw ? `width:${n.iw}` : ''} />}
+  </figure>
+)}
+{n.w === 'video' && n.src && (
+  n.kind === 'hosted'
+    ? <video class={`w-video ${hideCls}`} style={wStyle(n)} src={n.src} autoplay muted loop playsinline preload="metadata"></video>
+    : <div class={`w-video yt ${hideCls}`} style={wStyle(n)}><iframe src={n.src.replace('watch?v=', 'embed/')} title="Video" loading="lazy" allowfullscreen></iframe></div>
+)}
+{n.w === 'number' && (
+  <div class={`w-number ${hideCls}`} style={wStyle(n)}>
+    <strong style={col(n.color) ? `color:${col(n.color)}` : ''}>{n.value}</strong><span>{n.label}</span>
+  </div>
+)}
+{n.w === 'list' && <ul class={`w-list ${hideCls}`} style={wStyle(n)}>{n.items.map((i: string) => <li set:html={i} />)}</ul>}
+{n.w === 'feature' && <div class="w-feature" style={wStyle(n)}><h3>{n.title}</h3><div set:html={n.html} /></div>}
+{n.w === 'accordion' && <div class="w-acc">{n.items.map((i: any) => <details><summary>{i.title}</summary><div set:html={i.html} /></details>)}</div>}
+{n.w === 'gallery' && <div class="w-gallery">{n.items.filter(Boolean).map((s: string) => <img src={s} alt="" loading="lazy" />)}</div>}
+{n.w === 'blog' && <div class="w-blog" data-blog></div>}

@@ -1,0 +1,212 @@
+{
+ "path": "/blue-evolution/",
+ "title": "BlueEvolution",
+ "type": "page",
+ "date": "2024-11-29 06:11:12",
+ "seoTitle": null,
+ "seoDescription": null,
+ "tree": [
+  {
+   "w": "box",
+   "dir": "row",
+   "padding": "080px 0 0 0",
+   "children": [
+    {
+     "w": "box",
+     "dir": "column",
+     "children": [
+      {
+       "w": "heading",
+       "padding": "0 0 10px 0",
+       "text": "Leading  steam cleaning technologies  worldwide",
+       "tag": "h2",
+       "align": "left",
+       "color": "heading-default"
+      },
+      {
+       "w": "box",
+       "dir": "row",
+       "children": [
+        {
+         "w": "text",
+         "html": "<p data-pm-slice=\"1 1 []\">Since 1987, we have been developing and manufacturing innovative steam vacuum cleaners in Italy for industrial, commercial and domestic applications.<br /><strong>BlueEvolution is a strategic partnership between TPA Spa Italy and beam®<!-- notionvc: 09731fa0-49fb-4e5b-b2b8-395551db0f0c --> Germany</strong>.<br />We are one of the most innovative providers of cleaning solution systems and committed ourself to be as sustainable as possible. That means responsible handling with all resources, in our company and private parts of life. We live our believe in an outstanding service, friendliness and honest collaboration.<br />We want to be Simply the Best. We want to work with you in a further common daily cleaning business.</p>",
+         "align": "",
+         "color": null,
+         "size": null
+        }
+       ]
+      },
+      {
+       "w": "badge",
+       "margin": "20px 0 0 0",
+       "text": "BlueEvolution",
+       "align": "left"
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "column",
+     "basis": "99%",
+     "justify": "flex-end",
+     "minHeight": "364px",
+     "padding": "30px 30px 30px 30px",
+     "bg": {
+      "image": "https://blueevolution.biz/wp-content/uploads/2024/12/production.jpg",
+      "position": "center center"
+     },
+     "overlay": {
+      "gradient": "linear-gradient(185deg, #FFFFFF00, #000000)"
+     },
+     "radius": "8px 8px 8px 8px",
+     "children": []
+    }
+   ]
+  },
+  {
+   "w": "box",
+   "dir": "column",
+   "padding": "40px 0 0 0",
+   "children": [
+    {
+     "w": "box",
+     "dir": "column",
+     "children": [
+      {
+       "w": "badge",
+       "margin": "20px 0 0 0",
+       "text": "A worldwide presence",
+       "align": "left"
+      },
+      {
+       "w": "heading",
+       "text": "BlueEvolution: 3 headquarters and a worldwide dealer network",
+       "tag": "h3",
+       "align": "center",
+       "color": null
+      },
+      {
+       "w": "text",
+       "html": "<p>BlueEvolution operates from three key locations: <strong>Germany</strong>, <strong>Italy</strong>, and a new <strong>USA</strong> headquarters. Opened in 2023, this expansion was driven by the growing demand for sustainable cleaning solutions across the United States. Its innovative cleaning solutions are further supported by a global network of trusted dealers, ensuring reliable distribution and service for industries worldwide.</p>",
+       "align": "center",
+       "color": null,
+       "size": null
+      }
+     ]
+    },
+    {
+     "w": "box",
+     "dir": "row",
+     "padding": "0 0 80px 0",
+     "children": [
+      {
+       "w": "box",
+       "dir": "column",
+       "alignItems": "flex-start",
+       "padding": "30px 30px 30px 30px",
+       "bg": {
+        "color": "#FFFFFF"
+       },
+       "radius": "8px 8px 8px 8px",
+       "children": [
+        {
+         "w": "image",
+         "src": "https://blueevolution.biz/wp-content/uploads/2024/12/germany.png",
+         "alt": "",
+         "iw": "43%",
+         "href": null,
+         "align": "start",
+         "mono": false
+        },
+        {
+         "w": "heading",
+         "text": "BlueEvolution Germany",
+         "tag": "h6",
+         "align": "",
+         "color": "#3E6FAA"
+        },
+        {
+         "w": "text",
+         "html": "<p>Illertalstraße 3,<br />89281 Altenstadt<br />Germany</p>",
+         "align": "",
+         "color": null,
+         "size": null
+        }
+       ]
+      },
+      {
+       "w": "box",
+       "dir": "column",
+       "alignItems": "flex-start",
+       "padding": "30px 30px 30px 30px",
+       "bg": {
+        "color": "#FFFFFF"
+       },
+       "radius": "8px 8px 8px 8px",
+       "children": [
+        {
+         "w": "image",
+         "src": "https://blueevolution.biz/wp-content/uploads/2024/12/italy.png",
+         "alt": "",
+         "iw": "43%",
+         "href": null,
+         "align": "start",
+         "mono": false
+        },
+        {
+         "w": "heading",
+         "text": "BlueEvolution Italy",
+         "tag": "h6",
+         "align": "",
+         "color": "#3E6FAA"
+        },
+        {
+         "w": "text",
+         "html": "<p>Piazzetta Albere 3/4<br />36060 Romano d’Ezzelino<br />Italy</p>",
+         "align": "",
+         "color": null,
+         "size": null
+        }
+       ]
+      },
+      {
+       "w": "box",
+       "dir": "column",
+       "alignItems": "flex-start",
+       "padding": "30px 30px 30px 30px",
+       "bg": {
+        "color": "#FFFFFF"
+       },
+       "radius": "8px 8px 8px 8px",
+       "children": [
+        {
+         "w": "image",
+         "src": "https://blueevolution.biz/wp-content/uploads/2024/12/usa.png",
+         "alt": "",
+         "iw": "43%",
+         "href": null,
+         "align": "start",
+         "mono": false
+        },
+        {
+         "w": "heading",
+         "text": "BlueEvolution US",
+         "tag": "h6",
+         "align": "",
+         "color": "#3E6FAA"
+        },
+        {
+         "w": "text",
+         "html": "<p>BlueEvolution US Inc.<br />3654 Swenson Ave<br />St Charles IL 60174<br />USA</p>",
+         "align": "",
+         "color": null,
+         "size": null
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
