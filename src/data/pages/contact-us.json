@@ -4,7 +4,7 @@
  "type": "page",
  "date": "2024-11-29 06:11:46",
  "thumb": "",
- "header": "light",
+ "header": "dark",
  "seoTitle": null,
  "seoDescription": null,
  "tree": [
@@ -13,6 +13,7 @@
    "dir": "row",
    "boxed": true,
    "padding": "160px 0 20px 0",
+   "divider": "linear-gradient(to right, #284A92, #528DBF)",
    "children": [
     {
      "w": "box",

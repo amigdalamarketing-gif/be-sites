@@ -53,6 +53,7 @@ const isDark = '';
 ---
 {n.w === 'box' && (
   <div class={`box${n.basis && !top ? ' has-basis' : ''}${n.grid ? ' grid' : ''}${n.boxed ? ' boxed' : ''}${top ? ' top' : ''}${n.cls ? ' ' + n.cls : ''} ${hideCls}${isDark}`} id={n.anchor} style={boxStyle(n)}>
+    {n.divider && <span class="divider-top" style={`background:${n.divider}`}></span>}
     {n.bg?.video && <video class="bgvideo" src={n.bg.video} autoplay muted loop playsinline></video>}
     {n.overlay && <span class="overlay" style={`background:${n.overlay.gradient || n.overlay.color || 'transparent'};opacity:${n.overlay.opacity ?? 0.5}`}></span>}
     {n.children.map((c: any) => <Astro.self n={c} />)}
@@ -86,7 +87,7 @@ const isDark = '';
   </div>
 )}
 {n.w === 'list' && <ul class={`w-list ${hideCls}`} style={wStyle(n)}>{n.items.map((i: string) => <li set:html={i} />)}</ul>}
-{n.w === 'feature' && <div class="w-feature" style={wStyle(n)}><h3>{n.title}</h3><div set:html={n.html} /></div>}
+{n.w === 'feature' && <div class="w-feature"><span class="f-ico" aria-hidden="true"></span><div><h3>{n.title}</h3><div class="f-txt" set:html={n.html} /></div></div>}
 {n.w === 'accordion' && <div class="w-acc">{n.items.map((i: any) => <details><summary>{i.title}</summary><div set:html={i.html} /></details>)}</div>}
 {n.w === 'gallery' && <div class="w-gallery">{n.items.filter(Boolean).map((s: string) => <img src={s} alt="" loading="lazy" />)}</div>}
 {n.w === 'table' && (

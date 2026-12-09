@@ -70,8 +70,10 @@ h4 { font-size: 26px; } h5 { font-size: 21px; } h6 { font-size: 16px; }
 .box.top:not([style*="padding"]) { padding: 60px 20px; }
 .box.top { padding-left: max(20px, calc((100% - var(--max)) / 2)) !important; padding-right: max(20px, calc((100% - var(--max)) / 2)) !important; }
 .overlay, .bgvideo { position: absolute; inset: 0; pointer-events: none; }
+.divider-top { position: absolute; left: 0; right: 0; top: 0; height: 330px; clip-path: polygon(0 0, 100% 0, 100% 15%, 0 100%); pointer-events: none; }
+.box > .divider-top { position: absolute; z-index: 0; }
 .bgvideo { width: 100%; height: 100%; object-fit: cover; }
-.box > *:not(.overlay):not(.bgvideo) { position: relative; z-index: 1; }
+.box > *:not(.overlay):not(.bgvideo):not(.divider-top) { position: relative; z-index: 1; }
 
 .bg-white { background: #fff; } .shadow-lg { box-shadow: 0 1.5rem 2.2rem rgba(0,0,0,.1); } .rounded-10 { border-radius: 10px; overflow: hidden; }
 @media (max-width: 767px) {
@@ -102,7 +104,15 @@ h4 { font-size: 26px; } h5 { font-size: 21px; } h6 { font-size: 16px; }
 .w-list { list-style: none; padding: 0; margin: 10px 0; font-size: 18px; }
 .w-list li { padding-left: 30px; position: relative; margin-bottom: 8px; }
 .w-list li::before { content: '✓'; position: absolute; left: 0; color: var(--secondary); font-weight: 700; }
-.w-acc details { border-bottom: 1px solid #e5e8ec; padding: 12px 0; } .w-acc summary { font-weight: 600; cursor: pointer; }
+.w-acc { display: flex; flex-direction: column; gap: 10px; width: 100%; }
+.w-acc details { background: #fff; border-radius: 6px; box-shadow: 0 1px 5px rgba(0,0,0,.12); padding: 0 20px; }
+.w-acc summary { font-family: var(--head-font); font-weight: 700; font-size: 21px; color: #4172ac; cursor: pointer; list-style: none; padding: 16px 0; }
+.w-acc summary::-webkit-details-marker { display: none; }
+.w-acc details > div { padding: 0 0 16px; font-size: 16px; }
+.w-feature { display: flex; gap: 14px; align-items: center; background: #fff; border-radius: 10px; box-shadow: 0 .5rem 1.2rem rgba(0,0,0,.08); padding: 20px; width: 100%; }
+.w-feature h3 { font-family: var(--body-font); font-size: 18px; font-weight: 600; color: var(--primary); margin: 0; }
+.w-feature .f-txt { color: var(--secondary); font-size: 16px; } .w-feature .f-txt p { margin: 0; }
+.f-ico { width: 44px; height: 44px; border-radius: 50%; background: #e8eefb; flex: none; }
 .w-gallery { display: flex; flex-wrap: wrap; gap: 20px; align-items: center; } .w-gallery img { height: 60px; width: auto; }
 .form-slot { min-height: 40px; }
 
