@@ -1,0 +1,25 @@
+---
+import { site } from '../lib/site';
+// Il modulo invierà i dati al Lead Collector (site.formEndpoint). Finché non è impostato, l'invio è disattivato.
+const live = !!site.formEndpoint;
+---
+<form class="cform" method="post" action={live ? site.formEndpoint : undefined} data-site={site.lang}>
+  <div class="cf-grid">
+    <label>Name*<input name="nome" required placeholder="Enter your name" autocomplete="given-name" /></label>
+    <label>Surname*<input name="surname" required placeholder="Enter your surname" autocomplete="family-name" /></label>
+    <label>Email address*<input type="email" name="email" required placeholder="Enter your email address" autocomplete="email" /></label>
+    <label>Phone*<input name="telefono" required placeholder="Enter your phone number" autocomplete="tel" /></label>
+    <label>City*<input name="citta" required placeholder="Enter your city" /></label>
+    <label>State<input name="stato" placeholder="Enter your state" /></label>
+    <label>Company*<input name="ragionesociale" required placeholder="Enter your company name" autocomplete="organization" /></label>
+    <label>Industry<input name="settore" placeholder="Enter your industry" /></label>
+  </div>
+  <label>Your request:*<textarea name="richiesta" required rows="4" placeholder="Tell us how we can help you"></textarea></label>
+  <label class="cf-check"><input type="checkbox" name="privacy" required /> * I have read and understood the Mandatory Protection of Personal Data</label>
+  <label class="cf-check"><input type="checkbox" name="newsletter" /> I would like to receive news of services and products</label>
+  <input type="hidden" name="source_site" value={`${site.name} (${site.lang})`} />
+  <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+  <span class="cf-note">* The asterisk indicates necessary information</span>
+  <button class="btn" type="submit" disabled={!live}>Send your request</button>
+  {!live && <p class="cf-note">Anteprima: l'invio sarà collegato al Lead Collector.</p>}
+</form>

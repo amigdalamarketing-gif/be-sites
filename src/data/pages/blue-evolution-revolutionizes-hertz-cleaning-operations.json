@@ -88,56 +88,49 @@
    "boxed": true,
    "children": [
     {
-     "w": "raw",
-     "note": "comparison-table",
-     "data": {
-      "cols_count": "2",
-      "table_title": "Cleaning redefined for every vehicle",
-      "items": [
-       {
-        "_id": "1cbf06c",
-        "title": "-93% Water usage per vehicle",
-        "text": "Average water consumption for cleaning one vehicle",
-        "col_1_text": "40 liters (10.57 gallons)\t",
-        "col_2_text": "2.8 liters (0.74 gallons)\t"
-       },
-       {
-        "_id": "e949d1c",
-        "title": "Zero Chemical needed",
-        "text": "Traditional cleaning required chemical agents, replaced entirely by steam technology.",
-        "col_1_text": "Highly and costly chemical products",
-        "col_2_text": "0"
-       },
-       {
-        "_id": "6cc75c1",
-        "title": "-60% Cleaning time per vehicle",
-        "text": "Faster cleaning due to simultaneous steaming and vacuuming.",
-        "col_1_text": "15 minutes",
-        "col_2_text": "6 minutes\t"
-       },
-       {
-        "_id": "574d597",
-        "title": "Germ elimination per vehicle",
-        "text": "Steam technology ensures thorough sanitization without chemicals.",
-        "col_1_text": "Low (dependent on chemicals)",
-        "col_2_text": "99.9%\t"
-       },
-       {
-        "_id": "03e7f8b",
-        "title": "Environmental Impact",
-        "text": "Reduced ecological footprint through lower water and zero chemical usage.",
-        "col_1_text": "High",
-        "col_2_text": "Low"
-       }
-      ],
-      "delay": "0",
-      "title_size": "h5",
-      "cols_titles_size": "h6",
-      "col_1_title": "Conventional Cleaning Method",
-      "col_1_color": "red",
-      "col_2_title": "Blue Evolution",
-      "col_2_color": "gradient-primary"
-     }
+     "w": "table",
+     "title": "Cleaning redefined for every vehicle",
+     "cols": [
+      "Conventional Cleaning Method",
+      "Blue Evolution"
+     ],
+     "rows": [
+      {
+       "t": "-93% Water usage per vehicle",
+       "c": [
+        "40 liters (10.57 gallons)\t",
+        "2.8 liters (0.74 gallons)\t"
+       ]
+      },
+      {
+       "t": "Zero Chemical needed",
+       "c": [
+        "Highly and costly chemical products",
+        "0"
+       ]
+      },
+      {
+       "t": "-60% Cleaning time per vehicle",
+       "c": [
+        "15 minutes",
+        "6 minutes\t"
+       ]
+      },
+      {
+       "t": "Germ elimination per vehicle",
+       "c": [
+        "Low (dependent on chemicals)",
+        "99.9%\t"
+       ]
+      },
+      {
+       "t": "Environmental Impact",
+       "c": [
+        "High",
+        "Low"
+       ]
+      }
+     ]
     },
     {
      "w": "text",

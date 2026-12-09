@@ -307,112 +307,106 @@
      "basis": "1180%",
      "children": [
       {
-       "w": "raw",
+       "w": "table",
        "width": "100.876%",
-       "note": "comparison-table",
-       "data": {
-        "cols_count": "2",
-        "table_title": "Technical Data",
-        "items": [
-         {
-          "_id": "4dc9118",
-          "title": "Dimensions (LxWxH)",
-          "col_1_text": "58 × 134 × 92",
-          "col_2_text": "22.8 × 52.8 × 36.2"
-         },
-         {
-          "_id": "7d84d82",
-          "title": "Weight (approx.)",
-          "col_1_text": "110 kg",
-          "col_2_text": "242.5 lbs"
-         },
-         {
-          "_id": "093c94f",
-          "title": "Steam temperature (max.)",
-          "col_1_text": "184°C",
-          "col_2_text": "363°F"
-         },
-         {
-          "title": "Steam pressure",
-          "col_1_text": "10 bar",
-          "col_2_text": "145 PSI",
-          "_id": "90e255c"
-         },
-         {
-          "_id": "a01e5fc",
-          "title": "Rated voltage",
-          "col_1_text": "400 V AC",
-          "col_2_text": "400 V AC"
-         },
-         {
-          "title": "Frequency",
-          "col_1_text": "50/60 Hz",
-          "col_2_text": "50/60 Hz",
-          "_id": "ac5d0f8"
-         },
-         {
-          "_id": "9d1f7b7",
-          "title": "Heating time (approx.)",
-          "col_1_text": "5 minutes",
-          "col_2_text": "5 minutes"
-         },
-         {
-          "_id": "3adeb93",
-          "title": "Water tank (approx.)",
-          "col_1_text": "20 L",
-          "col_2_text": "5.28 US gal"
-         },
-         {
-          "_id": "f8fc1f8",
-          "title": "Steam flow rate",
-          "col_1_text": " 400 g/min",
-          "col_2_text": "14.1 oz/min"
-         },
-         {
-          "_id": "004286b",
-          "title": "Safety check",
-          "col_1_text": "CE",
-          "col_2_text": "CE"
-         },
-         {
-          "_id": "84f0cc3",
-          "title": "Hot water module",
-          "col_1_media_type": "icon",
-          "col_1_icon": "Line/pixfort-icon-check-1",
-          "col_2_media_type": "icon",
-          "col_2_icon": "Line/pixfort-icon-check-1"
-         },
-         {
-          "title": "Refill system",
-          "col_1_media_type": "icon",
-          "col_1_icon": "Line/pixfort-icon-check-1",
-          "col_2_media_type": "icon",
-          "col_2_icon": "Line/pixfort-icon-check-1",
-          "_id": "79bd2b8"
-         },
-         {
-          "title": "Descaling programme",
-          "col_1_media_type": "icon",
-          "col_1_icon": "Line/pixfort-icon-check-1",
-          "col_2_media_type": "icon",
-          "col_2_icon": "Line/pixfort-icon-check-1",
-          "_id": "0fbb8be"
-         }
-        ],
-        "delay": "0",
-        "title_color": "gradient-primary",
-        "title_size": "h5",
-        "cols_titles_size": "h6",
-        "cols_titles_custom_size": "21px",
-        "head_style": "7",
-        "head_line_color": "cyan",
-        "descriptions_title_bold": "",
-        "descriptions_title_size": "custom",
-        "descriptions_title_custom_size": "20px",
-        "columns_bold": "",
-        "col_1_title": "Measurements (EU)",
-        "col_2_title": "Measurements (US)"
-       }
+       "title": "Technical Data",
+       "cols": [
+        "Measurements (EU)",
+        "Measurements (US)"
+       ],
+       "rows": [
+        {
+         "t": "Dimensions (LxWxH)",
+         "c": [
+          "58 × 134 × 92",
+          "22.8 × 52.8 × 36.2"
+         ]
+        },
+        {
+         "t": "Weight (approx.)",
+         "c": [
+          "110 kg",
+          "242.5 lbs"
+         ]
+        },
+        {
+         "t": "Steam temperature (max.)",
+         "c": [
+          "184°C",
+          "363°F"
+         ]
+        },
+        {
+         "t": "Steam pressure",
+         "c": [
+          "10 bar",
+          "145 PSI"
+         ]
+        },
+        {
+         "t": "Rated voltage",
+         "c": [
+          "400 V AC",
+          "400 V AC"
+         ]
+        },
+        {
+         "t": "Frequency",
+         "c": [
+          "50/60 Hz",
+          "50/60 Hz"
+         ]
+        },
+        {
+         "t": "Heating time (approx.)",
+         "c": [
+          "5 minutes",
+          "5 minutes"
+         ]
+        },
+        {
+         "t": "Water tank (approx.)",
+         "c": [
+          "20 L",
+          "5.28 US gal"
+         ]
+        },
+        {
+         "t": "Steam flow rate",
+         "c": [
+          " 400 g/min",
+          "14.1 oz/min"
+         ]
+        },
+        {
+         "t": "Safety check",
+         "c": [
+          "CE",
+          "CE"
+         ]
+        },
+        {
+         "t": "Hot water module",
+         "c": [
+          "✓",
+          "✓"
+         ]
+        },
+        {
+         "t": "Refill system",
+         "c": [
+          "✓",
+          "✓"
+         ]
+        },
+        {
+         "t": "Descaling programme",
+         "c": [
+          "✓",
+          "✓"
+         ]
+        }
+       ]
       }
      ]
     }

@@ -1,6 +1,7 @@
 ---
 import { site } from '../lib/site';
 import NewsCards from './NewsCards.astro';
+import ContactForm from './ContactForm.astro';
 const { n, top = false } = Astro.props;
 
 const colorMap: Record<string, string> = {
@@ -61,7 +62,7 @@ const isDark = '';
 {n.w === 'heading' && n.words?.length > 0 && (
   <Tag class={`w-heading ${hideCls}`} style={wStyle(n)}><span class={col(n.color) === 'var(--grad-text)' ? 'grad' : ''} set:html={n.text} /><span class="rotator">{n.words.map((w: string, i: number) => <span class={`grad${i === 0 ? ' on' : ''}`}>{w}</span>)}</span></Tag>
 )}
-{n.w === 'text' && n.html && <div class={`w-text ${n.size || ''} ${hideCls}`} style={wStyle(n)} set:html={formHtml(n.html)} />}
+{n.w === 'text' && n.html && (n.html.includes('[[FORM]]') ? <ContactForm /> : <div class={`w-text ${n.size || ''} ${hideCls}`} style={wStyle(n)} set:html={formHtml(n.html)} />)}
 {n.w === 'badge' && <div class={`w-badge-wrap ${hideCls}`} style={wStyle(n)}><span class={`w-badge ${n.bgc || ''}`} style={col(n.color) && col(n.color) !== 'var(--secondary)' ? `color:${col(n.color)}` : ''} set:html={n.text} /></div>}
 {n.w === 'button' && (
   <div class={`w-btn-wrap ${hideCls}`} style={wStyle(n)}>
@@ -88,6 +89,14 @@ const isDark = '';
 {n.w === 'feature' && <div class="w-feature" style={wStyle(n)}><h3>{n.title}</h3><div set:html={n.html} /></div>}
 {n.w === 'accordion' && <div class="w-acc">{n.items.map((i: any) => <details><summary>{i.title}</summary><div set:html={i.html} /></details>)}</div>}
 {n.w === 'gallery' && <div class="w-gallery">{n.items.filter(Boolean).map((s: string) => <img src={s} alt="" loading="lazy" />)}</div>}
+{n.w === 'table' && (
+  <div class="w-table" style={wStyle(n)}>
+    <table>
+      <thead><tr><th class="grad">{n.title}</th>{n.cols.map((c: string) => <th>{c}</th>)}</tr></thead>
+      <tbody>{n.rows.map((r: any) => <tr><td>{r.t}</td>{r.c.map((c: string) => <td class={c === '✓' ? 'ok' : ''}>{c}</td>)}</tr>)}</tbody>
+    </table>
+  </div>
+)}
 {n.w === 'carousel' && (
   <div class="w-carousel">
     <button class="car-btn prev" aria-label="Previous" type="button">‹</button>

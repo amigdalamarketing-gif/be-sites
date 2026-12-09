@@ -307,116 +307,106 @@
      "basis": "1180%",
      "children": [
       {
-       "w": "raw",
+       "w": "table",
        "width": "100.876%",
-       "note": "comparison-table",
-       "data": {
-        "cols_count": "2",
-        "table_title": "Technical Data",
-        "items": [
-         {
-          "_id": "4dc9118",
-          "title": "Dimensions (LxWxH)",
-          "col_1_text": "52×33×27.5 cm",
-          "col_2_text": " 20.5×13×10.8 in"
-         },
-         {
-          "_id": "7d84d82",
-          "title": "Weight (approx.)",
-          "col_1_text": "  10.5 kg",
-          "col_2_text": " 23.1 lbs"
-         },
-         {
-          "_id": "093c94f",
-          "title": "Steam temperature (max.)",
-          "col_1_text": " 162°C",
-          "col_2_text": "324°F"
-         },
-         {
-          "title": "Maximum power consumption",
-          "col_1_icon": "Line/pixfort-icon-cross-1",
-          "col_2_icon": "Line/pixfort-icon-cross-1",
-          "_id": "9bee63d",
-          "col_1_text": "  3,400 W",
-          "col_2_text": "  3,400 W"
-         },
-         {
-          "title": "Boiler power",
-          "col_1_icon": "Line/pixfort-icon-cross-1",
-          "col_2_icon": "Line/pixfort-icon-cross-1",
-          "col_1_text": "2,200W",
-          "col_2_text": "2,200 W",
-          "_id": "05b5338"
-         },
-         {
-          "title": "Vacuum power",
-          "col_1_icon": "Line/pixfort-icon-cross-1",
-          "col_2_icon": "Line/pixfort-icon-cross-1",
-          "col_1_text": "1,200W",
-          "col_2_text": "1,200 W",
-          "_id": "262b731"
-         },
-         {
-          "_id": "a01e5fc",
-          "title": "Rated voltage",
-          "col_1_text": "230 V",
-          "col_2_text": "230 V"
-         },
-         {
-          "_id": "a4838cb",
-          "title": "Heating time (approx.)",
-          "col_1_text": "  3 minutes",
-          "col_2_text": "3 minutes"
-         },
-         {
-          "title": "Steam production",
-          "col_1_text": "50 g/min",
-          "col_2_text": "1.76 oz/min",
-          "_id": "9c930ec"
-         },
-         {
-          "_id": "3adeb93",
-          "title": "Water tank (approx.)",
-          "col_1_text": "1 liter",
-          "col_2_text": " 0.26 US gal"
-         },
-         {
-          "title": "Water filtration system",
-          "col_1_text": "  Water Venturi",
-          "col_2_text": "  Water Venturi",
-          "_id": "d586cd7"
-         },
-         {
-          "_id": "84f0cc3",
-          "title": "Automatic refill system",
-          "col_1_media_type": "icon",
-          "col_1_icon": "Line/pixfort-icon-check-1",
-          "col_2_media_type": "icon",
-          "col_2_icon": "Line/pixfort-icon-check-1"
-         },
-         {
-          "title": "Hot water extraction",
-          "col_1_media_type": "icon",
-          "col_1_icon": "Line/pixfort-icon-check-1",
-          "col_2_media_type": "icon",
-          "col_2_icon": "Line/pixfort-icon-check-1",
-          "_id": "79bd2b8"
-         }
-        ],
-        "delay": "0",
-        "title_color": "gradient-primary",
-        "title_size": "h5",
-        "cols_titles_size": "h6",
-        "cols_titles_custom_size": "21px",
-        "head_style": "7",
-        "head_line_color": "cyan",
-        "descriptions_title_bold": "",
-        "descriptions_title_size": "custom",
-        "descriptions_title_custom_size": "20px",
-        "columns_bold": "",
-        "col_1_title": "Measurements (EU)",
-        "col_2_title": "Measurements (US)"
-       }
+       "title": "Technical Data",
+       "cols": [
+        "Measurements (EU)",
+        "Measurements (US)"
+       ],
+       "rows": [
+        {
+         "t": "Dimensions (LxWxH)",
+         "c": [
+          "52×33×27.5 cm",
+          " 20.5×13×10.8 in"
+         ]
+        },
+        {
+         "t": "Weight (approx.)",
+         "c": [
+          "  10.5 kg",
+          " 23.1 lbs"
+         ]
+        },
+        {
+         "t": "Steam temperature (max.)",
+         "c": [
+          " 162°C",
+          "324°F"
+         ]
+        },
+        {
+         "t": "Maximum power consumption",
+         "c": [
+          "  3,400 W",
+          "  3,400 W"
+         ]
+        },
+        {
+         "t": "Boiler power",
+         "c": [
+          "2,200W",
+          "2,200 W"
+         ]
+        },
+        {
+         "t": "Vacuum power",
+         "c": [
+          "1,200W",
+          "1,200 W"
+         ]
+        },
+        {
+         "t": "Rated voltage",
+         "c": [
+          "230 V",
+          "230 V"
+         ]
+        },
+        {
+         "t": "Heating time (approx.)",
+         "c": [
+          "  3 minutes",
+          "3 minutes"
+         ]
+        },
+        {
+         "t": "Steam production",
+         "c": [
+          "50 g/min",
+          "1.76 oz/min"
+         ]
+        },
+        {
+         "t": "Water tank (approx.)",
+         "c": [
+          "1 liter",
+          " 0.26 US gal"
+         ]
+        },
+        {
+         "t": "Water filtration system",
+         "c": [
+          "  Water Venturi",
+          "  Water Venturi"
+         ]
+        },
+        {
+         "t": "Automatic refill system",
+         "c": [
+          "✓",
+          "✓"
+         ]
+        },
+        {
+         "t": "Hot water extraction",
+         "c": [
+          "✓",
+          "✓"
+         ]
+        }
+       ]
       }
      ]
     }

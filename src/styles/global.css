@@ -149,3 +149,23 @@ h4 { font-size: 26px; } h5 { font-size: 21px; } h6 { font-size: 16px; }
 .car-btn { position: absolute; top: 40%; z-index: 2; width: 37px; height: 37px; border-radius: 50%; border: 2px solid #f8f9fa; background: #e6e6e6; font-size: 22px; line-height: 1; cursor: pointer; color: var(--ink); }
 .car-btn.prev { left: -50px; } .car-btn.next { right: -50px; }
 @media (max-width: 900px) { .car-track { grid-auto-columns: 85%; } .car-btn { display: none; } }
+
+/* Tabella dati tecnici */
+.w-table { width: 100%; overflow-x: auto; }
+.w-table table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 10px; overflow: hidden; box-shadow: 0 .5rem 1.2rem rgba(0,0,0,.06); }
+.w-table th { font-family: var(--head-font); font-size: 21px; text-align: left; padding: 22px 24px; border-bottom: 2px solid #17a2b8; color: var(--ink); }
+.w-table th.grad { font-size: 24px; }
+.w-table td { padding: 14px 24px; border-bottom: 1px solid #eef0f3; font-size: 18px; }
+.w-table td:first-child { font-weight: 600; }
+.w-table td.ok { color: #28a745; font-weight: 700; }
+
+/* Modulo contatti */
+.cform { display: flex; flex-direction: column; gap: 14px; width: 100%; }
+.cf-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.cform label { display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: 15px; }
+.cform input:not([type=checkbox]), .cform textarea { font: inherit; font-weight: 400; padding: 12px 14px; border: 1px solid #dde2e8; border-radius: 6px; background: #fff; }
+.cform .cf-check { flex-direction: row; align-items: flex-start; font-weight: 400; }
+.cform .hp { position: absolute; left: -9999px; }
+.cf-note { font-size: 13px; color: var(--body); }
+.cform button[disabled] { opacity: .6; cursor: not-allowed; }
+@media (max-width: 700px) { .cf-grid { grid-template-columns: 1fr; } }
