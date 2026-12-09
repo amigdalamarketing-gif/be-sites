@@ -3,12 +3,14 @@
  "title": "BlueEvolution Revolutionizes Hertz Cleaning Operations",
  "type": "post",
  "date": "2024-09-02 16:41:00",
+ "header": "light",
  "seoTitle": null,
  "seoDescription": null,
  "tree": [
   {
    "w": "box",
    "dir": "column",
+   "boxed": true,
    "children": [
     {
      "w": "text",
@@ -82,6 +84,7 @@
   {
    "w": "box",
    "dir": "column",
+   "boxed": true,
    "children": [
     {
      "w": "raw",

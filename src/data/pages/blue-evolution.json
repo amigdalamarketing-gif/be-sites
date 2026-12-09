@@ -3,12 +3,15 @@
  "title": "BlueEvolution",
  "type": "page",
  "date": "2024-11-29 06:11:12",
+ "header": "light",
  "seoTitle": null,
  "seoDescription": null,
  "tree": [
   {
    "w": "box",
    "dir": "row",
+   "boxed": true,
+   "boxedWidth": "1180px",
    "padding": "080px 0 0 0",
    "children": [
     {
@@ -40,7 +43,9 @@
        "w": "badge",
        "margin": "20px 0 0 0",
        "text": "BlueEvolution",
-       "align": "left"
+       "align": "left",
+       "bgc": "gradient-primary-light",
+       "color": "secondary"
       }
      ]
     },
@@ -56,7 +61,7 @@
       "position": "center center"
      },
      "overlay": {
-      "gradient": "linear-gradient(185deg, #FFFFFF00, #000000)"
+      "gradient": "linear-gradient(185deg, #FFFFFF00 0%, #000000 100%)"
      },
      "radius": "8px 8px 8px 8px",
      "children": []
@@ -66,6 +71,8 @@
   {
    "w": "box",
    "dir": "column",
+   "boxed": true,
+   "boxedWidth": "1180px",
    "padding": "40px 0 0 0",
    "children": [
     {
@@ -76,14 +83,17 @@
        "w": "badge",
        "margin": "20px 0 0 0",
        "text": "A worldwide presence",
-       "align": "left"
+       "align": "left",
+       "bgc": "gradient-primary-light",
+       "color": "secondary"
       },
       {
        "w": "heading",
        "text": "BlueEvolution: 3 headquarters and a worldwide dealer network",
        "tag": "h3",
        "align": "center",
-       "color": null
+       "color": null,
+       "fs": null
       },
       {
        "w": "text",
@@ -123,7 +133,8 @@
          "text": "BlueEvolution Germany",
          "tag": "h6",
          "align": "",
-         "color": "#3E6FAA"
+         "color": "#3E6FAA",
+         "fs": null
         },
         {
          "w": "text",
@@ -158,7 +169,8 @@
          "text": "BlueEvolution Italy",
          "tag": "h6",
          "align": "",
-         "color": "#3E6FAA"
+         "color": "#3E6FAA",
+         "fs": null
         },
         {
          "w": "text",
@@ -193,7 +205,8 @@
          "text": "BlueEvolution US",
          "tag": "h6",
          "align": "",
-         "color": "#3E6FAA"
+         "color": "#3E6FAA",
+         "fs": null
         },
         {
          "w": "text",

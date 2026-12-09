@@ -3,6 +3,7 @@
  "title": "BlueEvolution US",
  "type": "page",
  "date": "2023-03-03 16:50:55",
+ "header": "light",
  "seoTitle": null,
  "seoDescription": null,
  "tree": [
@@ -37,7 +38,9 @@
        "w": "badge",
        "margin": "50px 0 0 0",
        "text": "Professional steam technology ideal for janitorial and industrial cleaning",
-       "align": null
+       "align": null,
+       "bgc": "light-opacity-3",
+       "color": "white"
       },
       {
        "w": "heading",
@@ -276,7 +279,8 @@
        "text": "Eliminates dirt accumulated from years of activity",
        "tag": "h5",
        "align": "left",
-       "color": null
+       "color": null,
+       "fs": "21px"
       }
      ]
     },
@@ -300,7 +304,8 @@
        "text": "Steam & Vacuum Clean and Sanitization in one time as NSF’s HACCP Standars",
        "tag": "h5",
        "align": "left",
-       "color": null
+       "color": null,
+       "fs": "21px"
       }
      ]
     },
@@ -324,7 +329,8 @@
        "text": "Steam & Vacuum in same time, fast clean in Frozen Room",
        "tag": "h5",
        "align": "left",
-       "color": null
+       "color": null,
+       "fs": "21px"
       }
      ]
     }
@@ -359,7 +365,8 @@
        "text": "Dissolve the toughest encrustations with steam",
        "tag": "h5",
        "align": "left",
-       "color": null
+       "color": null,
+       "fs": "21px"
       }
      ]
     },
@@ -383,7 +390,8 @@
        "text": "Effortlessly lift grease and dirt from grout",
        "tag": "h5",
        "align": "left",
-       "color": null
+       "color": null,
+       "fs": "21px"
       }
      ]
     },
@@ -407,7 +415,8 @@
        "text": "Vacuum, mop and dry floors in one step, reducing drying times",
        "tag": "h5",
        "align": "left",
-       "color": null
+       "color": null,
+       "fs": "21px"
       }
      ]
     }
@@ -442,7 +451,8 @@
        "text": "Suction, steam and extraction at your command",
        "tag": "h5",
        "align": "left",
-       "color": null
+       "color": null,
+       "fs": "21px"
       }
      ]
     },
@@ -466,7 +476,8 @@
        "text": "Degrease with the power of steam and pressure",
        "tag": "h5",
        "align": "left",
-       "color": null
+       "color": null,
+       "fs": "21px"
       }
      ]
     },
@@ -490,7 +501,8 @@
        "text": "Attack the most stubborn dirt without difficulty",
        "tag": "h5",
        "align": "left",
-       "color": null
+       "color": null,
+       "fs": "21px"
       }
      ]
     }
@@ -525,7 +537,8 @@
        "text": "Vacuum solids and liquids and dissolve encrusted dirt",
        "tag": "h5",
        "align": "left",
-       "color": null
+       "color": null,
+       "fs": "21px"
       }
      ]
     },
@@ -549,7 +562,8 @@
        "text": "Quick cleaning without chemical and with less water",
        "tag": "h5",
        "align": "left",
-       "color": null
+       "color": null,
+       "fs": "21px"
       }
      ]
     },
@@ -573,7 +587,8 @@
        "text": "Eco-Freindly Janitorial Cleaning and Sanitizing in one time",
        "tag": "h5",
        "align": "left",
-       "color": null
+       "color": null,
+       "fs": "21px"
       }
      ]
     }
@@ -609,7 +624,8 @@
        "text": "A cleaning effective method that minimizes human error",
        "tag": "h5",
        "align": "left",
-       "color": null
+       "color": null,
+       "fs": "21px"
       }
      ]
     },
@@ -633,7 +649,8 @@
        "text": "The Germs Killer inside the tank",
        "tag": "h5",
        "align": "left",
-       "color": null
+       "color": null,
+       "fs": "21px"
       }
      ]
     },
@@ -657,7 +674,8 @@
        "text": "Cross Contamination Reduction",
        "tag": "h5",
        "align": "left",
-       "color": null
+       "color": null,
+       "fs": "21px"
       }
      ]
     }
@@ -697,7 +715,8 @@
        "text": "BLUE EVOLUTION: ADVANCED ECO-FRIENDLY STEAM CLEANING SOLUTIONS  DAILY USED ALL OVER THE WORLD",
        "tag": "h5",
        "align": "left",
-       "color": "gradient-primary"
+       "color": "gradient-primary",
+       "fs": "21px"
       },
       {
        "w": "image",
@@ -794,7 +813,8 @@
        "text": "PREVENTS CROSS-CONTAMINATION",
        "tag": "h2",
        "align": "left",
-       "color": "gradient-primary"
+       "color": "gradient-primary",
+       "fs": "21px"
       },
       {
        "w": "text",
@@ -826,7 +846,8 @@
        "text": "IMPROVED SANITARY PROTOCOLS",
        "tag": "h2",
        "align": "left",
-       "color": "gradient-primary"
+       "color": "gradient-primary",
+       "fs": "21px"
       },
       {
        "w": "text",
@@ -858,7 +879,8 @@
        "text": "60% FASTER",
        "tag": "h2",
        "align": "left",
-       "color": "gradient-primary"
+       "color": "gradient-primary",
+       "fs": "21px"
       },
       {
        "w": "text",
@@ -897,7 +919,8 @@
        "text": "SAVES 93% WATER",
        "tag": "h2",
        "align": "left",
-       "color": "gradient-primary"
+       "color": "gradient-primary",
+       "fs": "21px"
       },
       {
        "w": "text",
@@ -929,7 +952,8 @@
        "text": "CLEAN AND DRY",
        "tag": "h2",
        "align": "left",
-       "color": "gradient-primary"
+       "color": "gradient-primary",
+       "fs": "21px"
       },
       {
        "w": "text",
@@ -961,7 +985,8 @@
        "text": "WASTEWATER DOES NOT NEED TO BE TREATED",
        "tag": "h2",
        "align": "left",
-       "color": "gradient-primary"
+       "color": "gradient-primary",
+       "fs": "21px"
       },
       {
        "w": "text",
@@ -1000,7 +1025,8 @@
        "text": "CHEMICAL-FREE CLEANING",
        "tag": "h2",
        "align": "left",
-       "color": "gradient-primary"
+       "color": "gradient-primary",
+       "fs": "21px"
       },
       {
        "w": "text",
@@ -1032,7 +1058,8 @@
        "text": "TRANSFORMS DIRT INTO CLEAN AIR",
        "tag": "h2",
        "align": "left",
-       "color": "gradient-primary"
+       "color": "gradient-primary",
+       "fs": "21px"
       },
       {
        "w": "text",
@@ -1064,7 +1091,8 @@
        "text": "EXTENDS THE LIFE OF COMPANY MACHINERY ",
        "tag": "h2",
        "align": "left",
-       "color": "gradient-primary"
+       "color": "gradient-primary",
+       "fs": "21px"
       },
       {
        "w": "text",
@@ -1174,7 +1202,8 @@
        "text": "STEAM DISCOVERY",
        "tag": "h2",
        "align": "left",
-       "color": "gradient-primary"
+       "color": "gradient-primary",
+       "fs": "21px"
       },
       {
        "w": "text",
@@ -1212,7 +1241,8 @@
        "text": "STEAM HERO",
        "tag": "h2",
        "align": "left",
-       "color": "gradient-primary"
+       "color": "gradient-primary",
+       "fs": "21px"
       },
       {
        "w": "text",
@@ -1250,7 +1280,8 @@
        "text": "BLUE EVOLUTION S+",
        "tag": "h2",
        "align": "left",
-       "color": "gradient-primary"
+       "color": "gradient-primary",
+       "fs": "21px"
       },
       {
        "w": "text",
@@ -1296,7 +1327,8 @@
        "text": "Request Blue Evolution Catalog for US market",
        "tag": "h2",
        "align": "left",
-       "color": "gradient-primary"
+       "color": "gradient-primary",
+       "fs": "55px"
       },
       {
        "w": "text",

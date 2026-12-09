@@ -3,18 +3,22 @@
  "title": "Products",
  "type": "page",
  "date": "2024-11-29 06:11:29",
+ "header": "light",
  "seoTitle": null,
  "seoDescription": null,
  "tree": [
   {
    "w": "box",
    "dir": "column",
+   "boxed": true,
    "children": [
     {
      "w": "badge",
      "margin": "100px 0 0 0",
      "text": "Best Steam & Vacuum Solutions for Commercial Cleaning Companies",
-     "align": "center"
+     "align": "center",
+     "bgc": "gradient-primary-light",
+     "color": "secondary"
     },
     {
      "w": "heading",
@@ -22,13 +26,15 @@
      "text": "Advanced Vacuum Steam Cleaners",
      "tag": "h2",
      "align": "center",
-     "color": "gradient-primary"
+     "color": "gradient-primary",
+     "fs": null
     }
    ]
   },
   {
    "w": "box",
    "dir": "column",
+   "boxed": true,
    "margin": "0 0 80px 0",
    "children": [
     {
@@ -92,6 +98,8 @@
   {
    "w": "box",
    "dir": "row",
+   "boxed": true,
+   "boxedWidth": "1140px",
    "justify": "center",
    "minHeight": "141px",
    "padding": "0 0 120px 0",
@@ -100,13 +108,14 @@
     {
      "w": "box",
      "dir": "row",
+     "boxed": true,
      "basis": "100%",
      "justify": "flex-start",
      "alignItems": "center",
      "padding": "56px 60px 56px 60px",
      "margin": "60px 0 0 0",
      "bg": {
-      "gradient": "linear-gradient(90deg, #528DBF, #284A92)"
+      "gradient": "linear-gradient(90deg, #528DBF 0%, #284A92 100%)"
      },
      "cls": "bg-white shadow-lg shadow-hover-lg rounded-10 fly-sm",
      "children": [
@@ -122,7 +131,8 @@
          "text": "Choose the Right Products for Your Dealership",
          "tag": "h2",
          "align": "",
-         "color": "#FFFFFF"
+         "color": "#FFFFFF",
+         "fs": null
         },
         {
          "w": "text",

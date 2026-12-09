@@ -3,6 +3,7 @@
  "title": "Steam Hero",
  "type": "page",
  "date": "2024-12-02 11:26:28",
+ "header": "light",
  "seoTitle": null,
  "seoDescription": null,
  "tree": [
@@ -12,7 +13,7 @@
    "boxed": true,
    "padding": "60px 0 0 0",
    "bg": {
-    "gradient": "linear-gradient(-90deg, #284A92, #528DBF)"
+    "gradient": "linear-gradient(-90deg, #284A92 0%, #528DBF 100%)"
    },
    "children": [
     {
@@ -77,7 +78,9 @@
            "w": "badge",
            "margin": "0 0 0 0",
            "text": "Steam & Vacuum Cleaner",
-           "align": null
+           "align": null,
+           "bgc": null,
+           "color": "gradient-primary"
           },
           {
            "w": "heading",
@@ -201,6 +204,8 @@
   {
    "w": "box",
    "dir": "column",
+   "boxed": true,
+   "boxedWidth": "500px",
    "bg": {
     "color": "#FFFFFF"
    },
@@ -220,7 +225,7 @@
          "w": "image",
          "src": "https://blueevolution.biz/wp-content/uploads/2024/11/haccp-1.png",
          "alt": "",
-         "iw": null,
+         "iw": "150px",
          "href": null,
          "align": null,
          "mono": false
@@ -236,7 +241,7 @@
          "w": "image",
          "src": "https://blueevolution.biz/wp-content/uploads/2024/11/tuv-sud-1.png",
          "alt": "",
-         "iw": null,
+         "iw": "150px",
          "href": null,
          "align": null,
          "mono": false
@@ -252,7 +257,7 @@
          "w": "image",
          "src": "https://blueevolution.biz/wp-content/uploads/2024/11/ETL_C.webp",
          "alt": "",
-         "iw": null,
+         "iw": "150px",
          "href": null,
          "align": null,
          "mono": false
@@ -268,7 +273,7 @@
          "w": "image",
          "src": "https://blueevolution.biz/wp-content/uploads/2024/11/iec-1.png",
          "alt": "",
-         "iw": null,
+         "iw": "150px",
          "href": null,
          "align": null,
          "mono": false
@@ -282,6 +287,8 @@
   {
    "w": "box",
    "dir": "row",
+   "boxed": true,
+   "boxedWidth": "900px",
    "padding": "80px 80px 80px 80px",
    "margin": "0 0 0 0",
    "bg": {
@@ -479,7 +486,8 @@
            "text": "Send us your request",
            "tag": "h5",
            "align": "left",
-           "color": "secondary"
+           "color": "secondary",
+           "fs": null
           },
           {
            "w": "text",

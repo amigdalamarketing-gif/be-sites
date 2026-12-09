@@ -3,6 +3,7 @@
  "title": "Return policy",
  "type": "page",
  "date": "2024-04-04 09:16:17",
+ "header": "light",
  "seoTitle": null,
  "seoDescription": null,
  "tree": [
@@ -47,7 +48,8 @@
        "text": "Policy Details and Exclusions",
        "tag": "h2",
        "align": "left",
-       "color": "gradient-primary"
+       "color": "gradient-primary",
+       "fs": "21px"
       },
       {
        "w": "text",
@@ -62,7 +64,8 @@
        "text": "Customer will still be responsible for the following charges:",
        "tag": "h2",
        "align": "left",
-       "color": "gradient-primary"
+       "color": "gradient-primary",
+       "fs": "21px"
       },
       {
        "w": "text",

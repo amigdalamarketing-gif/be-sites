@@ -21,6 +21,7 @@ function boxStyle(b: any) {
   if (b.margin) s.push(`margin:${b.margin}`);
   if (b.minHeight) s.push(`min-height:${b.minHeight}`);
   if (b.radius) s.push(`border-radius:${b.radius}`);
+  if (b.boxedWidth) s.push(`--max:${b.boxedWidth}`);
   const bg = b.bg || {};
   if (bg.color) s.push(`background-color:${bg.color}`);
   if (bg.gradient) s.push(`background-image:${bg.gradient}`);
@@ -32,6 +33,7 @@ function wStyle(w: any) {
   if (w.margin) s.push(`margin:${w.margin}`);
   if (w.padding) s.push(`padding:${w.padding}`);
   if (w.width) s.push(`width:${w.width}`);
+  if (w.fs) s.push(`font-size:${w.fs}`);
   if (w.align) s.push(`text-align:${w.align}`);
   const c = col(w.color);
   if (c && c !== 'var(--grad-text)') s.push(`color:${c}`);
@@ -39,7 +41,7 @@ function wStyle(w: any) {
 }
 const Tag = n.tag && /^h[1-6]$/.test(n.tag) ? n.tag : n.tag?.startsWith('display') ? 'h1' : 'h2';
 const formHtml = (h: string) => h?.replace(/<p>\s*\[\[FORM\]\]\s*<\/p>|\[\[FORM\]\]/g, '<div class="form-slot"></div>');
-const isDark = (n.overlay || n.bg?.image || n.bg?.video || n.bg?.gradient) ? ' on-dark' : '';
+const isDark = '';
 ---
 {n.w === 'box' && (
   <div class={`box${n.boxed ? ' boxed' : ''}${top ? ' top' : ''}${n.cls ? ' ' + n.cls : ''} ${hideCls}${isDark}`} id={n.anchor} style={boxStyle(n)}>
@@ -53,7 +55,7 @@ const isDark = (n.overlay || n.bg?.image || n.bg?.video || n.bg?.gradient) ? ' o
   <Tag class={`w-heading ${hideCls}`} style={wStyle(n)}><Fragment set:html={n.text} /><span class="rotator">{n.words.map((w: string, i: number) => <span class={`grad${i === 0 ? ' on' : ''}`}>{w}</span>)}</span></Tag>
 )}
 {n.w === 'text' && n.html && <div class={`w-text ${n.size || ''} ${hideCls}`} style={wStyle(n)} set:html={formHtml(n.html)} />}
-{n.w === 'badge' && <div class={`w-badge-wrap ${hideCls}`} style={wStyle(n)}><span class="w-badge" set:html={n.text} /></div>}
+{n.w === 'badge' && <div class={`w-badge-wrap ${hideCls}`} style={wStyle(n)}><span class={`w-badge ${n.bgc || ''}`} style={col(n.color) && col(n.color) !== 'var(--secondary)' ? `color:${col(n.color)}` : ''} set:html={n.text} /></div>}
 {n.w === 'button' && (
   <div class={`w-btn-wrap ${hideCls}`} style={wStyle(n)}>
     <a class={`btn ${n.style === 'underline' ? 'btn-link' : ''}`} href={n.href || '#'}>{n.text} <span aria-hidden="true">→</span></a>

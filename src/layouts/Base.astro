@@ -3,7 +3,8 @@ import '../styles/global.css';
 import { site } from '../lib/site';
 import Node from '../components/Node.astro';
 import footer from '../data/pages/__footer.json';
-const { title, description, darkHero = true } = Astro.props;
+const { title, description, header = 'light' } = Astro.props;
+const darkHero = header === 'dark';
 const path = Astro.url.pathname;
 ---
 <!doctype html>
@@ -20,7 +21,7 @@ const path = Astro.url.pathname;
 <body class={darkHero ? 'hero-dark' : ''}>
   <header class="site-header">
     <div class="hdr-inner">
-      <a href="/" class="logo"><img src={darkHero ? site.logoLight : site.logoDark} alt={site.name} /></a>
+      <a href="/" class="logo"><img class="logo-light" src={site.logoLight} alt={site.name} /><img class="logo-dark" src={site.logoDark} alt={site.name} /></a>
       <input type="checkbox" id="nav-toggle" hidden />
       <label for="nav-toggle" class="nav-burger" aria-label="Menu"><span></span><span></span><span></span></label>
       <nav class="nav">
@@ -41,6 +42,9 @@ const path = Astro.url.pathname;
     {footer.tree?.map((n: any) => <Node n={n} top />)}
   </footer>
   <script>
+    const hdr = document.querySelector('.site-header');
+    const onScroll = () => hdr.classList.toggle('stuck', window.scrollY > 80);
+    addEventListener('scroll', onScroll, { passive: true }); onScroll();
     document.querySelectorAll('.rotator').forEach((r) => {
       const w = [...r.children]; let i = 0;
       setInterval(() => { w[i].classList.remove('on'); i = (i + 1) % w.length; w[i].classList.add('on'); }, 2500);

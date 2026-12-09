@@ -3,6 +3,7 @@
  "title": "Contact us",
  "type": "page",
  "date": "2024-11-29 06:11:46",
+ "header": "light",
  "seoTitle": null,
  "seoDescription": null,
  "tree": [
@@ -88,7 +89,8 @@
            "text": "Send us your request",
            "tag": "h5",
            "align": "left",
-           "color": "secondary"
+           "color": "secondary",
+           "fs": null
           },
           {
            "w": "text",

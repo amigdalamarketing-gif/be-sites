@@ -3,19 +3,22 @@
  "title": "Store",
  "type": "page",
  "date": "2026-08-11 09:44:34",
+ "header": "light",
  "seoTitle": null,
  "seoDescription": null,
  "tree": [
   {
    "w": "box",
    "dir": "row",
+   "boxed": true,
+   "boxedWidth": "1180px",
    "padding": "150px 0 50px 0",
    "bg": {
     "image": "https://blueevolution.biz/wp-content/uploads/2026/08/nathalia-rosa-rWMIbqmOxrY-unsplash-scaled.jpg",
     "position": "bottom center"
    },
    "overlay": {
-    "gradient": "linear-gradient(120deg, #FFFFFF, #FFFFFF00)",
+    "gradient": "linear-gradient(120deg, #FFFFFF 0%, #FFFFFF00 68%)",
     "opacity": 1
    },
    "children": [
@@ -30,7 +33,9 @@
         "mobile"
        ],
        "text": "Solutions for grocery stores, supermarkets, and food retail environments",
-       "align": "left"
+       "align": "left",
+       "bgc": "light-opacity-5",
+       "color": "secondary"
       },
       {
        "w": "heading",
@@ -67,6 +72,8 @@
   {
    "w": "box",
    "dir": "row",
+   "boxed": true,
+   "boxedWidth": "1180px",
    "padding": "40px 0 0 0",
    "children": [
     {
@@ -81,7 +88,8 @@
        "text": "Key advantages of steam cleaning for grocery stores",
        "tag": "h5",
        "align": "left",
-       "color": "gradient-primary"
+       "color": "gradient-primary",
+       "fs": null
       },
       {
        "w": "list",
@@ -106,7 +114,7 @@
            "w": "image",
            "src": "https://blueevolution.biz/wp-content/uploads/2024/11/nsf-certification.png",
            "alt": "",
-           "iw": null,
+           "iw": "150px",
            "href": null,
            "align": null,
            "mono": false
@@ -122,7 +130,7 @@
            "w": "image",
            "src": "https://blueevolution.biz/wp-content/uploads/2024/11/haccp-1.png",
            "alt": "",
-           "iw": null,
+           "iw": "150px",
            "href": null,
            "align": null,
            "mono": false
@@ -138,7 +146,7 @@
            "w": "image",
            "src": "https://blueevolution.biz/wp-content/uploads/2024/11/tuv-sud-1.png",
            "alt": "",
-           "iw": null,
+           "iw": "150px",
            "href": null,
            "align": null,
            "mono": false
@@ -154,7 +162,7 @@
            "w": "image",
            "src": "https://blueevolution.biz/wp-content/uploads/2024/11/ETL_C.webp",
            "alt": "",
-           "iw": null,
+           "iw": "150px",
            "href": null,
            "align": null,
            "mono": false
@@ -170,7 +178,7 @@
            "w": "image",
            "src": "https://blueevolution.biz/wp-content/uploads/2024/11/iec-1.png",
            "alt": "",
-           "iw": null,
+           "iw": "150px",
            "href": null,
            "align": null,
            "mono": false
@@ -203,6 +211,8 @@
   {
    "w": "box",
    "dir": "row",
+   "boxed": true,
+   "boxedWidth": "1180px",
    "padding": "0 0 100px 0",
    "bg": {
     "color": "#FFFFFF"
@@ -217,14 +227,17 @@
        "margin": "50px 0 0 0",
        "anchor": "video",
        "text": "Professional cleaning for food retail environments",
-       "align": "center"
+       "align": "center",
+       "bgc": "gradient-primary-light",
+       "color": "secondary"
       },
       {
        "w": "heading",
        "text": "Clean spaces from the counter to the cold room",
        "tag": "h2",
        "align": "",
-       "color": null
+       "color": null,
+       "fs": null
       },
       {
        "w": "text",
@@ -258,7 +271,7 @@
    "dir": "row",
    "boxed": true,
    "bg": {
-    "gradient": "linear-gradient(-90deg, #284A92, #528DBF)"
+    "gradient": "linear-gradient(-90deg, #284A92 0%, #528DBF 100%)"
    },
    "children": [
     {
@@ -267,7 +280,7 @@
      "basis": "50%",
      "margin": "40px 60px 40px 0",
      "bg": {
-      "gradient": "linear-gradient(180deg, #284A92, #528DBF)"
+      "gradient": "linear-gradient(180deg, #284A92 0%, #528DBF 100%)"
      },
      "children": [
       {
@@ -285,7 +298,7 @@
          "justify": "center",
          "padding": "24px 24px 24px 24px",
          "overlay": {
-          "gradient": "linear-gradient(273deg, #292929, #202020)",
+          "gradient": "linear-gradient(273deg, #292929 0%, #202020 100%)",
           "opacity": 0.16
          },
          "radius": "8px 8px 8px 8px",
@@ -314,7 +327,7 @@
          "justify": "center",
          "padding": "24px 24px 24px 24px",
          "overlay": {
-          "gradient": "linear-gradient(273deg, #292929, #202020)",
+          "gradient": "linear-gradient(273deg, #292929 0%, #202020 100%)",
           "opacity": 0.16
          },
          "radius": "8px 8px 8px 8px",
@@ -343,7 +356,7 @@
          "justify": "center",
          "padding": "24px 24px 24px 24px",
          "overlay": {
-          "gradient": "linear-gradient(273deg, #292929, #202020)",
+          "gradient": "linear-gradient(273deg, #292929 0%, #202020 100%)",
           "opacity": 0.16
          },
          "radius": "8px 8px 8px 8px",
@@ -372,7 +385,7 @@
          "justify": "center",
          "padding": "24px 24px 24px 24px",
          "overlay": {
-          "gradient": "linear-gradient(273deg, #292929, #202020)",
+          "gradient": "linear-gradient(273deg, #292929 0%, #202020 100%)",
           "opacity": 0.16
          },
          "radius": "8px 8px 8px 8px",
@@ -423,7 +436,8 @@
            "text": "Send us your request",
            "tag": "h5",
            "align": "left",
-           "color": "secondary"
+           "color": "secondary",
+           "fs": null
           },
           {
            "w": "text",
@@ -443,6 +457,8 @@
   {
    "w": "box",
    "dir": "column",
+   "boxed": true,
+   "boxedWidth": "1180px",
    "alignItems": "center",
    "padding": "80px 10px 0 10px",
    "bg": {
@@ -454,7 +470,8 @@
      "text": "BlueEvolution supports grocery stores with efficient, versatile, and responsible steam cleaning solutions.",
      "tag": "h3",
      "align": "left",
-     "color": "gradient-primary"
+     "color": "gradient-primary",
+     "fs": null
     },
     {
      "w": "text",
@@ -467,13 +484,16 @@
     {
      "w": "badge",
      "text": "How our steam cleaners simplify your daily cleaning routine",
-     "align": "left"
+     "align": "left",
+     "bgc": "gradient-primary-light",
+     "color": "secondary"
     }
    ]
   },
   {
    "w": "box",
    "dir": "row",
+   "boxed": true,
    "justify": "space-evenly",
    "gap": "0px",
    "minHeight": "0px",
@@ -674,7 +694,9 @@
        "w": "badge",
        "margin": "0 0 0 0",
        "text": "Power Steam to Business",
-       "align": "left"
+       "align": "left",
+       "bgc": "gradient-primary-light",
+       "color": "secondary"
       },
       {
        "w": "box",
@@ -689,7 +711,7 @@
          "justify": "center",
          "padding": "24px 24px 24px 24px",
          "overlay": {
-          "gradient": "linear-gradient(273deg, #292929, #202020)",
+          "gradient": "linear-gradient(273deg, #292929 0%, #202020 100%)",
           "opacity": 0.05
          },
          "radius": "8px 8px 8px 8px",
@@ -709,7 +731,7 @@
          "justify": "center",
          "padding": "24px 24px 24px 24px",
          "overlay": {
-          "gradient": "linear-gradient(273deg, #292929, #202020)",
+          "gradient": "linear-gradient(273deg, #292929 0%, #202020 100%)",
           "opacity": 0.05
          },
          "radius": "8px 8px 8px 8px",
@@ -729,7 +751,7 @@
          "justify": "center",
          "padding": "24px 24px 24px 24px",
          "overlay": {
-          "gradient": "linear-gradient(273deg, #292929, #202020)",
+          "gradient": "linear-gradient(273deg, #292929 0%, #202020 100%)",
           "opacity": 0.05
          },
          "radius": "8px 8px 8px 8px",
@@ -759,7 +781,9 @@
        "w": "badge",
        "margin": "0 0 0 0",
        "text": "News",
-       "align": "left"
+       "align": "left",
+       "bgc": "gradient-primary-light",
+       "color": "secondary"
       },
       {
        "w": "heading",
@@ -783,6 +807,8 @@
   {
    "w": "box",
    "dir": "row",
+   "boxed": true,
+   "boxedWidth": "1140px",
    "justify": "center",
    "minHeight": "141px",
    "padding": "0 0 50px 0",
@@ -809,7 +835,8 @@
          "text": "Become Our Distributor",
          "tag": "h2",
          "align": "",
-         "color": "#4172AC"
+         "color": "#4172AC",
+         "fs": null
         },
         {
          "w": "text",

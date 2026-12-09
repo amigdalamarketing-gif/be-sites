@@ -3,21 +3,25 @@
  "title": "Footer",
  "type": "pixfooter",
  "date": "2024-12-02 08:01:23",
+ "header": "light",
  "seoTitle": null,
  "seoDescription": null,
  "tree": [
   {
    "w": "box",
    "dir": "row",
+   "boxed": true,
+   "boxedWidth": "1180px",
    "padding": "50px 0 50px 0",
    "margin": "0 0 0 0",
    "bg": {
-    "gradient": "linear-gradient(-90deg, #284A92, #528DBF)"
+    "gradient": "linear-gradient(-90deg, #284A92 0%, #528DBF 100%)"
    },
    "children": [
     {
      "w": "box",
      "dir": "column",
+     "boxed": true,
      "children": [
       {
        "w": "image",
@@ -192,15 +196,18 @@
   {
    "w": "box",
    "dir": "row",
+   "boxed": true,
+   "boxedWidth": "1180px",
    "padding": "0 0 100px 0",
    "margin": "0 0 0 0",
    "bg": {
-    "gradient": "linear-gradient(-90deg, #284A92, #528DBF)"
+    "gradient": "linear-gradient(-90deg, #284A92 0%, #528DBF 100%)"
    },
    "children": [
     {
      "w": "box",
      "dir": "column",
+     "boxed": true,
      "children": [
       {
        "w": "text",

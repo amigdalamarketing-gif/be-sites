@@ -3,6 +3,7 @@
  "title": "Warranty Terms and Conditions",
  "type": "page",
  "date": "2024-04-04 09:22:00",
+ "header": "light",
  "seoTitle": null,
  "seoDescription": null,
  "tree": [
@@ -47,7 +48,8 @@
        "text": "SERVICE AND SUPPORT",
        "tag": "h2",
        "align": "left",
-       "color": "gradient-primary"
+       "color": "gradient-primary",
+       "fs": "21px"
       },
       {
        "w": "text",
@@ -62,7 +64,8 @@
        "text": "Warranty",
        "tag": "h2",
        "align": "left",
-       "color": "gradient-primary"
+       "color": "gradient-primary",
+       "fs": "21px"
       },
       {
        "w": "text",
@@ -77,7 +80,8 @@
        "text": "Warranty is Void:",
        "tag": "h2",
        "align": "left",
-       "color": "gradient-primary"
+       "color": "gradient-primary",
+       "fs": "21px"
       },
       {
        "w": "text",

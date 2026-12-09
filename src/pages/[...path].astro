@@ -14,10 +14,9 @@ export function getStaticPaths() {
 }
 const { page } = Astro.props;
 const posts = index.filter((p) => p.type === 'post');
-const firstBox = page.tree?.[0];
-const darkHero = !!(firstBox && (firstBox.bg?.image || firstBox.bg?.video || firstBox.bg?.gradient || firstBox.overlay));
+
 ---
-<Base title={page.path === '/' ? '' : page.title} description={page.seoDescription} darkHero={darkHero}>
+<Base title={page.path === '/' ? '' : page.title} description={page.seoDescription} header={page.header}>
   {page.tree ? page.tree.map((n: any) => <Node n={n} top />) : (
     <article class="prose boxed">
       <h1>{page.title}</h1>

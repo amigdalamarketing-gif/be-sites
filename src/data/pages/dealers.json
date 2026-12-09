@@ -3,12 +3,14 @@
  "title": "Dealers",
  "type": "page",
  "date": "2026-08-07 14:37:28",
+ "header": "light",
  "seoTitle": null,
  "seoDescription": null,
  "tree": [
   {
    "w": "box",
    "dir": "column",
+   "boxed": true,
    "padding": "40px 0 60px 0",
    "children": [
     {
@@ -21,14 +23,17 @@
        "w": "badge",
        "margin": "20px 0 0 0",
        "text": "Global reach, local expertise",
-       "align": "left"
+       "align": "left",
+       "bgc": "gradient-primary-light",
+       "color": "secondary"
       },
       {
        "w": "heading",
        "text": "BlueEvolution: 3 headquarters and a worldwide dealer network",
        "tag": "h2",
        "align": "center",
-       "color": null
+       "color": null,
+       "fs": null
       },
       {
        "w": "text",
@@ -51,6 +56,7 @@
   {
    "w": "box",
    "dir": "row",
+   "boxed": true,
    "padding": "0 0 80px 0",
    "children": [
     {
@@ -59,7 +65,7 @@
      "justify": "flex-start",
      "padding": "30px 30px 30px 30px",
      "bg": {
-      "gradient": "linear-gradient(85deg, #518CBE, #385897)"
+      "gradient": "linear-gradient(85deg, #518CBE 0%, #385897 100%)"
      },
      "overlay": {
       "color": "#FFFFFF00"
@@ -88,7 +94,8 @@
          "text": "BlueEvolution US",
          "tag": "h6",
          "align": "",
-         "color": "#FFFFFF"
+         "color": "#FFFFFF",
+         "fs": null
         },
         {
          "w": "text",
@@ -107,7 +114,7 @@
      "justify": "flex-start",
      "padding": "30px 30px 30px 30px",
      "bg": {
-      "gradient": "linear-gradient(85deg, #518CBE, #385897)"
+      "gradient": "linear-gradient(85deg, #518CBE 0%, #385897 100%)"
      },
      "overlay": {
       "color": "#FFFFFF00"
@@ -137,7 +144,8 @@
          "text": "beam®",
          "tag": "h6",
          "align": "",
-         "color": "#FFFFFF"
+         "color": "#FFFFFF",
+         "fs": null
         },
         {
          "w": "text",
@@ -156,7 +164,7 @@
      "justify": "flex-start",
      "padding": "30px 30px 30px 30px",
      "bg": {
-      "gradient": "linear-gradient(85deg, #518CBE, #385897)"
+      "gradient": "linear-gradient(85deg, #518CBE 0%, #385897 100%)"
      },
      "overlay": {
       "color": "#FFFFFF00"
@@ -185,7 +193,8 @@
          "text": "TPA Impex S.p.A.",
          "tag": "h6",
          "align": "",
-         "color": "#FFFFFF"
+         "color": "#FFFFFF",
+         "fs": null
         },
         {
          "w": "text",
@@ -203,6 +212,7 @@
   {
    "w": "box",
    "dir": "column",
+   "boxed": true,
    "padding": "0 0 40px 0",
    "children": [
     {
@@ -210,19 +220,23 @@
      "text": "Our main dealers",
      "tag": "h2",
      "align": "center",
-     "color": null
+     "color": null,
+     "fs": null
     },
     {
      "w": "badge",
      "margin": "20px 0 0 0",
      "text": "A worldwide presence",
-     "align": "left"
+     "align": "left",
+     "bgc": "gradient-primary-light",
+     "color": "secondary"
     }
    ]
   },
   {
    "w": "box",
    "dir": "row",
+   "boxed": true,
    "padding": "0 0 80px 0",
    "children": [
     {
@@ -240,7 +254,8 @@
        "text": "Imperial Brady",
        "tag": "h6",
        "align": "",
-       "color": "#3E6FAA"
+       "color": "#3E6FAA",
+       "fs": null
       },
       {
        "w": "text",
@@ -266,7 +281,8 @@
        "text": "BlueEvolution Argentina",
        "tag": "h6",
        "align": "",
-       "color": "#3E6FAA"
+       "color": "#3E6FAA",
+       "fs": null
       },
       {
        "w": "text",
@@ -292,7 +308,8 @@
        "text": "BlueEvolution China",
        "tag": "h6",
        "align": "",
-       "color": "#3E6FAA"
+       "color": "#3E6FAA",
+       "fs": null
       },
       {
        "w": "text",
@@ -318,7 +335,8 @@
        "text": "BlueEvolution Czech Republic",
        "tag": "h6",
        "align": "",
-       "color": "#3E6FAA"
+       "color": "#3E6FAA",
+       "fs": null
       },
       {
        "w": "text",
@@ -344,7 +362,8 @@
        "text": "BlueEvolution Denmark",
        "tag": "h6",
        "align": "",
-       "color": "#3E6FAA"
+       "color": "#3E6FAA",
+       "fs": null
       },
       {
        "w": "text",
@@ -370,7 +389,8 @@
        "text": "BlueEvolution Finland",
        "tag": "h6",
        "align": "",
-       "color": "#3E6FAA"
+       "color": "#3E6FAA",
+       "fs": null
       },
       {
        "w": "text",
@@ -396,7 +416,8 @@
        "text": "BlueEvolution France",
        "tag": "h6",
        "align": "",
-       "color": "#3E6FAA"
+       "color": "#3E6FAA",
+       "fs": null
       },
       {
        "w": "text",
@@ -422,7 +443,8 @@
        "text": "BlueEvolution Guatemala",
        "tag": "h6",
        "align": "",
-       "color": "#3E6FAA"
+       "color": "#3E6FAA",
+       "fs": null
       },
       {
        "w": "text",
@@ -448,7 +470,8 @@
        "text": "BlueEvolution Kuwait",
        "tag": "h6",
        "align": "",
-       "color": "#3E6FAA"
+       "color": "#3E6FAA",
+       "fs": null
       },
       {
        "w": "text",
@@ -474,7 +497,8 @@
        "text": "BlueEvolution New Zealand",
        "tag": "h6",
        "align": "",
-       "color": "#3E6FAA"
+       "color": "#3E6FAA",
+       "fs": null
       },
       {
        "w": "text",
@@ -500,7 +524,8 @@
        "text": "BlueEvolution Poland",
        "tag": "h6",
        "align": "",
-       "color": "#3E6FAA"
+       "color": "#3E6FAA",
+       "fs": null
       },
       {
        "w": "text",
@@ -526,7 +551,8 @@
        "text": "BlueEvolution Saudi Arabia",
        "tag": "h6",
        "align": "",
-       "color": "#3E6FAA"
+       "color": "#3E6FAA",
+       "fs": null
       },
       {
        "w": "text",
@@ -552,7 +578,8 @@
        "text": "BlueEvolution Singapore",
        "tag": "h6",
        "align": "",
-       "color": "#3E6FAA"
+       "color": "#3E6FAA",
+       "fs": null
       },
       {
        "w": "text",
@@ -578,7 +605,8 @@
        "text": "BlueEvolution South Africa",
        "tag": "h6",
        "align": "",
-       "color": "#3E6FAA"
+       "color": "#3E6FAA",
+       "fs": null
       },
       {
        "w": "text",
@@ -604,7 +632,8 @@
        "text": "BlueEvolution South Korea",
        "tag": "h6",
        "align": "",
-       "color": "#3E6FAA"
+       "color": "#3E6FAA",
+       "fs": null
       },
       {
        "w": "text",
@@ -635,7 +664,8 @@
        "text": "BlueEvolution Sweden",
        "tag": "h6",
        "align": "",
-       "color": "#3E6FAA"
+       "color": "#3E6FAA",
+       "fs": null
       },
       {
        "w": "text",
@@ -661,7 +691,8 @@
        "text": "BlueEvolution Türkiye",
        "tag": "h6",
        "align": "",
-       "color": "#3E6FAA"
+       "color": "#3E6FAA",
+       "fs": null
       },
       {
        "w": "text",
@@ -687,7 +718,8 @@
        "text": "BlueEvolution UAE",
        "tag": "h6",
        "align": "",
-       "color": "#3E6FAA"
+       "color": "#3E6FAA",
+       "fs": null
       },
       {
        "w": "text",

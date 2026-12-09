@@ -3,12 +3,14 @@
  "title": "BlueEvolution US at ISSA Show North America 2026",
  "type": "post",
  "date": "2026-11-20 16:25:57",
+ "header": "light",
  "seoTitle": null,
  "seoDescription": null,
  "tree": [
   {
    "w": "box",
    "dir": "column",
+   "boxed": true,
    "children": [
     {
      "w": "text",

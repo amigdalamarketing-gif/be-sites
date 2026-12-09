@@ -3,6 +3,7 @@
  "title": "News",
  "type": "page",
  "date": "2020-02-03 08:25:23",
+ "header": "light",
  "seoTitle": null,
  "seoDescription": null,
  "html": "<!-- wp:themeisle-blocks/advanced-columns {\"id\":\"wp-block-themeisle-blocks-advanced-columns-d2e9fea6\",\"paddingTablet\":20,\"paddingMobile\":20,\"paddingTopTablet\":20,\"paddingTopMobile\":20,\"paddingRightTablet\":20,\"paddingRightMobile\":20,\"paddingBottomTablet\":20,\"paddingBottomMobile\":20,\"paddingLeftTablet\":20,\"paddingLeftMobile\":20,\"marginTablet\":20,\"marginMobile\":20,\"marginTopTablet\":20,\"marginTopMobile\":20,\"marginBottomTablet\":20,\"marginBottomMobile\":20} -->\n<div class=\"wp-block-themeisle-blocks-advanced-columns has-undefined-columns has-desktop-undefined-layout has-tablet-equal-layout has-mobile-equal-layout has-default-gap has-vertical-unset\" id=\"wp-block-themeisle-blocks-advanced-columns-d2e9fea6\"><div class=\"wp-block-themeisle-blocks-advanced-columns-overlay\"></div><div class=\"innerblocks-wrap\"></div></div>\n<!-- /wp:themeisle-blocks/advanced-columns -->\n\n<!-- wp:paragraph -->\n<p></p>\n<!-- /wp:paragraph -->"
