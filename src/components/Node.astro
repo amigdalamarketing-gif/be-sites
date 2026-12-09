@@ -46,7 +46,7 @@ const formHtml = (h: string) => h?.replace(/\[display-map[^\]]*\]/g, '<img class
 const isDark = '';
 ---
 {n.w === 'box' && (
-  <div class={`box${n.grid ? ' grid' : ''}${n.boxed ? ' boxed' : ''}${top ? ' top' : ''}${n.cls ? ' ' + n.cls : ''} ${hideCls}${isDark}`} id={n.anchor} style={boxStyle(n)}>
+  <div class={`box${n.basis && !top ? ' has-basis' : ''}${n.grid ? ' grid' : ''}${n.boxed ? ' boxed' : ''}${top ? ' top' : ''}${n.cls ? ' ' + n.cls : ''} ${hideCls}${isDark}`} id={n.anchor} style={boxStyle(n)}>
     {n.bg?.video && <video class="bgvideo" src={n.bg.video} autoplay muted loop playsinline></video>}
     {n.overlay && <span class="overlay" style={`background:${n.overlay.gradient || n.overlay.color || 'transparent'};opacity:${n.overlay.opacity ?? 0.5}`}></span>}
     {n.children.map((c: any) => <Astro.self n={c} />)}
@@ -54,7 +54,7 @@ const isDark = '';
 )}
 {n.w === 'heading' && !n.words?.length && <Tag class={`w-heading ${col(n.color) === 'var(--grad-text)' ? 'grad' : ''} ${hideCls}`} style={wStyle(n)} set:html={n.text} />}
 {n.w === 'heading' && n.words?.length > 0 && (
-  <Tag class={`w-heading ${hideCls}`} style={wStyle(n)}><Fragment set:html={n.text} /><span class="rotator">{n.words.map((w: string, i: number) => <span class={`grad${i === 0 ? ' on' : ''}`}>{w}</span>)}</span></Tag>
+  <Tag class={`w-heading ${col(n.color) === 'var(--grad-text)' ? 'grad' : ''} ${hideCls}`} style={wStyle(n)}><Fragment set:html={n.text} /><span class="rotator">{n.words.map((w: string, i: number) => <span class={`grad${i === 0 ? ' on' : ''}`}>{w}</span>)}</span></Tag>
 )}
 {n.w === 'text' && n.html && <div class={`w-text ${n.size || ''} ${hideCls}`} style={wStyle(n)} set:html={formHtml(n.html)} />}
 {n.w === 'badge' && <div class={`w-badge-wrap ${hideCls}`} style={wStyle(n)}><span class={`w-badge ${n.bgc || ''}`} style={col(n.color) && col(n.color) !== 'var(--secondary)' ? `color:${col(n.color)}` : ''} set:html={n.text} /></div>}
