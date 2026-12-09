@@ -180,3 +180,7 @@ h4 { font-size: 26px; } h5 { font-size: 21px; } h6 { font-size: 16px; }
 .cf-note { font-size: 13px; color: var(--body); }
 .cform button[disabled] { opacity: .6; cursor: not-allowed; }
 @media (max-width: 700px) { .cf-grid { grid-template-columns: 1fr; } }
+
+.w-social { display: flex; gap: 12px; }
+.w-social a { display: inline-flex; width: 40px; height: 40px; border-radius: 50%; align-items: center; justify-content: center; color: #fff; background: rgba(255,255,255,.15); }
+.w-social a:hover { background: rgba(255,255,255,.3); }

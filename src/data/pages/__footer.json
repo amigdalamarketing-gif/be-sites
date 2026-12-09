@@ -89,10 +89,15 @@
        "align": null
       },
       {
-       "w": "unknown",
+       "w": "social",
        "margin": "020px 0 0 -8px",
        "padding": "0 0 0 0",
-       "type": "pix-social-icons"
+       "items": [
+        {
+         "net": "linkedin",
+         "href": "https://www.linkedin.com/company/blueevolution-steam-cleaning/"
+        }
+       ]
       }
      ]
     },
