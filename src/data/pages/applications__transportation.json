@@ -122,7 +122,8 @@
            "iw": "150px",
            "href": null,
            "align": null,
-           "mono": false
+           "mono": false,
+           "maxw": null
           }
          ]
         },
@@ -138,7 +139,8 @@
            "iw": "150px",
            "href": null,
            "align": null,
-           "mono": false
+           "mono": false,
+           "maxw": null
           }
          ]
         },
@@ -154,7 +156,8 @@
            "iw": "150px",
            "href": null,
            "align": null,
-           "mono": false
+           "mono": false,
+           "maxw": null
           }
          ]
         },
@@ -170,7 +173,8 @@
            "iw": "150px",
            "href": null,
            "align": null,
-           "mono": false
+           "mono": false,
+           "maxw": null
           }
          ]
         },
@@ -186,7 +190,8 @@
            "iw": "150px",
            "href": null,
            "align": null,
-           "mono": false
+           "mono": false,
+           "maxw": null
           }
          ]
         }
@@ -208,7 +213,8 @@
        "iw": null,
        "href": null,
        "align": null,
-       "mono": false
+       "mono": false,
+       "maxw": null
       }
      ]
     }
@@ -322,7 +328,8 @@
            "iw": "100%",
            "href": null,
            "align": null,
-           "mono": true
+           "mono": true,
+           "maxw": "34%"
           },
           {
            "w": "number",
@@ -351,7 +358,8 @@
            "iw": "100%",
            "href": null,
            "align": null,
-           "mono": true
+           "mono": true,
+           "maxw": "34%"
           },
           {
            "w": "number",
@@ -380,7 +388,8 @@
            "iw": "100%",
            "href": null,
            "align": null,
-           "mono": true
+           "mono": true,
+           "maxw": "34%"
           },
           {
            "w": "number",
@@ -409,7 +418,8 @@
            "iw": "100%",
            "href": null,
            "align": null,
-           "mono": true
+           "mono": true,
+           "maxw": "34%"
           },
           {
            "w": "number",

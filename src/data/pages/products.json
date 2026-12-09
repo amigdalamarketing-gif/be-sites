@@ -59,7 +59,8 @@
            "iw": null,
            "href": "/products/blue-evolution-s/",
            "align": null,
-           "mono": false
+           "mono": false,
+           "maxw": null
           },
           {
            "w": "heading",
@@ -105,7 +106,8 @@
            "iw": null,
            "href": "/products/steam-hero/",
            "align": null,
-           "mono": false
+           "mono": false,
+           "maxw": null
           },
           {
            "w": "heading",
@@ -151,7 +153,8 @@
            "iw": null,
            "href": "/products/blue-evolution-xl/",
            "align": null,
-           "mono": false
+           "mono": false,
+           "maxw": null
           },
           {
            "w": "heading",
@@ -197,7 +200,8 @@
            "iw": null,
            "href": "/products/steam-commander/",
            "align": null,
-           "mono": false
+           "mono": false,
+           "maxw": null
           },
           {
            "w": "heading",
@@ -253,7 +257,8 @@
              "iw": null,
              "href": "/products/limatic/",
              "align": null,
-             "mono": false
+             "mono": false,
+             "maxw": null
             }
            ]
           },

@@ -166,7 +166,8 @@
        "iw": null,
        "href": "/products/",
        "align": null,
-       "mono": false
+       "mono": false,
+       "maxw": null
       }
      ]
     }

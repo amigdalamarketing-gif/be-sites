@@ -65,7 +65,8 @@
            "iw": null,
            "href": null,
            "align": null,
-           "mono": false
+           "mono": false,
+           "maxw": null
           }
          ]
         },
@@ -234,7 +235,8 @@
          "iw": "150px",
          "href": null,
          "align": null,
-         "mono": false
+         "mono": false,
+         "maxw": null
         }
        ]
       },
@@ -250,7 +252,8 @@
          "iw": "150px",
          "href": null,
          "align": null,
-         "mono": false
+         "mono": false,
+         "maxw": null
         }
        ]
       },
@@ -266,7 +269,8 @@
          "iw": "150px",
          "href": null,
          "align": null,
-         "mono": false
+         "mono": false,
+         "maxw": null
         }
        ]
       },
@@ -282,7 +286,8 @@
          "iw": "150px",
          "href": null,
          "align": null,
-         "mono": false
+         "mono": false,
+         "maxw": null
         }
        ]
       }
@@ -481,7 +486,8 @@
        "iw": null,
        "href": null,
        "align": null,
-       "mono": false
+       "mono": false,
+       "maxw": null
       }
      ]
     }

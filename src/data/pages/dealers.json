@@ -88,7 +88,8 @@
        "iw": "98%",
        "href": null,
        "align": "start",
-       "mono": false
+       "mono": false,
+       "maxw": null
       },
       {
        "w": "box",
@@ -138,7 +139,8 @@
        "iw": "95%",
        "href": null,
        "align": "start",
-       "mono": false
+       "mono": false,
+       "maxw": null
       },
       {
        "w": "box",
@@ -187,7 +189,8 @@
        "iw": "39%",
        "href": null,
        "align": "start",
-       "mono": false
+       "mono": false,
+       "maxw": null
       },
       {
        "w": "box",

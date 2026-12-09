@@ -72,8 +72,8 @@ const isDark = '';
 )}
 {n.w === 'image' && n.src && (
   <figure class={`w-image ${n.mono ? 'mono' : ''} ${hideCls}`} style={wStyle(n)}>
-    {n.href ? <a href={n.href}><img src={n.src} alt={n.alt} loading="lazy" style={n.iw ? `width:${n.iw}` : ''} /></a>
-      : <img src={n.src} alt={n.alt} loading="lazy" style={n.iw ? `width:${n.iw}` : ''} />}
+    {n.href ? <a href={n.href}><img src={n.src} alt={n.alt} loading="lazy" style={(n.iw ? `width:${n.iw};` : '') + (n.maxw ? `max-width:${n.maxw}` : '')} /></a>
+      : <img src={n.src} alt={n.alt} loading="lazy" style={(n.iw ? `width:${n.iw};` : '') + (n.maxw ? `max-width:${n.maxw}` : '')} />}
   </figure>
 )}
 {n.w === 'video' && n.src && (
