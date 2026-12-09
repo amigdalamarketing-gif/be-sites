@@ -30,6 +30,7 @@
      "children": [
       {
        "w": "badge",
+       "order": -1,
        "text": "Solutions for restaurant hygiene and food safety compliance",
        "align": "left",
        "bgc": "light-opacity-5",
@@ -226,6 +227,7 @@
       {
        "w": "badge",
        "margin": "50px 0 0 0",
+       "order": -1,
        "text": "Professional cleaning for restaurant environments",
        "align": "center",
        "bgc": "gradient-primary-light",
@@ -487,6 +489,8 @@
     },
     {
      "w": "badge",
+     "order": -1,
+     "self": "flex-start",
      "text": "How our steam cleaners simplify your kitchen cleaning checklist",
      "align": "left",
      "bgc": "gradient-primary-light",
@@ -496,6 +500,7 @@
   },
   {
    "w": "box",
+   "order": 99,
    "dir": "row",
    "boxed": true,
    "justify": "space-evenly",
@@ -521,6 +526,7 @@
       },
       {
        "w": "video",
+       "order": -1,
        "src": "https://blueevolution.biz/wp-content/uploads/2026/12/Backo╠efen-reinigen.mp4",
        "kind": "hosted",
        "ratio": "11"
@@ -533,6 +539,7 @@
      "children": [
       {
        "w": "video",
+       "order": -1,
        "src": "https://blueevolution.biz/wp-content/uploads/2026/12/Grill-reinigen.mp4",
        "kind": "hosted",
        "ratio": "11"
@@ -553,6 +560,7 @@
      "children": [
       {
        "w": "video",
+       "order": -1,
        "src": "https://blueevolution.biz/wp-content/uploads/2025/07/kitchen-surface-cleaning.mp4",
        "kind": "hosted",
        "ratio": "11"
@@ -573,6 +581,7 @@
      "children": [
       {
        "w": "video",
+       "order": -1,
        "src": "https://blueevolution.biz/wp-content/uploads/2026/12/Ku╠ehlraumboden-reinigen.mp4",
        "kind": "hosted",
        "ratio": "11"
@@ -591,6 +600,7 @@
   },
   {
    "w": "box",
+   "order": 99,
    "dir": "row",
    "boxed": true,
    "justify": "space-evenly",
@@ -618,6 +628,7 @@
        "w": "video",
        "margin": "0 0 0 0",
        "padding": "0 0 0 0",
+       "order": -1,
        "src": "https://blueevolution.biz/wp-content/uploads/2026/08/Dampfreinigung-fur-Kuchenwande.mp4",
        "kind": "hosted",
        "ratio": "11"
@@ -630,6 +641,7 @@
      "children": [
       {
        "w": "video",
+       "order": -1,
        "src": "https://blueevolution.biz/wp-content/uploads/2025/07/gauge-cleaning.mp4",
        "kind": "hosted",
        "ratio": "11"
@@ -650,6 +662,7 @@
      "children": [
       {
        "w": "video",
+       "order": -1,
        "src": "https://blueevolution.biz/wp-content/uploads/2026/12/2.mp4",
        "kind": "hosted",
        "ratio": "11"
@@ -670,6 +683,7 @@
      "children": [
       {
        "w": "video",
+       "order": -1,
        "src": "https://blueevolution.biz/wp-content/uploads/2026/12/Ol-Fett-entfernen.mp4",
        "kind": "hosted",
        "ratio": "11"
@@ -688,6 +702,7 @@
   },
   {
    "w": "box",
+   "self": "flex-start",
    "dir": "row",
    "justify": "space-evenly",
    "alignItems": "center",
@@ -698,6 +713,7 @@
    "children": [
     {
      "w": "box",
+     "self": "stretch",
      "dir": "column",
      "basis": "50%",
      "padding": "60px 0 60px 120px",
@@ -714,6 +730,7 @@
       {
        "w": "badge",
        "margin": "0 0 0 0",
+       "order": -1,
        "text": "Power Steam to Business",
        "align": "left",
        "bgc": "gradient-primary-light",
@@ -794,6 +811,7 @@
     },
     {
      "w": "box",
+     "self": "stretch",
      "dir": "column",
      "basis": "50%",
      "padding": "060px 120px 30px 60px",
@@ -804,6 +822,7 @@
       {
        "w": "badge",
        "margin": "0 0 0 0",
+       "order": -1,
        "text": "News",
        "align": "left",
        "bgc": "gradient-primary-light",
@@ -822,6 +841,7 @@
        "w": "blog",
        "margin": "0 0 0 0",
        "padding": "0 0 0 0",
+       "self": "stretch",
        "count": "1"
       }
      ]

@@ -24,6 +24,8 @@ function boxStyle(b: any) {
   if (b.minHeight) s.push(`min-height:${b.minHeight}`);
   if (b.radius) s.push(`border-radius:${b.radius}`);
   if (b.boxedWidth) s.push(`--max:${b.boxedWidth}`);
+  if (b.order) s.push(`order:${b.order}`);
+  if (b.self) s.push(`align-self:${b.self}`);
   const bg = b.bg || {};
   if (bg.color) s.push(`background-color:${bg.color}`);
   if (bg.gradient) s.push(`background-image:${bg.gradient}`);
@@ -36,6 +38,8 @@ function wStyle(w: any) {
   if (w.padding) s.push(`padding:${w.padding}`);
   if (w.width) s.push(`width:${w.width}`);
   if (w.fs) s.push(`font-size:${w.fs}`);
+  if (w.order) s.push(`order:${w.order}`);
+  if (w.self) s.push(`align-self:${w.self}`);
   if (w.align) s.push(`text-align:${w.align}`);
   const c = col(w.color);
   if (c && c !== 'var(--grad-text)') s.push(`color:${c}`);

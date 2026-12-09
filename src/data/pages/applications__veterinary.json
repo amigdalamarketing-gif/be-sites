@@ -33,6 +33,7 @@
        "hide": [
         "mobile"
        ],
+       "order": -1,
        "text": "Solutions for veterinary clinics, animal hospitals, and animal care facilities",
        "align": "left",
        "bgc": "light-opacity-5",
@@ -228,6 +229,7 @@
       {
        "w": "badge",
        "margin": "50px 0 0 0",
+       "order": -1,
        "text": "Professional cleaning for veterinary environments",
        "align": "center",
        "bgc": "gradient-primary-light",
@@ -489,6 +491,8 @@
     },
     {
      "w": "badge",
+     "order": -1,
+     "self": "flex-start",
      "text": "How our steam cleaners simplify your daily cleaning routine",
      "align": "left",
      "bgc": "gradient-primary-light",
@@ -498,6 +502,7 @@
   },
   {
    "w": "box",
+   "order": 99,
    "dir": "row",
    "boxed": true,
    "justify": "space-evenly",
@@ -515,6 +520,7 @@
      "children": [
       {
        "w": "video",
+       "order": -1,
        "src": "https://blueevolution.biz/wp-content/uploads/2026/08/WC-Schussel-reinigen.mp4",
        "kind": "hosted",
        "ratio": "11"
@@ -535,6 +541,7 @@
      "children": [
       {
        "w": "video",
+       "order": -1,
        "src": "https://blueevolution.biz/wp-content/uploads/2026/08/Bettrahmen-reinigen.mp4",
        "kind": "hosted",
        "ratio": "11"
@@ -555,6 +562,7 @@
      "children": [
       {
        "w": "video",
+       "order": -1,
        "src": "https://blueevolution.biz/wp-content/uploads/2026/08/Boden-Fugen-reinigen.mp4",
        "kind": "hosted",
        "ratio": "11"
@@ -575,6 +583,7 @@
      "children": [
       {
        "w": "video",
+       "order": -1,
        "src": "https://blueevolution.biz/wp-content/uploads/2026/08/Matratzen-reinigen.mp4",
        "kind": "hosted",
        "ratio": "11"
@@ -593,6 +602,7 @@
   },
   {
    "w": "box",
+   "order": 99,
    "dir": "row",
    "boxed": true,
    "justify": "space-evenly",
@@ -620,6 +630,7 @@
        "w": "video",
        "margin": "0 0 0 0",
        "padding": "0 0 0 0",
+       "order": -1,
        "src": "https://blueevolution.biz/wp-content/uploads/2026/08/Wasserfilter-UVC.mp4",
        "kind": "hosted",
        "ratio": "11"
@@ -632,6 +643,7 @@
      "children": [
       {
        "w": "video",
+       "order": -1,
        "src": "https://blueevolution.biz/wp-content/uploads/2026/08/WC-Sitzscharniere-reinigen.mp4",
        "kind": "hosted",
        "ratio": "11"
@@ -652,6 +664,7 @@
      "children": [
       {
        "w": "video",
+       "order": -1,
        "src": "https://blueevolution.biz/wp-content/uploads/2026/08/Spiegel-Fenster-reinigen.mp4",
        "kind": "hosted",
        "ratio": "11"
@@ -672,6 +685,7 @@
      "children": [
       {
        "w": "video",
+       "order": -1,
        "src": "https://blueevolution.biz/wp-content/uploads/2026/08/Duschen-reinigen.mp4",
        "kind": "hosted",
        "ratio": "11"
@@ -690,6 +704,7 @@
   },
   {
    "w": "box",
+   "self": "flex-start",
    "dir": "row",
    "justify": "space-evenly",
    "alignItems": "center",
@@ -700,6 +715,7 @@
    "children": [
     {
      "w": "box",
+     "self": "stretch",
      "dir": "column",
      "basis": "50%",
      "padding": "60px 0 60px 120px",
@@ -716,6 +732,7 @@
       {
        "w": "badge",
        "margin": "0 0 0 0",
+       "order": -1,
        "text": "Power Steam to Business",
        "align": "left",
        "bgc": "gradient-primary-light",
@@ -796,6 +813,7 @@
     },
     {
      "w": "box",
+     "self": "stretch",
      "dir": "column",
      "basis": "50%",
      "padding": "060px 120px 30px 60px",
@@ -806,6 +824,7 @@
       {
        "w": "badge",
        "margin": "0 0 0 0",
+       "order": -1,
        "text": "News",
        "align": "left",
        "bgc": "gradient-primary-light",
@@ -824,6 +843,7 @@
        "w": "blog",
        "margin": "0 0 0 0",
        "padding": "0 0 0 0",
+       "self": "stretch",
        "count": "1"
       }
      ]

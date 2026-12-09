@@ -33,6 +33,7 @@
        "hide": [
         "mobile"
        ],
+       "order": -1,
        "text": "Solutions for janitorial teams and commercial cleaning professionals",
        "align": "left",
        "bgc": "light-opacity-5",
@@ -227,6 +228,7 @@
       {
        "w": "badge",
        "margin": "50px 0 0 0",
+       "order": -1,
        "text": "Professional cleaning for janitorial",
        "align": "center",
        "bgc": "gradient-primary-light",
@@ -488,6 +490,8 @@
     },
     {
      "w": "badge",
+     "order": -1,
+     "self": "flex-start",
      "text": "How our steam cleaners simplify your cleaning checklist",
      "align": "left",
      "bgc": "gradient-primary-light",
@@ -497,6 +501,7 @@
   },
   {
    "w": "box",
+   "order": 99,
    "dir": "row",
    "boxed": true,
    "justify": "space-evenly",
@@ -514,6 +519,7 @@
      "children": [
       {
        "w": "video",
+       "order": -1,
        "src": "https://blueevolution.biz/wp-content/uploads/2026/08/Touchscreen-Steuerung.mp4",
        "kind": "hosted",
        "ratio": "11"
@@ -534,6 +540,7 @@
      "children": [
       {
        "w": "video",
+       "order": -1,
        "src": "https://blueevolution.biz/wp-content/uploads/2026/08/36.mp4",
        "kind": "hosted",
        "ratio": "11"
@@ -554,6 +561,7 @@
      "children": [
       {
        "w": "video",
+       "order": -1,
        "src": "https://blueevolution.biz/wp-content/uploads/2026/08/34.mp4",
        "kind": "hosted",
        "ratio": "11"
@@ -574,6 +582,7 @@
      "children": [
       {
        "w": "video",
+       "order": -1,
        "src": "https://blueevolution.biz/wp-content/uploads/2026/08/37.mp4",
        "kind": "hosted",
        "ratio": "11"
@@ -592,6 +601,7 @@
   },
   {
    "w": "box",
+   "order": 99,
    "dir": "row",
    "boxed": true,
    "justify": "space-evenly",
@@ -619,6 +629,7 @@
        "w": "video",
        "margin": "0 0 0 0",
        "padding": "0 0 0 0",
+       "order": -1,
        "src": "https://blueevolution.biz/wp-content/uploads/2026/08/Professionelle-Bodenreinigung.mp4",
        "kind": "hosted",
        "ratio": "11"
@@ -633,6 +644,7 @@
        "w": "video",
        "margin": "0 0 0 0",
        "padding": "0 0 0 0",
+       "order": -1,
        "src": "https://blueevolution.biz/wp-content/uploads/2026/08/Ku╠ehlraumboden-reinigen.mp4",
        "kind": "hosted",
        "ratio": "11"
@@ -653,6 +665,7 @@
      "children": [
       {
        "w": "video",
+       "order": -1,
        "src": "https://blueevolution.biz/wp-content/uploads/2026/08/Teppiche-reinigen.mp4",
        "kind": "hosted",
        "ratio": "11"
@@ -673,6 +686,7 @@
      "children": [
       {
        "w": "video",
+       "order": -1,
        "src": "https://blueevolution.biz/wp-content/uploads/2026/08/WC-Schussel-reinigen.mp4",
        "kind": "hosted",
        "ratio": "11"
@@ -691,6 +705,7 @@
   },
   {
    "w": "box",
+   "self": "flex-start",
    "dir": "row",
    "justify": "space-evenly",
    "alignItems": "center",
@@ -701,6 +716,7 @@
    "children": [
     {
      "w": "box",
+     "self": "stretch",
      "dir": "column",
      "basis": "50%",
      "padding": "60px 0 60px 120px",
@@ -717,6 +733,7 @@
       {
        "w": "badge",
        "margin": "0 0 0 0",
+       "order": -1,
        "text": "Power Steam to Business",
        "align": "left",
        "bgc": "gradient-primary-light",
@@ -797,6 +814,7 @@
     },
     {
      "w": "box",
+     "self": "stretch",
      "dir": "column",
      "basis": "50%",
      "padding": "060px 120px 30px 60px",
@@ -807,6 +825,7 @@
       {
        "w": "badge",
        "margin": "0 0 0 0",
+       "order": -1,
        "text": "News",
        "align": "left",
        "bgc": "gradient-primary-light",
@@ -825,6 +844,7 @@
        "w": "blog",
        "margin": "0 0 0 0",
        "padding": "0 0 0 0",
+       "self": "stretch",
        "count": "1"
       }
      ]

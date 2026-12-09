@@ -16,6 +16,7 @@
     {
      "w": "badge",
      "margin": "100px 0 0 0",
+     "order": -1,
      "text": "Best Steam & Vacuum Solutions for Commercial Cleaning Companies",
      "align": "center",
      "bgc": "gradient-primary-light",

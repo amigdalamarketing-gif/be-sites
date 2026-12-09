@@ -33,6 +33,7 @@
        "hide": [
         "mobile"
        ],
+       "order": -1,
        "text": "Steam cleaning solutions for your home",
        "align": "left",
        "bgc": "light-opacity-5",
@@ -224,6 +225,7 @@
       {
        "w": "badge",
        "margin": "50px 0 0 0",
+       "order": -1,
        "text": "A smarter way to clean your home",
        "align": "center",
        "bgc": "gradient-primary-light",
@@ -485,6 +487,8 @@
     },
     {
      "w": "badge",
+     "order": -1,
+     "self": "flex-start",
      "text": "How our steam cleaners simplify your daily cleaning routine",
      "align": "left",
      "bgc": "gradient-primary-light",
@@ -494,6 +498,7 @@
   },
   {
    "w": "box",
+   "order": 99,
    "dir": "row",
    "boxed": true,
    "justify": "space-evenly",
@@ -511,6 +516,7 @@
      "children": [
       {
        "w": "video",
+       "order": -1,
        "src": "https://blueevolution.biz/wp-content/uploads/2026/08/WC-Schussel-reinigen.mp4",
        "kind": "hosted",
        "ratio": "11"
@@ -531,6 +537,7 @@
      "children": [
       {
        "w": "video",
+       "order": -1,
        "src": "https://blueevolution.biz/wp-content/uploads/2026/08/Empfindliche-Boden-reinigen.mp4",
        "kind": "hosted",
        "ratio": "11"
@@ -551,6 +558,7 @@
      "children": [
       {
        "w": "video",
+       "order": -1,
        "src": "https://blueevolution.biz/wp-content/uploads/2026/08/Boden-Fugen-reinigen.mp4",
        "kind": "hosted",
        "ratio": "11"
@@ -571,6 +579,7 @@
      "children": [
       {
        "w": "video",
+       "order": -1,
        "src": "https://blueevolution.biz/wp-content/uploads/2026/08/Matratzen-reinigen.mp4",
        "kind": "hosted",
        "ratio": "11"
@@ -589,6 +598,7 @@
   },
   {
    "w": "box",
+   "order": 99,
    "dir": "row",
    "boxed": true,
    "justify": "space-evenly",
@@ -616,6 +626,7 @@
        "w": "video",
        "margin": "0 0 0 0",
        "padding": "0 0 0 0",
+       "order": -1,
        "src": "https://blueevolution.biz/wp-content/uploads/2026/08/3.mp4",
        "kind": "hosted",
        "ratio": "11"
@@ -628,6 +639,7 @@
      "children": [
       {
        "w": "video",
+       "order": -1,
        "src": "https://blueevolution.biz/wp-content/uploads/2026/08/1-1.mp4",
        "kind": "hosted",
        "ratio": "11"
@@ -648,6 +660,7 @@
      "children": [
       {
        "w": "video",
+       "order": -1,
        "src": "https://blueevolution.biz/wp-content/uploads/2026/08/4.mp4",
        "kind": "hosted",
        "ratio": "11"
@@ -668,6 +681,7 @@
      "children": [
       {
        "w": "video",
+       "order": -1,
        "src": "https://blueevolution.biz/wp-content/uploads/2026/08/Progetto-senza-titolo.mp4",
        "kind": "hosted",
        "ratio": "11"
@@ -686,6 +700,7 @@
   },
   {
    "w": "box",
+   "self": "flex-start",
    "dir": "row",
    "justify": "space-evenly",
    "alignItems": "center",
@@ -696,6 +711,7 @@
    "children": [
     {
      "w": "box",
+     "self": "stretch",
      "dir": "column",
      "basis": "50%",
      "padding": "60px 0 60px 120px",
@@ -712,6 +728,7 @@
       {
        "w": "badge",
        "margin": "0 0 0 0",
+       "order": -1,
        "text": "Power Steam for Your Home",
        "align": "left",
        "bgc": "gradient-primary-light",
@@ -792,6 +809,7 @@
     },
     {
      "w": "box",
+     "self": "stretch",
      "dir": "column",
      "basis": "50%",
      "padding": "060px 120px 30px 60px",
@@ -802,6 +820,7 @@
       {
        "w": "badge",
        "margin": "0 0 0 0",
+       "order": -1,
        "text": "News",
        "align": "left",
        "bgc": "gradient-primary-light",
@@ -820,6 +839,7 @@
        "w": "blog",
        "margin": "0 0 0 0",
        "padding": "0 0 0 0",
+       "self": "stretch",
        "count": "1"
       }
      ]

@@ -43,6 +43,7 @@
       {
        "w": "badge",
        "margin": "20px 0 0 0",
+       "order": -1,
        "text": "BlueEvolution",
        "align": "left",
        "bgc": "gradient-primary-light",
@@ -83,6 +84,8 @@
       {
        "w": "badge",
        "margin": "20px 0 0 0",
+       "order": -1,
+       "self": "center",
        "text": "A worldwide presence",
        "align": "left",
        "bgc": "gradient-primary-light",

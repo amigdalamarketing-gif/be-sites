@@ -32,6 +32,7 @@
        "hide": [
         "mobile"
        ],
+       "order": -1,
        "text": "Producers of professional steam vacuum cleaners",
        "align": "left",
        "bgc": "light-opacity-5",
@@ -116,6 +117,7 @@
       {
        "w": "badge",
        "margin": "150px 0 0 0",
+       "order": -1,
        "text": "Products for cleaning",
        "align": "left",
        "bgc": "gradient-primary-light",
@@ -175,6 +177,7 @@
     {
      "w": "badge",
      "margin": "50px 0 0 0",
+     "order": -1,
      "text": "Commercial partners worldwide",
      "align": "center",
      "bgc": "gradient-primary-light",
@@ -323,6 +326,7 @@
       {
        "w": "badge",
        "margin": "0 0 0 0",
+       "order": -1,
        "text": "Cleaning solutions across industries",
        "align": "left",
        "bgc": "gradient-primary-light",
@@ -387,6 +391,7 @@
     {
      "w": "badge",
      "margin": "50px 0 0 0",
+     "order": -1,
      "text": "Versatile solutions for any business application",
      "align": "center",
      "bgc": "gradient-primary-light",

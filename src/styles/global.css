@@ -17,7 +17,7 @@ h1, h2, h3, h4, h5, h6 { font-family: var(--head-font); color: var(--ink); margi
 h1 { font-size: clamp(36px, 5vw, 60px); font-weight: 700; }
 h2 { font-size: clamp(30px, 4vw, 48px); }
 h3 { font-size: clamp(24px, 3vw, 34px); }
-h4 { font-size: 26px; } h5 { font-size: 21px; } h6 { font-size: 16px; text-transform: uppercase; letter-spacing: .04em; }
+h4 { font-size: 26px; } h5 { font-size: 21px; } h6 { font-size: 16px; }
 .grad { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
 
 /* Header: trasparente sopra la prima sezione, poi fisso e bianco */
@@ -84,11 +84,12 @@ h4 { font-size: 26px; } h5 { font-size: 21px; } h6 { font-size: 16px; text-trans
 @media (min-width: 1025px) { .hide-desktop { display: none !important; } }
 
 /* Widgets */
-.w-text { font-size: 20px; }
+.w-text { font-size: 17px; }
 .w-text.text-20 { font-size: 20px; }
 .w-text p { margin: 0 0 .8em; }
 .w-badge { display: inline-block; color: var(--ink); font-weight: 700; padding: 5px 10px; border-radius: 4px; font-size: 20px; }
 .w-badge.light-opacity-5 { background: rgba(255,255,255,.5); }
+.w-badge.gradient-primary-light { background: linear-gradient(to right, rgba(40,74,146,.1), rgba(82,141,191,.1)); color: var(--secondary); }
 .w-btn-wrap { margin: 10px 0; }
 .w-image { margin: 0; }
 .w-image img { height: auto; }

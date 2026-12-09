@@ -32,6 +32,7 @@
       {
        "w": "badge",
        "margin": "20px 0 0 0",
+       "order": -1,
        "text": "Applications",
        "align": "left",
        "bgc": "gradient-primary-light",
@@ -151,6 +152,7 @@
     {
      "w": "badge",
      "margin": "50px 0 0 0",
+     "order": -1,
      "text": "Versatile solutions for any business application",
      "align": "center",
      "bgc": "gradient-primary-light",
